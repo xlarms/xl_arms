@@ -9,6 +9,21 @@
 <meta property="og:description" content="Product details, price, stock and specifications at XL Arms, Norcross, GA. Firearms ship to your FFL, not to your home.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://xlarms.us/images/logo.png">
+<meta property="og:url" id="ogUrl" content="https://xlarms.us/shop.html">
+<link rel="canonical" id="canonicalLink" href="https://xlarms.us/shop.html">
+<script>
+// SEO (2026-12-16): point canonical + og:url at this product's xlarms.us
+// URL immediately, before app.js loads, so crawlers never see the
+// shop.html fallback or a netlify.app duplicate. app.js re-sets both
+// from the loaded product record.
+(function () {
+  var sku = new URLSearchParams(location.search).get('sku');
+  if (!sku) return;
+  var url = 'https://xlarms.us/product.html?sku=' + encodeURIComponent(sku.trim().toUpperCase());
+  document.getElementById('canonicalLink').href = url;
+  document.getElementById('ogUrl').content = url;
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
@@ -47,7 +62,7 @@
   <input type="text" name="title">
   <input type="text" name="bot-field">
 </form>
-<script src="assets/app.js?v=20261103c"></script>
+<script src="assets/app.js?v=20261216a"></script>
 <div class="callbar"><a href="tel:+16786916375">📞 Call to Order &mdash; (678) 691-6375</a></div>
 </body>
 </html>

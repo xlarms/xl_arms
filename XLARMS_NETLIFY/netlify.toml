@@ -2,6 +2,17 @@
   publish = "."
   functions = "netlify/functions"
 
+# Canonical domain (added 2026-12-16): Google was indexing duplicate
+# pages under xl-arms.netlify.app, splitting search ranking away from
+# xlarms.us. Force every netlify.app URL to the same path on xlarms.us.
+# Domain-qualified "from" only matches the netlify.app host, so the
+# /api/* redirects below on xlarms.us are unaffected.
+[[redirects]]
+  from = "https://xl-arms.netlify.app/*"
+  to = "https://xlarms.us/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/api/products"
   to = "/.netlify/functions/get-products"

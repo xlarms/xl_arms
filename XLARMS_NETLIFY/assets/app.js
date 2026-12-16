@@ -686,10 +686,17 @@ async function initProduct() {
   // price / availability for this SKU even though the page is JS-rendered.
   try {
     document.title = p.title + ' | XL Arms';
+    // Canonical + og:url always on xlarms.us with the SKU (2026-12-16),
+    // so netlify.app duplicates and tracking parameters consolidate.
+    const canonicalUrl = 'https://xlarms.us/product.html?sku=' + encodeURIComponent(p.sku);
+    const canonEl = document.getElementById('canonicalLink');
+    if (canonEl) canonEl.href = canonicalUrl;
+    const ogUrlEl = document.getElementById('ogUrl');
+    if (ogUrlEl) ogUrlEl.content = canonicalUrl;
     const ld = document.createElement('script');
     ld.type = 'application/ld+json';
     ld.id = 'pgJsonLd';
-    ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Product', name: p.title, sku: p.sku, mpn: p.sku, brand: { '@type': 'Brand', name: p.brand }, category: displayCategory(p), offers: { '@type': 'Offer', price: p.price, priceCurrency: 'USD', availability: p.stock_qty > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock', url: location.href } });
+    ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Product', name: p.title, sku: p.sku, mpn: p.sku, brand: { '@type': 'Brand', name: p.brand }, category: displayCategory(p), offers: { '@type': 'Offer', price: p.price, priceCurrency: 'USD', availability: p.stock_qty > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock', url: canonicalUrl } });
     document.head.appendChild(ld);
   } catch (e) { /* SEO enhancement only */ }
   const stock = pgStockHtml(p);
