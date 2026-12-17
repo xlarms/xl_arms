@@ -344,6 +344,15 @@ function renderSidebar(el, facets, state, opts, onChange, onClear) {
   el._facetsKey = key;
   const groups = SIDEBAR_GROUPS.filter((g) => opts.includeBasics || (g.key !== 'brand' && g.key !== 'caliber'));
   let html = opts.heading === false ? '' : '<h3>Filter</h3>';
+  // Price + Sort first (Lorenzo 2026-12-17): customers hunt cheap guns and
+  // these were buried at the bottom of a long mobile filter scroll.
+  if (opts.includeBasics) {
+    html += '<label>Sort<select data-sort><option value="relevance">Relevance / In stock first</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="newest">Newest arrivals</option></select></label>';
+  }
+  html += '<details open><summary>Price</summary><div class="price-row">'
+    + `<input type="number" min="0" data-price="min" placeholder="Min $" value="${escHtml(state.priceMin || '')}">`
+    + `<input type="number" min="0" data-price="max" placeholder="Max $" value="${escHtml(state.priceMax || '')}">`
+    + '</div></details>';
   for (const g of groups) {
     const values = facets[g.facet] || [];
     if (!values.length) continue;
@@ -355,18 +364,11 @@ function renderSidebar(el, facets, state, opts, onChange, onClear) {
     }
     html += '</div></details>';
   }
-  html += '<details open><summary>Price</summary><div class="price-row">'
-    + `<input type="number" min="0" data-price="min" placeholder="Min $" value="${escHtml(state.priceMin || '')}">`
-    + `<input type="number" min="0" data-price="max" placeholder="Max $" value="${escHtml(state.priceMax || '')}">`
-    + '</div></details>';
   html += '<details open><summary>Availability</summary><div class="facet-list">';
   if (opts.includeBasics) html += `<label><input type="checkbox" data-bool="inStock"${state.inStock ? ' checked' : ''}> In stock only</label>`;
   html += `<label><input type="checkbox" data-bool="isNew"${state.isNew ? ' checked' : ''}> New arrivals (last 90 days)</label>`;
   html += `<label><input type="checkbox" data-bool="closeout"${state.closeout ? ' checked' : ''}> Closeout</label>`;
   html += '</div></details>';
-  if (opts.includeBasics) {
-    html += '<label>Sort<select data-sort><option value="relevance">Relevance / In stock first</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="newest">Newest arrivals</option></select></label>';
-  }
   html += '<label>Per page<select data-perpage><option value="24">24 per page</option><option value="48">48 per page</option><option value="96">96 per page</option></select></label>';
   html += '<button class="btn" data-clear style="margin-top:10px">Clear all filters</button>';
   el.innerHTML = html;
