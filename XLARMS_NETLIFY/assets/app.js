@@ -696,7 +696,9 @@ async function initProduct() {
     const ld = document.createElement('script');
     ld.type = 'application/ld+json';
     ld.id = 'pgJsonLd';
-    ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Product', name: p.title, sku: p.sku, mpn: p.sku, brand: { '@type': 'Brand', name: p.brand }, category: displayCategory(p), offers: { '@type': 'Offer', price: p.price, priceCurrency: 'USD', availability: p.stock_qty > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock', url: canonicalUrl } });
+    const ldImages = (p.images || []).filter(Boolean).map((src) => /^https?:\/\//i.test(src) ? src : 'https://xlarms.us/' + String(src).replace(/^\/+/, ''));
+    const ldDescription = String(p.description || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim() || (p.title + ' at XL Arms, Norcross, GA.' + (p.is_firearm ? ' Firearms ship to your FFL, not to your home.' : ''));
+    ld.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'Product', name: p.title, description: ldDescription, image: ldImages.length ? ldImages : ['https://xlarms.us/images/logo.png'], sku: p.sku, mpn: p.sku, brand: { '@type': 'Brand', name: p.brand }, category: displayCategory(p), offers: { '@type': 'Offer', price: p.price, priceCurrency: 'USD', availability: p.stock_qty > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock', url: canonicalUrl } });
     document.head.appendChild(ld);
   } catch (e) { /* SEO enhancement only */ }
   const stock = pgStockHtml(p);
