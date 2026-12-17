@@ -535,6 +535,17 @@ async function initCategoryGrid() {
   const catForm = document.getElementById('catSearchForm');
   let page = 1, totalPages = 1, renderSeq = 0, lastFacets = null;
   const side = Object.assign(baseSidebarState(), { brand: '', caliber: '', inStock: false, sort: 'relevance' });
+  // Shareable pre-filtered links (2026-12-17): e.g.
+  // handguns?sort=price-asc&inStock=1&priceMax=300 opens already sorted
+  // cheapest-first, in stock only — no filter steps for the customer.
+  try {
+    const params = new URLSearchParams(location.search);
+    if (['price-asc', 'price-desc', 'newest'].includes(params.get('sort'))) side.sort = params.get('sort');
+    if (params.get('inStock') === '1') side.inStock = true;
+    if (/^\d+(\.\d+)?$/.test(params.get('priceMin') || '')) side.priceMin = params.get('priceMin');
+    if (/^\d+(\.\d+)?$/.test(params.get('priceMax') || '')) side.priceMax = params.get('priceMax');
+    if (params.get('q') && catQEl) catQEl.value = params.get('q');
+  } catch (e) { /* ignore malformed URLs */ }
   function clearCatFilters() {
     if (catQEl) catQEl.value = '';
     Object.assign(side, baseSidebarState(), { brand: '', caliber: '', inStock: false, sort: 'relevance' });
