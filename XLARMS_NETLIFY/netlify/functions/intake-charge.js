@@ -183,7 +183,10 @@ exports.handler = async (event, context) => {
       });
       const text = await res.text();
       try { data = JSON.parse(text); } catch (e) { /* non-JSON reply */ }
-      ctr = data && data.createTransactionResponse;
+      // Authorize.net live JSON reply is FLAT ({transactionResponse, messages}),
+    // no createTransactionResponse wrapper — parsing only the wrapper made
+    // real live charges look like test approvals (transId 0) 2026-12-18.
+    ctr = data && (data.createTransactionResponse || (data.transactionResponse ? data : null));
       if (!ctr && data && data.messages && Array.isArray(data.messages.message) && data.messages.message[0]) {
         const em = data.messages.message[0];
         gatewayError = (em.text || em.code || '').toString();

@@ -693,7 +693,10 @@ exports.handler = async (event, context) => {
     });
     const text = await res.text();
     try { data = JSON.parse(text); } catch (e) { /* non-JSON reply */ }
-    ctr = data && data.createTransactionResponse;
+    // Authorize.net live JSON reply is FLAT ({transactionResponse, messages}),
+    // no createTransactionResponse wrapper — parsing only the wrapper made
+    // real live charges look like test approvals (transId 0) 2026-12-18.
+    ctr = data && (data.createTransactionResponse || (data.transactionResponse ? data : null));
     // Authorize.net returns some gateway-level errors (e.g. E00007
     // authentication failure) in a flat format with no
     // createTransactionResponse wrapper — surface the real reason instead

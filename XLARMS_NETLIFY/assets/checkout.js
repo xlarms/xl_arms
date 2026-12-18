@@ -602,6 +602,16 @@
       + '<p><a class="btn btn-dark" href="shop.html">Continue shopping →</a></p>';
     show(box, true);
     box.scrollIntoView({ behavior: 'smooth' });
+    // Pickup: take customer straight to background-check intake, no click
+    // needed (Lorenzo 2026-12-18 — customers got lost at the button).
+    if (isPickup) {
+      var note = document.createElement('p');
+      note.innerHTML = '<strong>Taking you to the background-check form now…</strong>';
+      box.appendChild(note);
+      setTimeout(function () {
+        location.href = 'pickup-intake.html?order=' + encodeURIComponent(data.orderId);
+      }, 2500);
+    }
   }
 
   function loadAcceptJs(url) {
