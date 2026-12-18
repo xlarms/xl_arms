@@ -46,9 +46,6 @@
     <loc>https://xlarms.us/product.html?sku=1791BLT-01-34-38-SBL-A</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=1791ECO-C3-BLK-R</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=1791ECO-C4-BLK-R</loc>
   </url>
   <url>
@@ -394,12 +391,6 @@
     <loc>https://xlarms.us/product.html?sku=ACTB-34-100</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ACTB-34R-100</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=ACTDT-2C-100</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=ACTDT-ANTQ-A-100</loc>
   </url>
   <url>
@@ -619,13 +610,7 @@
     <loc>https://xlarms.us/product.html?sku=ADMUICR5BLK13M1MLOK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ADMUICR5BLK14M1MLOK</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=ADMUICR5BLK14M2MLOK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=ADVA1201155</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ADVA1501155</loc>
@@ -677,9 +662,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ADVC1101135</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=ADVC1102000</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ADVC1102007</loc>
@@ -916,9 +898,6 @@
     <loc>https://xlarms.us/product.html?sku=AGMREAC25-384-LRF</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=AGMREAC35-640-LRF</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=AGMSPEC-4K-LRF-M</loc>
   </url>
   <url>
@@ -935,6 +914,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=AGMVARM35-384-2</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=AIAR-M14SFT-51</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=AIAR-M14SFT-51GM</loc>
@@ -1007,6 +989,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=AK214002</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=ALG04-231</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ALG04-232</loc>
@@ -1735,10 +1720,13 @@
     <loc>https://xlarms.us/product.html?sku=ANGAA45BCGNIT</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ANGAAVIS22A01</loc>
+    <loc>https://xlarms.us/product.html?sku=ANGAAVIS22A0R</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ANGAAVIS22A0R</loc>
+    <loc>https://xlarms.us/product.html?sku=ANGAAVIS22P02</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=ANXX-223-B-L</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=APFE001</loc>
@@ -1786,12 +1774,6 @@
     <loc>https://xlarms.us/product.html?sku=APXJFRMDCSK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ARM51261</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=ARM51280</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=ARM51487</loc>
   </url>
   <url>
@@ -1835,9 +1817,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ARMASPEC163BLK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=ARMASPEC181AR15</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ARMASPEC251BLK</loc>
@@ -2035,9 +2014,6 @@
     <loc>https://xlarms.us/product.html?sku=ARSOSM-M-BRN</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ARSOSM-M-FDE</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=ARSOSM-P</loc>
   </url>
   <url>
@@ -2077,13 +2053,16 @@
     <loc>https://xlarms.us/product.html?sku=ARSVFG-P</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=ARSZRC-SPEAR-LT</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=ASANAMP4B001</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ASKBNVD4GXULTIMBB1</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ASKBNVD4GXULTIMBB2</loc>
+    <loc>https://xlarms.us/product.html?sku=ASKBNVD5GXULTIMBB2</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ASTAVT66MN5WARD1P2</loc>
@@ -2102,9 +2081,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=AT01901</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=AT02000</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=AT02006</loc>
@@ -2176,13 +2152,19 @@
     <loc>https://xlarms.us/product.html?sku=ATNACMUBAT160</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=ATNDGWSXS3155P</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=ATNDGWSXS5255P</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=ATNIMFOD6625LRF</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ATNMSBNB6225A</loc>
+    <loc>https://xlarms.us/product.html?sku=ATNNKIRTGCY</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ATNNKIRTGCY</loc>
+    <loc>https://xlarms.us/product.html?sku=ATNTICO6335A</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ATNTICO6650A</loc>
@@ -2237,9 +2219,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ATS22198</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=AU1911BKO</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=AUT1</loc>
@@ -2537,9 +2516,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=AVIDAVPSTL</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=AVIDAVRAV2</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=AVIDAVRAV3</loc>
@@ -2998,9 +2974,6 @@
     <loc>https://xlarms.us/product.html?sku=B5SOP-1422</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=B5SRK-1655</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=B5SRK-1657</loc>
   </url>
   <url>
@@ -3094,6 +3067,9 @@
     <loc>https://xlarms.us/product.html?sku=BABL556010M</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=BABL556017M</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=BABL556020M</loc>
   </url>
   <url>
@@ -3101,6 +3077,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BABL556028M</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BABL556032F</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BABL556033F</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BABL556033M</loc>
@@ -3199,9 +3181,6 @@
     <loc>https://xlarms.us/product.html?sku=BAD-BA-LS-DC-556NATO</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BAD-BA-LS-DC-SWFF</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BAD-BA-LS-DC-WAF</loc>
   </url>
   <url>
@@ -3221,12 +3200,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BAD-EBC-IC</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BAD-EMMR-L-B</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BAD-EMMR-L-FDE</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BAD-EMMR-L-R</loc>
@@ -3332,9 +3305,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BANDTSD-145727</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BAPA100041</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BAPSG175T3Q</loc>
@@ -3493,6 +3463,9 @@
     <loc>https://xlarms.us/product.html?sku=BB308WM1</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=BB32004</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=BB32136</loc>
   </url>
   <url>
@@ -3524,6 +3497,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BB32483</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BB32518</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BB32519</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BB32520</loc>
@@ -3673,9 +3652,6 @@
     <loc>https://xlarms.us/product.html?sku=BBXPDR12M</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BC13125EA</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BC13322</loc>
   </url>
   <url>
@@ -3728,9 +3704,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BC33327EA</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BC33344EA</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BC33348EA</loc>
@@ -4006,9 +3979,6 @@
     <loc>https://xlarms.us/product.html?sku=BC41287</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BC41405</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BC41409</loc>
   </url>
   <url>
@@ -4088,9 +4058,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BC41530</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BC41568</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BC41579</loc>
@@ -4211,9 +4178,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BCBAG-SSFMU</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BCCF-KYL-12</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BCCFGSTH</loc>
@@ -4405,9 +4369,6 @@
     <loc>https://xlarms.us/product.html?sku=BCM-MK2RMS-M1T2</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BCM-OM-AT-21</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BCM-OM-AT-22</loc>
   </url>
   <url>
@@ -4484,9 +4445,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BCMSB300</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BCMSB500</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BCNYLBRSH25PK</loc>
@@ -4714,6 +4672,9 @@
     <loc>https://xlarms.us/product.html?sku=BCTBT-UC-1GL</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=BCTBT-UTB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=BCTBT-VSU-H</loc>
   </url>
   <url>
@@ -4736,9 +4697,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BCTBTG-4OZEA</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BCTBTLC-2OZEA</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BCTBTO-2OZEA</loc>
@@ -4811,9 +4769,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BD1100</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BD111</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BD1121</loc>
@@ -4996,6 +4951,9 @@
     <loc>https://xlarms.us/product.html?sku=BDMLB-M</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=BDMX-001</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=BDMX-001L</loc>
   </url>
   <url>
@@ -5167,9 +5125,6 @@
     <loc>https://xlarms.us/product.html?sku=BERB14LM511</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BERB14LM751</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BERB14LM7518</loc>
   </url>
   <url>
@@ -5207,6 +5162,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BERB14S3515C</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BERB14S351C</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BERB14S352LC</loc>
@@ -5264,9 +5222,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BERB19117050SBBK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BERB19117050SMBL</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BERBA0008</loc>
@@ -5390,6 +5345,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BFM13303</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BFM13305</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BFM13315</loc>
@@ -5536,9 +5494,6 @@
     <loc>https://xlarms.us/product.html?sku=BH410501BK-L</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BH410501BK-R</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BH410502BK-L</loc>
   </url>
   <url>
@@ -5546,9 +5501,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BH410503BK-L</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BH410504BK-R</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BH410510PBK</loc>
@@ -5839,10 +5791,10 @@
     <loc>https://xlarms.us/product.html?sku=BJBD22</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BLFBT-DP-S-BK</loc>
+    <loc>https://xlarms.us/product.html?sku=BJBPM25S</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BLFBT-DP-S-MC</loc>
+    <loc>https://xlarms.us/product.html?sku=BLFBT-DP-S-BK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BLFBTTKNMTKNEMPTY-MC</loc>
@@ -5905,6 +5857,15 @@
     <loc>https://xlarms.us/product.html?sku=BLFVCAS-125-OM-MC</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=BN100000111288</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BN100000111322</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BN100000111333</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=BN100000111550</loc>
   </url>
   <url>
@@ -5912,9 +5873,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BN100000150064</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BN100000310146</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BN100000310208</loc>
@@ -5933,6 +5891,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BN100000310860</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BN100000310863</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BN100000310865</loc>
@@ -6250,10 +6211,19 @@
     <loc>https://xlarms.us/product.html?sku=BPT100079</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=BPT100080</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BPT151955</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=BPT171987</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BPT171991</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BPT182044</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BPT183952</loc>
@@ -6346,9 +6316,6 @@
     <loc>https://xlarms.us/product.html?sku=BRJ131C11N</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BRJ131M2CTP187</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BRJ131M2CTP187F</loc>
   </url>
   <url>
@@ -6356,6 +6323,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRJ131M2CTT187GR</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRJ20X22R8TB</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRJ32CB11</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRJ32CG11</loc>
@@ -6421,12 +6394,6 @@
     <loc>https://xlarms.us/product.html?sku=BRJ40CT12</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BRJ40SLBK18</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BRJ40SLMR18</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BRJ42CJ18V</loc>
   </url>
   <url>
@@ -6460,13 +6427,7 @@
     <loc>https://xlarms.us/product.html?sku=BRJ42XS18</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BRJ42XU16</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BRJ42XU18</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BRJ42XW18</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRJ42XW18L</loc>
@@ -6485,9 +6446,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRJ686F1230</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BRJ686F2026</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRJ686F2030</loc>
@@ -6541,10 +6499,16 @@
     <loc>https://xlarms.us/product.html?sku=BRJ92XQFMSDA21</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BRJAX8BK10</loc>
+    <loc>https://xlarms.us/product.html?sku=BRJAX8BK18</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BRJAX8BK18</loc>
+    <loc>https://xlarms.us/product.html?sku=BRJAX8MX16</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRJAX8OBL18</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRJAX8OSG16</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRJAXA1F910PTFDE</loc>
@@ -6563,6 +6527,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRJAXA1F921TACFDE</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRJB22TACMET15</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRJBRX1E316-20</loc>
@@ -6643,9 +6610,6 @@
     <loc>https://xlarms.us/product.html?sku=BRK4333</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BRK4601</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BRK522</loc>
   </url>
   <url>
@@ -6676,13 +6640,10 @@
     <loc>https://xlarms.us/product.html?sku=BRN011739204</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=BRN011739205</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=BRN011740205</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BRN011744304</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BRN0118003005</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRN0118006004</loc>
@@ -6701,6 +6662,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRN018073604</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRN018258304</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRN018258604</loc>
@@ -6725,6 +6689,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRN036003229</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRN036007229</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRN036008227</loc>
@@ -6773,9 +6740,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRN039009218</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BRN039009224</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRN039009226</loc>
@@ -6830,9 +6794,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRN051904492</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BRN051912492</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRN051913492</loc>
@@ -6905,9 +6866,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRS24020D</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BRS24025D</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRS24031D</loc>
@@ -6985,9 +6943,6 @@
     <loc>https://xlarms.us/product.html?sku=BRVBC10-1036</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BRVBC10-1037</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BRVBC20-1001</loc>
   </url>
   <url>
@@ -6998,6 +6953,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRVBC20-1006</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRVBC20-1007</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRVBC20-1008</loc>
@@ -7070,6 +7028,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRVBC60-1001S</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRVBC60-1002M</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=BRVBC60-1003L</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BRVBC60-2001S</loc>
@@ -7153,6 +7117,9 @@
     <loc>https://xlarms.us/product.html?sku=BRZRS22P6BK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=BRZRS22P6BK-SMPB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=BRZSCJ4510</loc>
   </url>
   <url>
@@ -7195,9 +7162,6 @@
     <loc>https://xlarms.us/product.html?sku=BSA65-4518X40AOWRTB</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BSABS30CP</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BSABS30SGA</loc>
   </url>
   <url>
@@ -7219,9 +7183,6 @@
     <loc>https://xlarms.us/product.html?sku=BTBTK-ST</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=BTLR181019</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=BTLR19000</loc>
   </url>
   <url>
@@ -7238,9 +7199,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BTLR20140</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BTLR20150</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BTLR20180</loc>
@@ -7406,9 +7364,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BU201230</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=BU201500</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=BU201511</loc>
@@ -7633,7 +7588,13 @@
     <loc>https://xlarms.us/product.html?sku=BU626607</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CAGR085</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CAHG0001000-1-AA-N</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CAHG2797-N</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CAHG3774G-N</loc>
@@ -7678,7 +7639,7 @@
     <loc>https://xlarms.us/product.html?sku=CAHG6035NB-N</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CAHG6035SB-N</loc>
+    <loc>https://xlarms.us/product.html?sku=CAHG6501-N</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CAHG6594-N</loc>
@@ -7813,9 +7774,6 @@
     <loc>https://xlarms.us/product.html?sku=CAHG7886-N</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CAHG7886MB-N</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CAHG7887MB-N</loc>
   </url>
   <url>
@@ -7858,9 +7816,6 @@
     <loc>https://xlarms.us/product.html?sku=CAL1092515</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CAL1099602</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CAL1099603</loc>
   </url>
   <url>
@@ -7898,9 +7853,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CAL1198772</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CAL1215381</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CAL1217423</loc>
@@ -8029,6 +7981,9 @@
     <loc>https://xlarms.us/product.html?sku=CCI25</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CCI3509</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CCI3570</loc>
   </url>
   <url>
@@ -8092,6 +8047,18 @@
     <loc>https://xlarms.us/product.html?sku=CCI52</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CCI5200</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CCI5201</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CCI5202</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CCI5204</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CCI5205</loc>
   </url>
   <url>
@@ -8099,6 +8066,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CCI5220S</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CCI5221</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CCI5230</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CCI5230S</loc>
@@ -8362,9 +8335,6 @@
     <loc>https://xlarms.us/product.html?sku=CH79920</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CH79959</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CH93820</loc>
   </url>
   <url>
@@ -8390,9 +8360,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CHR801-03117-00</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CHR801-03178-00</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CHR801-03179-00</loc>
@@ -8464,9 +8431,6 @@
     <loc>https://xlarms.us/product.html?sku=CHR801-15025-01</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CHR801-15026-01</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CHR801-15027-01</loc>
   </url>
   <url>
@@ -8494,6 +8458,9 @@
     <loc>https://xlarms.us/product.html?sku=CHR810-00012-01</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CIM1911</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CIM1911N00</loc>
   </url>
   <url>
@@ -8512,10 +8479,16 @@
     <loc>https://xlarms.us/product.html?sku=CIMCA850</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CIMPP400</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CIMPP400MALO</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CIMPP9MMNTH</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CIMPREACHER</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CITBTACS1218</loc>
@@ -8641,6 +8614,9 @@
     <loc>https://xlarms.us/product.html?sku=CKSMMP2-509DT</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CKSMMP2-ACRODT</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CKSMMP2-EPSCDT</loc>
   </url>
   <url>
@@ -8669,9 +8645,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CKWALTHPDP-MRMSC</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CKWALTHPDP-RMRDT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CLDEPL-D-BLK</loc>
@@ -8731,13 +8704,13 @@
     <loc>https://xlarms.us/product.html?sku=CMC81621</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CMC81622</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CMC81623</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CMC81626</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CMC81720</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CMC81722</loc>
@@ -8782,9 +8755,6 @@
     <loc>https://xlarms.us/product.html?sku=CMMG10AE30F-AB</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CMMG22BA627</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CMMG28A670C-AB</loc>
   </url>
   <url>
@@ -8819,9 +8789,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CMMG38CA6DC</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CMMG45A150F-MB</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CMMG54AA847-AB</loc>
@@ -8953,9 +8920,6 @@
     <loc>https://xlarms.us/product.html?sku=CMT01-01830</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CMT01-02060</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CMT01-3000076</loc>
   </url>
   <url>
@@ -9050,9 +9014,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CMTLG443G</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CMTLG459</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CMTLG489</loc>
@@ -9208,9 +9169,6 @@
     <loc>https://xlarms.us/product.html?sku=CPFN509-ACRO-ST</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CPFN509-EPS</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CPFN509-RSH</loc>
   </url>
   <url>
@@ -9301,6 +9259,9 @@
     <loc>https://xlarms.us/product.html?sku=CPRD-STKR-PMO-RD-MR</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CPRMR-ACRO-XL-ST</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CPRMR-EPS</loc>
   </url>
   <url>
@@ -9323,6 +9284,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CPSG69-RSH-FIL</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CPSGRX-509T-ST</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CPSGRX-EPS</loc>
@@ -9568,9 +9532,6 @@
     <loc>https://xlarms.us/product.html?sku=CRK9920B</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CRKK430GKP</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CRKK430KXP</loc>
   </url>
   <url>
@@ -9646,6 +9607,12 @@
     <loc>https://xlarms.us/product.html?sku=CRPFAM9B</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CRU1000</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CRU1001</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CRU1002</loc>
   </url>
   <url>
@@ -9661,7 +9628,13 @@
     <loc>https://xlarms.us/product.html?sku=CRU1019</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CRU1020</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CRU1022</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CRU1023</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CRU1026</loc>
@@ -9682,7 +9655,13 @@
     <loc>https://xlarms.us/product.html?sku=CRU1112</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CRU1115</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CRU1135</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CRU1151</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CRU1154</loc>
@@ -9692,6 +9671,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CRU1261</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CRU1262</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CRU1276</loc>
@@ -9712,7 +9694,13 @@
     <loc>https://xlarms.us/product.html?sku=CRU1335</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CRU1373</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CRU1399</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CRU1400</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CRU1401</loc>
@@ -9725,9 +9713,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CRU1459</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CRU1460</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CRU1461</loc>
@@ -9761,9 +9746,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CS20KJ</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CS20MWC</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CS20NPF</loc>
@@ -9994,7 +9976,13 @@
     <loc>https://xlarms.us/product.html?sku=CT1972CCS</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CT2020RG</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CT2020XE</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CT2020XE-OR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CT2020XE-TT</loc>
@@ -10207,16 +10195,10 @@
     <loc>https://xlarms.us/product.html?sku=CTLE6920-EPRII</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CTLE6920-EPRII-PRO</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CTLE6920-EPRII-PRO-CK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CTLE6921CK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CTLE6933CK</loc>
+    <loc>https://xlarms.us/product.html?sku=CTLE6920SOCOM</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CTM4P6930</loc>
@@ -10264,19 +10246,28 @@
     <loc>https://xlarms.us/product.html?sku=CTPYTHON-SM3RTS</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CTPYTHON-SP2WCTS</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CTPYTHON-SP3WTS</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CTPYTHON-SP4WFT-G</loc>
+    <loc>https://xlarms.us/product.html?sku=CTPYTHON-SP5WTS</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CTPYTHON-SP5WTS</loc>
+    <loc>https://xlarms.us/product.html?sku=CTPYTHON-SP8WTS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CTPYTHON-TTM3NS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CTSP301328</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CTVIPER-BP3WRR</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CTVIPER-BP4WRR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CTVIPER-SP3WRR</loc>
@@ -10411,9 +10402,6 @@
     <loc>https://xlarms.us/product.html?sku=CZ01670</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=CZ05081</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=CZ06092</loc>
   </url>
   <url>
@@ -10427,9 +10415,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CZ06455</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=CZ06456</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CZ06459</loc>
@@ -10519,6 +10504,9 @@
     <loc>https://xlarms.us/product.html?sku=CZ45702359</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=CZ45702402</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=CZ45702408</loc>
   </url>
   <url>
@@ -10595,6 +10583,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CZ7591215</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=CZ7591220</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=CZ7591244</loc>
@@ -10915,10 +10906,19 @@
     <loc>https://xlarms.us/product.html?sku=DBF1080W001</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=DBF1758K001</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=DBF1780K991</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=DBF1780V281</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DBF191AB211</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=DBFK1717K005</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DBSTA101B</loc>
@@ -11059,7 +11059,16 @@
     <loc>https://xlarms.us/product.html?sku=DD01-005-10002</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=DD02-088-00385-067</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=DD02-088-06027-011</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=DD02-128-02081-047</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=DD02-128-02267-047</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DD02-128-02338-047</loc>
@@ -11081,6 +11090,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DD03-020-16514</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=DD03-021-15136</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DD03-021-30029</loc>
@@ -11119,6 +11131,9 @@
     <loc>https://xlarms.us/product.html?sku=DD21-091-04179-011</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=DD23-004-20154-047</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=DD50-179-10084-006</loc>
   </url>
   <url>
@@ -11135,6 +11150,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DFFS-M-GRY</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=DFKFG-BLK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=DFKFG-FDE</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DFKFG-GRY</loc>
@@ -11159,9 +11180,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DLEAD4222ES4-22</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=DLEADWT-070-22</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DLEADWT-325-22</loc>
@@ -11218,12 +11236,6 @@
     <loc>https://xlarms.us/product.html?sku=DNZ12044</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=DNZ18700</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=DNZ20700</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=DNZ30550</loc>
   </url>
   <url>
@@ -11243,9 +11255,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DNZ54500</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=DNZ56500</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DNZ58500</loc>
@@ -11296,7 +11305,7 @@
     <loc>https://xlarms.us/product.html?sku=DNZPRBAR</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=DNZPRRUG</loc>
+    <loc>https://xlarms.us/product.html?sku=DNZPRMAR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DNZPRW7S</loc>
@@ -11318,6 +11327,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DPMSAR-101653</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=DPMSDP51655164074</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=DPMSDP51655189393</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DPMSDP51655225433</loc>
@@ -11557,9 +11572,6 @@
     <loc>https://xlarms.us/product.html?sku=DSG213KA3TZ0</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=DSG216KJ3TZ0</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=DSG219KJ2XZ0</loc>
   </url>
   <url>
@@ -11627,9 +11639,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DSGN38BJ02Z0</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=DSGN38BJ2WZ0</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DSGN38BJ7FZ0</loc>
@@ -11731,9 +11740,6 @@
     <loc>https://xlarms.us/product.html?sku=DY7580</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=DY980040-446</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=DY980340-342</loc>
   </url>
   <url>
@@ -11830,9 +11836,6 @@
     <loc>https://xlarms.us/product.html?sku=DYRDY9Z-TTPRP-TR</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=DYREX1400-12-24</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=DYRMELIK9-NG-TR</loc>
   </url>
   <url>
@@ -11852,9 +11855,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DYRRANX-12-45</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=DYRTM22-STAN-PINK-18</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=DYRUP-DY9ISL-AG</loc>
@@ -11932,9 +11932,6 @@
     <loc>https://xlarms.us/product.html?sku=EA391088</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=EA391089</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=EA391093</loc>
   </url>
   <url>
@@ -11945,9 +11942,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=EA392060</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=EA395025</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=EA395029</loc>
@@ -11969,9 +11963,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=EA395063</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=EA395065</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=EA395068</loc>
@@ -12061,9 +12052,6 @@
     <loc>https://xlarms.us/product.html?sku=ENEA37</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ENEA41</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=ENEA42</loc>
   </url>
   <url>
@@ -12104,9 +12092,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=EOEXPS3-0TAN</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=EOEXPS3-1</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=EOEXPS3-1TAN</loc>
@@ -12161,9 +12146,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=EOT-OGL-C-T</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=EOVDU1-6FFSR1G</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=EOVDU1-6FFSR3G</loc>
@@ -12319,6 +12301,9 @@
     <loc>https://xlarms.us/product.html?sku=ESD-SL-ORG</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=ESD-SL-RG</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=ESD-SL-RG-QD</loc>
   </url>
   <url>
@@ -12326,9 +12311,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ESD-SL-WG</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=ESDEFG-1-5-BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ETSCAM-45HP</loc>
@@ -12520,13 +12502,22 @@
     <loc>https://xlarms.us/product.html?sku=F28GT8</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=F300BLKMB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=F300WMBHC</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=F308A</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=F308B</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=F357B</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=F380AP</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=F380APHP</loc>
@@ -12562,10 +12553,19 @@
     <loc>https://xlarms.us/product.html?sku=F45T500</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=F57FMJ40</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=F57JF35</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=F65CMBHC</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=F762X39A</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=F9AP</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FA1083783</loc>
@@ -12823,6 +12823,9 @@
     <loc>https://xlarms.us/product.html?sku=FEAE6ARC1</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FEAE9SJPC1</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FEC10A</loc>
   </url>
   <url>
@@ -12856,6 +12859,9 @@
     <loc>https://xlarms.us/product.html?sku=FEF164RS</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FEF203RS</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FEF203SS2</loc>
   </url>
   <url>
@@ -12887,6 +12893,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FEF270FS2</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=FEF270TFS2</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FEF3006FS1</loc>
@@ -13045,6 +13054,9 @@
     <loc>https://xlarms.us/product.html?sku=FEH2006</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FEH20075BX</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FEH2008BX</loc>
   </url>
   <url>
@@ -13102,13 +13114,13 @@
     <loc>https://xlarms.us/product.html?sku=FEHVF128</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FEHVF12H5</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FEHVF12H6</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FEHVF12H75</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=FELG30301</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FELG3030CATT</loc>
@@ -13246,10 +13258,10 @@
     <loc>https://xlarms.us/product.html?sku=FEP771</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=FEP9HST1S</loc>
+    <loc>https://xlarms.us/product.html?sku=FEPB127LRS</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=FEPB127LRS</loc>
+    <loc>https://xlarms.us/product.html?sku=FEPB127RS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FEPB131RS</loc>
@@ -13309,6 +13321,9 @@
     <loc>https://xlarms.us/product.html?sku=FEPFCX139F5</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FEPFCX156F5</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FEPFCX157F4</loc>
   </url>
   <url>
@@ -13357,6 +13372,9 @@
     <loc>https://xlarms.us/product.html?sku=FEPTDX258567</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FEPWBTSSX20939</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FEPWBX1342</loc>
   </url>
   <url>
@@ -13369,10 +13387,16 @@
     <loc>https://xlarms.us/product.html?sku=FEPWBX134BB</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FEPWBX1421</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FEPWBX1422</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FEPWBX1423</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=FEPWBX1424</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FEPWBX1474</loc>
@@ -13381,7 +13405,7 @@
     <loc>https://xlarms.us/product.html?sku=FEPWBX2092</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=FEPWBX2853</loc>
+    <loc>https://xlarms.us/product.html?sku=FEPWBX2094</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FEPWBXH1433</loc>
@@ -13411,6 +13435,15 @@
     <loc>https://xlarms.us/product.html?sku=FEPWUX20924</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FERRS1382</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=FERRS1383</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=FERRS1384</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FERRS2093</loc>
   </url>
   <url>
@@ -13432,16 +13465,28 @@
     <loc>https://xlarms.us/product.html?sku=FESH129RS</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FESS12H18</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FESS12H75</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FESS12H8</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FESS12L175</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=FESS12L18</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FESS12L75</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FESS12L8</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=FETCB223SP</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FETG1210075</loc>
@@ -13606,9 +13651,6 @@
     <loc>https://xlarms.us/product.html?sku=FEWF4136</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=FEWM52332</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=FF13061</loc>
   </url>
   <url>
@@ -13645,6 +13687,9 @@
     <loc>https://xlarms.us/product.html?sku=FMKG49B</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FMKG49BJ</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FMKG49PREB</loc>
   </url>
   <url>
@@ -13652,6 +13697,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FMKG49TB</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=FMKG49TBB</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FMKG49TBJ</loc>
@@ -13672,6 +13720,9 @@
     <loc>https://xlarms.us/product.html?sku=FMKG9C1G2BSC</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FMKG9C1G2BSS</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FMKG9C1G2BSSCM</loc>
   </url>
   <url>
@@ -13687,13 +13738,13 @@
     <loc>https://xlarms.us/product.html?sku=FMKG9C1G2TBSC</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=FMKG9C1G2TBSSCM</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=FMKGAG1BGB</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FMKGAG1BJ</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=FMKGAR1E</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FN20-100037</loc>
@@ -13708,10 +13759,10 @@
     <loc>https://xlarms.us/product.html?sku=FN20-100505</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=FN36-100658</loc>
+    <loc>https://xlarms.us/product.html?sku=FN36318</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=FN36318</loc>
+    <loc>https://xlarms.us/product.html?sku=FN36320</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FN3868929352</loc>
@@ -13799,9 +13850,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FNXFX-HL45R</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=FNXFX-HM23V2</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FNXFX-HM50RV2</loc>
@@ -13927,7 +13975,7 @@
     <loc>https://xlarms.us/product.html?sku=FORTREV-II-15-ML</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=FORTSHIFT-VG-ML</loc>
+    <loc>https://xlarms.us/product.html?sku=FORTSHIFT-HNDSTP-ML-CF</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=FORTSLS-50-ODG</loc>
@@ -14245,9 +14293,6 @@
     <loc>https://xlarms.us/product.html?sku=GAM62124701554</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=GAM62124702554</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=GAM621258854</loc>
   </url>
   <url>
@@ -14404,9 +14449,6 @@
     <loc>https://xlarms.us/product.html?sku=GBRSGEAR-LERN-ET-BLK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=GBRSGEAR-SBS-BK</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=GBRSGEAR-SBS-CB</loc>
   </url>
   <url>
@@ -14419,13 +14461,7 @@
     <loc>https://xlarms.us/product.html?sku=GBRSGEAR-SPMP-BR-MC</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=GBRSGEARHOLIWBGLK1719R</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=GBRSHOLIWBSGP320X300UR</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=GBRSHOLSIWBSIGMACR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GCGFB01-K01</loc>
@@ -14458,6 +14494,9 @@
     <loc>https://xlarms.us/product.html?sku=GEI05-1087</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=GEI05-1088</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=GEI05-157</loc>
   </url>
   <url>
@@ -14477,6 +14516,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GEI05-284B</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GEI05-2991</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GEI05-313S</loc>
@@ -14500,19 +14542,16 @@
     <loc>https://xlarms.us/product.html?sku=GEI05-495</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=GEI05-575S</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=GEI05-664B</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GEI05-792B</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=GEI05-792S</loc>
+    <loc>https://xlarms.us/product.html?sku=GEI05-807B</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=GEI05-807B</loc>
+    <loc>https://xlarms.us/product.html?sku=GEI05-887</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GEI08-162B</loc>
@@ -14591,9 +14630,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GG1403-00</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=GG150194</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GG150204</loc>
@@ -14737,6 +14773,12 @@
     <loc>https://xlarms.us/product.html?sku=GGP10872</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=GGP15005</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GGP15015</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=GGP15025</loc>
   </url>
   <url>
@@ -14758,7 +14800,13 @@
     <loc>https://xlarms.us/product.html?sku=GGP460114</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=GGP601514</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=GGP60152TAA</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GGP60155TAA</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GGP602002</loc>
@@ -14809,9 +14857,6 @@
     <loc>https://xlarms.us/product.html?sku=GGP90355</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=GGPBARRELG175TBN</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=GGPBARRELP320CTBN</loc>
   </url>
   <url>
@@ -14846,12 +14891,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GGPGGPSCKG17G19</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=GGPGGPSLIGHTRCVRBS</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=GGPGGPSPG43V1BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GGPGTG038014</loc>
@@ -14941,6 +14980,9 @@
     <loc>https://xlarms.us/product.html?sku=GHBSRBLK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=GHEDGETK</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=GHEETIK</loc>
   </url>
   <url>
@@ -14977,6 +15019,9 @@
     <loc>https://xlarms.us/product.html?sku=GHOANGEL30</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=GHOANGELTK</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=GHOBMSRBLK</loc>
   </url>
   <url>
@@ -14993,6 +15038,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GHOGL19LOVIZ4BLK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GHOGL43X48LOVIZ2BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GHOPLUS5ARPMAGM3BLK</loc>
@@ -15059,9 +15107,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GL79012</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=GLAA11001</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLAA11002</loc>
@@ -15274,6 +15319,9 @@
     <loc>https://xlarms.us/product.html?sku=GLOBEL8606110608093</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=GLOGO850003223346</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=GLOSRL8698779950637</loc>
   </url>
   <url>
@@ -15292,7 +15340,10 @@
     <loc>https://xlarms.us/product.html?sku=GLOSRL8698779951054</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=GLOSRL8698779959166</loc>
+    <loc>https://xlarms.us/product.html?sku=GLOSRL8698779955748</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLOSRL8698779957674</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLOSRL8698779960902</loc>
@@ -15320,6 +15371,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLP61950203</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLP61950B01DC8A3</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLP64550B01DC8A3</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLP64550B03DC8A3</loc>
@@ -15364,9 +15421,6 @@
     <loc>https://xlarms.us/product.html?sku=GLPV2350201MOS</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=GLPV4550201</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=GLPV4559201</loc>
   </url>
   <url>
@@ -15374,6 +15428,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLPX4350201FRMOS</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLPX4350203FRMOS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLPX4350203MOSH2</loc>
@@ -15557,6 +15614,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLSP07079</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLSP07165</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLSP07186</loc>
@@ -15805,7 +15865,25 @@
     <loc>https://xlarms.us/product.html?sku=GLUV1950703XPUPFDSCT</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=GLUV2150201MOS</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLUV2650201</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLUV4450101</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=GLUX4350201FR</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLUX4350201FRMOS</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLUX4350203FR</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLUX4350203FRMOS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLUX4350204FRBBGM-SCT</loc>
@@ -15835,7 +15913,13 @@
     <loc>https://xlarms.us/product.html?sku=GLUX4350204R15-HUSHSCT</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=GLUX4350204R1580DAYSCT</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=GLUX4350204R1580NITSCT</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GLUX4350204R15BBMPTSCT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GLUX4350204R15GRND-SCT</loc>
@@ -15896,6 +15980,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GOGPS-F500CRN</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=GOGPS-PC15</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GOGPS-SRC30</loc>
@@ -15995,9 +16082,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GRP197892004770</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=GRP197892004787</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=GRP197892004794</loc>
@@ -16459,10 +16543,10 @@
     <loc>https://xlarms.us/product.html?sku=H80809</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=H80927</loc>
+    <loc>https://xlarms.us/product.html?sku=H8090</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=H80927-AMAX</loc>
+    <loc>https://xlarms.us/product.html?sku=H80927</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=H8093</loc>
@@ -16490,9 +16574,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=H80990</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=H80994</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=H81030</loc>
@@ -16990,6 +17071,9 @@
     <loc>https://xlarms.us/product.html?sku=H9245</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=H92755</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=H92782</loc>
   </url>
   <url>
@@ -17131,13 +17215,34 @@
     <loc>https://xlarms.us/product.html?sku=HE22999MB6AS</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=HE22B16</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HE22B16AS</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=HE22B6</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HE22MB16</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HE22MB16AS</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HE22MB6</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HE22MB9</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HE22MB9AS</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HE331-0002-02</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HE38B2RWP</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HE38B2WP</loc>
@@ -17212,6 +17317,9 @@
     <loc>https://xlarms.us/product.html?sku=HENH001PGHRP-22</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=HENH001R-22</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=HENH001R-22M</loc>
   </url>
   <url>
@@ -17222,6 +17330,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH001T-22M</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HENH001TL-250</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH001TP-22</loc>
@@ -17254,7 +17365,13 @@
     <loc>https://xlarms.us/product.html?sku=HENH001Y-22M</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=HENH002B</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=HENH002VWP</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HENH003T</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH003TM</loc>
@@ -17299,9 +17416,6 @@
     <loc>https://xlarms.us/product.html?sku=HENH004SAT</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=HENH004SE2</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=HENH004SEM</loc>
   </url>
   <url>
@@ -17317,9 +17431,6 @@
     <loc>https://xlarms.us/product.html?sku=HENH004SV</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=HENH004SY</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=HENH004TX</loc>
   </url>
   <url>
@@ -17330,6 +17441,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH006G</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HENH006GC</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH006GCL</loc>
@@ -17374,7 +17488,13 @@
     <loc>https://xlarms.us/product.html?sku=HENH009G-360BH</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=HENH009GAW</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=HENH009GAW-360BH</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HENH009GBLX-3030</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH009PGR-360</loc>
@@ -17407,6 +17527,12 @@
     <loc>https://xlarms.us/product.html?sku=HENH012GCRCC</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=HENH012GM</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HENH012GMAW</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=HENH012GMCC</loc>
   </url>
   <url>
@@ -17437,7 +17563,13 @@
     <loc>https://xlarms.us/product.html?sku=HENH012PGR-44M</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=HENH014-65</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=HENH014S-223</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HENH014S-65</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH014WL-223</loc>
@@ -17459,9 +17591,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH015-350</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=HENH015-357</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH015-360BH</loc>
@@ -17522,9 +17651,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH018XAH-410</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=HENH023-450</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HENH024-360BH</loc>
@@ -17605,7 +17731,19 @@
     <loc>https://xlarms.us/product.html?sku=HEXHXID4-GLK17-GRN</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=HFR140</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HFR240</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HFR260</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=HFR390</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HFR400</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HFR420</loc>
@@ -17681,6 +17819,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HK81001097</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HK81001098</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HK81001099</loc>
@@ -17767,9 +17908,6 @@
     <loc>https://xlarms.us/product.html?sku=HK81001256</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=HK81001350</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=HK81001352</loc>
   </url>
   <url>
@@ -17828,6 +17966,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HKS587A</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HKSCA44</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HKSDSA</loc>
@@ -18191,9 +18332,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HOWHCRA25CRUSGMDT</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=HOWHCRA72507USGMDT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HOWHFN243PR</loc>
@@ -18613,9 +18751,6 @@
     <loc>https://xlarms.us/product.html?sku=HSARO-EVO-GR2</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=HSARO-EVO-RD2</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=HSARO-EVO-SPR-GD</loc>
   </url>
   <url>
@@ -18707,6 +18842,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HSG16PT01OD</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=HSG16TA01BK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HSGI112R00MC</loc>
@@ -19012,9 +19150,6 @@
     <loc>https://xlarms.us/product.html?sku=HSPBELTD3OUTERDSB1XLBK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=HSPD3CRX-1-1-GRY</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=HSPFP-2-1-BLK</loc>
   </url>
   <url>
@@ -19033,9 +19168,6 @@
     <loc>https://xlarms.us/product.html?sku=HSPHARN-X-KIT-1-1-COY</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=HSPMINS-SMG-2-1-BLK</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=HSPPOUCH-RM-MP2-2-1-MC</loc>
   </url>
   <url>
@@ -19046,9 +19178,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HSPSLG-D3-PRO-1-1-MC</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=HSPSLG-D3-SLM-1-1-BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HSPSLG-D3-SLM-1-1-COY</loc>
@@ -19091,9 +19220,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HSPTPC-IC-CB-1-2MD-MCB</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=HSPTPC-IC-TRMPMP213BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=HSPTPC-IC-TRMPMP213MC</loc>
@@ -19249,9 +19375,6 @@
     <loc>https://xlarms.us/product.html?sku=INFIF71014</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=INILM150</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=INILM1911</loc>
   </url>
   <url>
@@ -19276,9 +19399,6 @@
     <loc>https://xlarms.us/product.html?sku=ITPA03</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ITPM01</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=ITPM04</loc>
   </url>
   <url>
@@ -19291,7 +19411,10 @@
     <loc>https://xlarms.us/product.html?sku=IWIMFK1214</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=IWIZ15SPR18</loc>
+    <loc>https://xlarms.us/product.html?sku=IWIZ15ARD516</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=IWIZ25AST16308</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=JK-MD-HDBE12BCS</loc>
@@ -19381,6 +19504,9 @@
     <loc>https://xlarms.us/product.html?sku=JTSJAGPRSM25B</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=JTSJAGPRSM25R</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=JTSJAGPRSM30R</loc>
   </url>
   <url>
@@ -19397,9 +19523,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KAK304-1010-003</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=KAK410-1702-015</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KAK410-2103-001</loc>
@@ -19540,6 +19663,9 @@
     <loc>https://xlarms.us/product.html?sku=KBAR1313SF</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=KBAR1478BP</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=KBAR1480</loc>
   </url>
   <url>
@@ -19561,12 +19687,6 @@
     <loc>https://xlarms.us/product.html?sku=KBAR34062FG8</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KBAR9909</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=KBAR9909MIL</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=KBAR9919</loc>
   </url>
   <url>
@@ -19585,9 +19705,6 @@
     <loc>https://xlarms.us/product.html?sku=KBAR9936</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KBAR9939</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=KBARBK18</loc>
   </url>
   <url>
@@ -19600,10 +19717,13 @@
     <loc>https://xlarms.us/product.html?sku=KBAREK50</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KDGKIN5-140</loc>
+    <loc>https://xlarms.us/product.html?sku=KCICDIP-0036-17-B</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KDGKIN5-200</loc>
+    <loc>https://xlarms.us/product.html?sku=KCICDIP-003943</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KDGKIN5-140</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KDGKIN5-220</loc>
@@ -19657,9 +19777,6 @@
     <loc>https://xlarms.us/product.html?sku=KER1324</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KER1365</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=KER1365M81</loc>
   </url>
   <url>
@@ -19682,6 +19799,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KER1409</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KER1414</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KER1423</loc>
@@ -19712,6 +19832,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KER1660KC</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KER1660OL</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KER1660USA</loc>
@@ -19760,6 +19883,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KER3455</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KER4007</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KER6000</loc>
@@ -19978,9 +20104,6 @@
     <loc>https://xlarms.us/product.html?sku=KIM3600004</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KIM3600006</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=KIM3600007</loc>
   </url>
   <url>
@@ -20009,6 +20132,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KIM3700826</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KIM4000939</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KIM4100300</loc>
@@ -20099,9 +20225,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KLBPOC222</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=KLBRC-12</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KLBRC-20</loc>
@@ -20311,6 +20434,9 @@
     <loc>https://xlarms.us/product.html?sku=KRKV45-3CWD00</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=KRKV45-3PBL00</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=KRKV45-CAP20</loc>
   </url>
   <url>
@@ -20326,7 +20452,7 @@
     <loc>https://xlarms.us/product.html?sku=KRKV45-PBL30-N</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KRKV45-PFD30-N</loc>
+    <loc>https://xlarms.us/product.html?sku=KRKV90-3CAP00</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KRKV90-3CBL00</loc>
@@ -20336,6 +20462,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KRKV90-3CFD00</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KRKV90-3CRD00</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KRKV90-3CRD01</loc>
@@ -20351,6 +20480,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KRKV90-3PBL01</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KRKV90-3PFD00</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KRKV90-3PRD01</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KRKV90-CBL20-N</loc>
@@ -20404,16 +20539,22 @@
     <loc>https://xlarms.us/product.html?sku=KRKVA-MX2K90BL00</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=KRKVA-MX2K90BL01</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=KRKVA-SRKBL00</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KRKVA-VMRBK01</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=KRKVA-VMRFD01</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=KSA00001</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KSA00008</loc>
+    <loc>https://xlarms.us/product.html?sku=KSA035MG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KSA035MOBU-P</loc>
@@ -20434,13 +20575,28 @@
     <loc>https://xlarms.us/product.html?sku=KSA2150-M81</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=KSA2152</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=KSA2158</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KSA2159</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KSA2160BSC</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KSA2161</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KSA2162</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KSA2168</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KSA2170</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KSA2172</loc>
@@ -20455,7 +20611,7 @@
     <loc>https://xlarms.us/product.html?sku=KSA2185</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KSA2221</loc>
+    <loc>https://xlarms.us/product.html?sku=KSA2220</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KSA2225</loc>
@@ -20464,16 +20620,16 @@
     <loc>https://xlarms.us/product.html?sku=KSA2226</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=KSA2238</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=KSA2240</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=KSA2245</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=KSA2252</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=KSA2302</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=KSA2341</loc>
+    <loc>https://xlarms.us/product.html?sku=KSA2280</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KSA2343</loc>
@@ -20564,9 +20720,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KTP15TANCA</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=KTP17BLKOPTIC</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=KTPLR1310</loc>
@@ -20791,6 +20944,9 @@
     <loc>https://xlarms.us/product.html?sku=LAG6016</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=LAG70000</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=LAG70001</loc>
   </url>
   <url>
@@ -20798,6 +20954,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LAG70050</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LAG70202</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LAG70300</loc>
@@ -20833,9 +20992,6 @@
     <loc>https://xlarms.us/product.html?sku=LAN01-FA-223-PATROL</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=LAN01-HG-006-SPADA-ML</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=LAN01-MSPEC-GT-INT</loc>
   </url>
   <url>
@@ -20843,9 +20999,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LAN01-MSPEC-GT-RIF-1</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=LAN01-PKIT-LP</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LAN01-UP-556-LATCH</loc>
@@ -21037,9 +21190,6 @@
     <loc>https://xlarms.us/product.html?sku=LAS981-0051</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=LAS981-0054</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=LAS981-0055</loc>
   </url>
   <url>
@@ -21086,9 +21236,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LAS981-0204</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=LAS981-0208</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LAS981-0209</loc>
@@ -21172,10 +21319,22 @@
     <loc>https://xlarms.us/product.html?sku=LBARBGR</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=LBARBLT-RFB</loc>
+    <loc>https://xlarms.us/product.html?sku=LBARBNT308</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LBARBRP</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LBARBRPS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LBARBUFF-9MM</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LBARBUFF-H1</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LBARBUFF-H2</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LBARBUFF-H3</loc>
@@ -21283,7 +21442,13 @@
     <loc>https://xlarms.us/product.html?sku=LBARSLDT20PK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=LBARSPRG</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=LBARSWIV</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LBARTPS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LBBAR075P</loc>
@@ -21301,10 +21466,19 @@
     <loc>https://xlarms.us/product.html?sku=LBMBT04POS</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=LBMBUF002-CG</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LBMBUF002-RED</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=LBMBUF002-WB</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LBMILBUF002</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LBMILBUFKT-CG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LBPBT-BLK</loc>
@@ -21542,9 +21716,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LIMB10551</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=LIMB10826</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LIMB10829</loc>
@@ -21817,13 +21988,7 @@
     <loc>https://xlarms.us/product.html?sku=LP177094</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=LP177095</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=LP177096</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=LP177154</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LP177332</loc>
@@ -21913,6 +22078,9 @@
     <loc>https://xlarms.us/product.html?sku=LP183839</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=LP183847</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=LP183848</loc>
   </url>
   <url>
@@ -21926,9 +22094,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LP183857</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=LP183858</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LP183859</loc>
@@ -22117,22 +22282,25 @@
     <loc>https://xlarms.us/product.html?sku=LP65416</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=LPM-2001</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=LPM-2005</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LSLCH-MPX-8</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LUTH22LR-BL-B18-16</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=LUTH308-BT-01H</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=LUTH308-CS-10A</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=LUTHBA-F14-7C</loc>
+    <loc>https://xlarms.us/product.html?sku=LUTH308-UR-05A</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=LUTHBC-A-223T</loc>
+    <loc>https://xlarms.us/product.html?sku=LUTH9MM-M-BAP</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LUTHBL-06-A1</loc>
@@ -22162,6 +22330,12 @@
     <loc>https://xlarms.us/product.html?sku=LUTHFK-A2</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=LUTHFTT-EA1</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LUTHGB-LP750</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=LUTHHG-A2</loc>
   </url>
   <url>
@@ -22171,13 +22345,25 @@
     <loc>https://xlarms.us/product.html?sku=LUTHHG-ML</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=LUTHLR-08B</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=LUTHLR-11L</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LUTHLR-25A1</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=LUTHMBA-1K</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LUTHMBA-3F</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=LUTHMBA-5F</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LUTHPG-01</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LUTHTL-GSK</loc>
@@ -22202,6 +22388,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LUTHUR-21A-R</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=LUTHUR-21K</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=LW200-0072A01</loc>
@@ -22360,7 +22549,7 @@
     <loc>https://xlarms.us/product.html?sku=MCG171000A</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MCG20111800A</loc>
+    <loc>https://xlarms.us/product.html?sku=MCG20112200A</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MCGBRBDA13B</loc>
@@ -22397,6 +22586,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MCGCG4510B</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MCGCGOV10N</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MCGCGOV38B</loc>
@@ -22558,9 +22750,6 @@
     <loc>https://xlarms.us/product.html?sku=MDT105826-FDE</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MDT105828-BLK</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MDT106013-BLK</loc>
   </url>
   <url>
@@ -22598,9 +22787,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MDT107251-BLK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MDT107320-BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MDT107734-BLK</loc>
@@ -23188,9 +23374,6 @@
     <loc>https://xlarms.us/product.html?sku=MFTH5-GL-3-WL-7</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MFTH5-SFD-3-WL-7</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MFTH5-SIG-3-WL7</loc>
   </url>
   <url>
@@ -23362,9 +23545,6 @@
     <loc>https://xlarms.us/product.html?sku=MGAIM74N</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGAM16A2GLOCK23BLK</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGAM2556MOD2BLK30</loc>
   </url>
   <url>
@@ -23452,9 +23632,6 @@
     <loc>https://xlarms.us/product.html?sku=MGAM556MODCSMOM30</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGAM556MODCSPR30</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGAM556MODCYLW30</loc>
   </url>
   <url>
@@ -23471,9 +23648,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGAMA2A320STICKBLK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGAMA2AICBLK5</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGAMA2AICSBLK12</loc>
@@ -23512,6 +23686,9 @@
     <loc>https://xlarms.us/product.html?sku=MGARM49215</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGARM54171</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGARMFG22MA</loc>
   </url>
   <url>
@@ -23546,6 +23723,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGASC68-25RD-SS-FDE</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGASC9MM-32RD-SS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGATIGERMM1911</loc>
@@ -23600,6 +23780,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGBFM13355</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGBFM13552</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGBFM14077</loc>
@@ -23674,13 +23857,16 @@
     <loc>https://xlarms.us/product.html?sku=MGBRJMAPXCARRY8</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGBRJMM9A317</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGBRJMU22</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGBRN112044602</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGBRN112055190</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGBRN112055192</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGBRZ358-0002-00</loc>
@@ -23746,6 +23932,9 @@
     <loc>https://xlarms.us/product.html?sku=MGCAMA943A</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGCD470-124</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGCHPCF470-003</loc>
   </url>
   <url>
@@ -23759,12 +23948,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGCMCM-PM-38FS10</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGCMCM-PM-45FS8-B</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGCMCM-RPM-45FS8-B</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGCMMG22AFC2B</loc>
@@ -23854,9 +24037,6 @@
     <loc>https://xlarms.us/product.html?sku=MGDD13-072-00160-006</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGDD13-072-16539-006</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGDM1009041178CPD</loc>
   </url>
   <url>
@@ -23887,6 +24067,9 @@
     <loc>https://xlarms.us/product.html?sku=MGDM2062041205CPD</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGDM2065041206CPD</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGDM2068041207CPD</loc>
   </url>
   <url>
@@ -23897,6 +24080,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGDM3023002178CPD</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGDM3023003175CPD</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGDM3023004175CPD</loc>
@@ -23920,7 +24106,13 @@
     <loc>https://xlarms.us/product.html?sku=MGDM3062041205CPD</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGDM3209041178CPD</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGDM5X35041178CPD</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGDRM1008041178CPD</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGDRM1040041172CPD</loc>
@@ -23965,6 +24157,9 @@
     <loc>https://xlarms.us/product.html?sku=MGDRM4X650F41176CPD</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGDRM5X08041178CPD</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGDRM5X230F41188CPD</loc>
   </url>
   <url>
@@ -23981,9 +24176,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGDYRDXA-15-ZXC</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGEA111002</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGEB847</loc>
@@ -24133,6 +24325,12 @@
     <loc>https://xlarms.us/product.html?sku=MGGL3213</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGGL33812</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGGL33814</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGGL3606</loc>
   </url>
   <url>
@@ -24145,7 +24343,10 @@
     <loc>https://xlarms.us/product.html?sku=MGGL4306E</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGGL47459</loc>
+    <loc>https://xlarms.us/product.html?sku=MGGL47290</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGGL47462</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGGL47487</loc>
@@ -24166,10 +24367,16 @@
     <loc>https://xlarms.us/product.html?sku=MGGL65280</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGGL65282</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGGL65611</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGGL74058</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGGL74198</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGGL74201</loc>
@@ -24194,6 +24401,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGGO197892029070</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGGO197892029087</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGGO197892031172</loc>
@@ -24266,9 +24476,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGGRP8588005940085</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGGRP8588005940160</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGGRP8588005940191</loc>
@@ -24352,6 +24559,12 @@
     <loc>https://xlarms.us/product.html?sku=MGHK50223214</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGHK50227869</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGHK50248618</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGHK50253428</loc>
   </url>
   <url>
@@ -24380,9 +24593,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGHK50259147</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGHK51000470</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGHK51000488</loc>
@@ -24434,6 +24644,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGKCI-MZ010</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGKCI-MZ011</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGKCI-MZ012</loc>
@@ -24628,6 +24841,9 @@
     <loc>https://xlarms.us/product.html?sku=MGLSL5-G2-30-CLR</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGLSL5-G2-30-SMK</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGLSL5AWML-05-20-FDE</loc>
   </url>
   <url>
@@ -24656,6 +24872,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGLSL5L-G2-15-30-FDE</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGLSL5L-G2-15-30-SMK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGLSL7-10-CLR</loc>
@@ -24704,9 +24923,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGMDT102088-BLK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGMDT102089-BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGMDT102143-BLK</loc>
@@ -24814,12 +25030,6 @@
     <loc>https://xlarms.us/product.html?sku=MGMFTEXDPM556-W-BL</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGMFTEXDPM556D-AMFV</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGMFTEXDPM556D-DTM</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGMFTEXDPM556D-GWR</loc>
   </url>
   <url>
@@ -24830,9 +25040,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGMFTEXDPM556D-RU</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGMFTEXDPM556DAFPSD</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGMFTEXDPM556DGF</loc>
@@ -24865,10 +25072,16 @@
     <loc>https://xlarms.us/product.html?sku=MGMPI1100</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGMPI1137</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGMPI1168BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGMPI1169BLK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGMPI1181BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGMPI1182BLK</loc>
@@ -25048,9 +25261,6 @@
     <loc>https://xlarms.us/product.html?sku=MGMS95034</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGMS95702</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGNLT017-1002</loc>
   </url>
   <url>
@@ -25121,9 +25331,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGPMCAR-A2</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGPMCOL-A16</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGPMCOL-A5</loc>
@@ -25351,9 +25558,6 @@
     <loc>https://xlarms.us/product.html?sku=MGPMGLK-A8B-FDE</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGPMGLK-A9B</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGPMGSM-A1</loc>
   </url>
   <url>
@@ -25391,6 +25595,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGPMMKA-A1</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGPMMKA-A3</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGPMMOS-01</loc>
@@ -25591,9 +25798,6 @@
     <loc>https://xlarms.us/product.html?sku=MGPMSPR-A17</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGPMSPR-A22</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGPMSPR-A23</loc>
   </url>
   <url>
@@ -25750,6 +25954,9 @@
     <loc>https://xlarms.us/product.html?sku=MGRUG90675</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGRUG90684</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGRUG90685</loc>
   </url>
   <url>
@@ -25774,7 +25981,13 @@
     <loc>https://xlarms.us/product.html?sku=MGRUG90701</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGRUG90712</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGRUG90721</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGRUG90729</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGRUG90733</loc>
@@ -25834,9 +26047,6 @@
     <loc>https://xlarms.us/product.html?sku=MGSA-S15-STRTK-DFMC-RH</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGSA-Z9-STARTER-KIT</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGSDS80048003</loc>
   </url>
   <url>
@@ -25871,6 +26081,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGSG8900844</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGSG8901025</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGSG8901167</loc>
@@ -25984,9 +26197,6 @@
     <loc>https://xlarms.us/product.html?sku=MGSGMAG-MOD-C-43-13</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MGSGMAG-MOD-C-9-10</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MGSGMAG-MOD-C-9-15</loc>
   </url>
   <url>
@@ -26030,9 +26240,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGSI-AR-MAG</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGSPEC6010C</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGSPEC6015</loc>
@@ -26095,16 +26302,22 @@
     <loc>https://xlarms.us/product.html?sku=MGSPHP5915</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGSPKN6030</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGSPKN6430</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGSPMA5006</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGSPMA5021</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGSPPI0927</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGSPPI4520</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGSPPI4523</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGSPPI6069</loc>
@@ -26287,6 +26500,9 @@
     <loc>https://xlarms.us/product.html?sku=MGSW19927</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGSW199290000</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGSW19930</loc>
   </url>
   <url>
@@ -26335,6 +26551,9 @@
     <loc>https://xlarms.us/product.html?sku=MGSW3015890</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MGSW3015896</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MGSW3015917</loc>
   </url>
   <url>
@@ -26369,6 +26588,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGTI358-0030-00</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGTI358-0034-00</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGTI358-0038-00</loc>
@@ -26411,6 +26633,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGTKS5850375</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MGTPPA201045</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGTPPA201046</loc>
@@ -26480,9 +26705,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGWA512-602</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MGWA5226001</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MGWA576610</loc>
@@ -26680,9 +26902,6 @@
     <loc>https://xlarms.us/product.html?sku=MKSHP15R-556GOLD</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MKSHP15R-556M81</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MKSJHP45G2</loc>
   </url>
   <url>
@@ -26764,9 +26983,6 @@
     <loc>https://xlarms.us/product.html?sku=MLLU23B</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MLLU24B</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MLLU30B</loc>
   </url>
   <url>
@@ -26815,10 +27031,10 @@
     <loc>https://xlarms.us/product.html?sku=MLXV80B</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPA65CMPMR-RH-BLK-PBA</loc>
+    <loc>https://xlarms.us/product.html?sku=MPA6CMPMR-RH-TNG-PBA</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPA6CMPMR-RH-TNG-PBA</loc>
+    <loc>https://xlarms.us/product.html?sku=MPAHYBCHASREMSATNGRH21</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG001B</loc>
@@ -26852,9 +27068,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG013B</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG013FDE</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG013ODG</loc>
@@ -26893,6 +27106,9 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG1004COY</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG1005BLK</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG1014-001-2XL</loc>
   </url>
   <url>
@@ -26920,9 +27136,6 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG1015-001-L</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG1015-001-M</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG1015-001-S</loc>
   </url>
   <url>
@@ -26935,10 +27148,16 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG1015-977-2XL</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG1015-977-L</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG1015-977-M</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG1015-977-S</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG1015-977-XL</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG1048-BLK</loc>
@@ -27400,19 +27619,10 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG1457</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG1458</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG1459</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG1460</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG1499-001-2XL</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG1499-001-L</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG1499-001-M</loc>
@@ -27421,13 +27631,7 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG1499-001-S</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG1499-001-XL</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG1499-251-2XL</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG1499-251-M</loc>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG1499-251-L</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG1499-251-S</loc>
@@ -27583,6 +27787,9 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG286BLK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG310B</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG310FDE</loc>
   </url>
   <url>
@@ -27596,6 +27803,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG325BLK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG325FDE</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG326BLK</loc>
@@ -27631,6 +27841,9 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG350BLK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG370FDE</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG400BLK</loc>
   </url>
   <url>
@@ -27644,6 +27857,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG404FDE</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG404OD</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG411B</loc>
@@ -27700,6 +27916,9 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG416GRY</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG416OD</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG424BLK</loc>
   </url>
   <url>
@@ -27707,6 +27926,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG424GRY</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG424ODG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG426BLK</loc>
@@ -27736,6 +27958,9 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG438GRY</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG438OD</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG445FDE</loc>
   </url>
   <url>
@@ -27761,6 +27986,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG461BLK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG461FDE</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG461GRY</loc>
@@ -27910,10 +28138,10 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG515-BLK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG515-COY</loc>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG515-GRY</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG515-GRY</loc>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG515-RGR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG516-BLK</loc>
@@ -27935,6 +28163,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG519-BLK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG519-COY</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG519-RGR</loc>
@@ -28024,16 +28255,10 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG544BLK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG544FDE</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG544ODG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG545BLK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG548BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG548FDE</loc>
@@ -28057,10 +28282,16 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG561BLK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG562BLK</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG563BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG565BLK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG566BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG567BLK</loc>
@@ -28073,6 +28304,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG580</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG581</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG582</loc>
@@ -28150,10 +28384,7 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG603FDE</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG603GRY</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG604</loc>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG603MCB</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG606</loc>
@@ -28166,6 +28397,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG608GRY</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG608ODG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG609</loc>
@@ -28249,9 +28483,6 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG758-001</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MPIMAG760-BLK</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG760-FDE</loc>
   </url>
   <url>
@@ -28327,6 +28558,9 @@
     <loc>https://xlarms.us/product.html?sku=MPIMAG931BLK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MPIMAG933FDE</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MPIMAG935</loc>
   </url>
   <url>
@@ -28396,6 +28630,12 @@
     <loc>https://xlarms.us/product.html?sku=MRDE44TG</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MRDE44TG-TS</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MRDE50CH</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MRDE50L6IMB</loc>
   </url>
   <url>
@@ -28447,12 +28687,6 @@
     <loc>https://xlarms.us/product.html?sku=MS50765</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MS50768</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MS50778</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MS51340</loc>
   </url>
   <url>
@@ -28484,9 +28718,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MS56420</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MS75474</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MS75475</loc>
@@ -28555,9 +28786,6 @@
     <loc>https://xlarms.us/product.html?sku=MSI80836</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MSI80841</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=MT10A</loc>
   </url>
   <url>
@@ -28568,6 +28796,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MT357A</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MT357Q</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MT38A</loc>
@@ -28663,7 +28894,7 @@
     <loc>https://xlarms.us/product.html?sku=MWMCTAR-21G2</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MWMCTAR-22G2</loc>
+    <loc>https://xlarms.us/product.html?sku=MWMCTAR-LPG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-1301-HG</loc>
@@ -28687,7 +28918,19 @@
     <loc>https://xlarms.us/product.html?sku=MWMI-30PBD</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-5MR</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-5PMR</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-7MR</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-7PMR</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-9MR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-AK-01</loc>
@@ -28759,7 +29002,13 @@
     <loc>https://xlarms.us/product.html?sku=MWMI-CRM14</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-CRMHD-105</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-CRMHD-135</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-CRPC9X</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-CRS-F</loc>
@@ -28771,10 +29020,7 @@
     <loc>https://xlarms.us/product.html?sku=MWMI-G4M13375</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=MWMI-G4M15</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MWMI-H3030XRS</loc>
+    <loc>https://xlarms.us/product.html?sku=MWMI-HDEP</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-HK91M</loc>
@@ -28804,6 +29050,9 @@
     <loc>https://xlarms.us/product.html?sku=MWMI-MK2-QDT2L</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-MK2-RMRCO</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-MK2-T21-3</loc>
   </url>
   <url>
@@ -28819,6 +29068,9 @@
     <loc>https://xlarms.us/product.html?sku=MWMI-MP5K-SD</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-MP5K-TRIRAIL</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-MP5M</loc>
   </url>
   <url>
@@ -28826,6 +29078,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-ORSH-1895X5</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-PB-CA</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-PB-SWX</loc>
@@ -28849,6 +29104,9 @@
     <loc>https://xlarms.us/product.html?sku=MWMI-QDTAV2</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=MWMI-R22-5</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-R92</loc>
   </url>
   <url>
@@ -28859,9 +29117,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-SLH925</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MWMI-SP7M</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MWMI-STAP</loc>
@@ -28883,9 +29138,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MXM-47826</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=MXM-48036</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=MXM-48560</loc>
@@ -28919,6 +29171,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NAA22LR-BC-BBO</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=NAA22LRGRC</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NAA22LRGSTG</loc>
@@ -28975,10 +29230,16 @@
     <loc>https://xlarms.us/product.html?sku=NAA22MSGRC</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=NAA22MSGSTG</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=NAA22MSHG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NAA22MSP</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=NAA22MSRCHG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NAABWCA</loc>
@@ -29012,9 +29273,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NAR30-0032</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=NAR30-0033</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NAR30-0052</loc>
@@ -29152,9 +29410,6 @@
     <loc>https://xlarms.us/product.html?sku=NFSAW-OP-HOLOK-SHLDPLS</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=NFSIG-180-240-238-YGZX</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=NFSIG-180-240-238-ZXZX</loc>
   </url>
   <url>
@@ -29204,9 +29459,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NINSR-7000</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=NISFL-11WL</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NISFL-13WL</loc>
@@ -29344,6 +29596,9 @@
     <loc>https://xlarms.us/product.html?sku=NOCRICO3PRO-H50R</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=NOCSLIM-H35</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=NOCSLIM-L25</loc>
   </url>
   <url>
@@ -29402,9 +29657,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NOS40138</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=NOS40145</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NOS40272</loc>
@@ -29518,9 +29770,6 @@
     <loc>https://xlarms.us/product.html?sku=NOS61046</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=NOS61050</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=NOS61232</loc>
   </url>
   <url>
@@ -29632,9 +29881,6 @@
     <loc>https://xlarms.us/product.html?sku=NPGARN21</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=NPGGLFD21</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=NPGGLMFD21</loc>
   </url>
   <url>
@@ -29696,9 +29942,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NPMPSLW11</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=NPMPSN321</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NPMPSN421</loc>
@@ -29974,6 +30217,9 @@
     <loc>https://xlarms.us/product.html?sku=NV03002526</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=NV04000880</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=NV05000094</loc>
   </url>
   <url>
@@ -29995,6 +30241,9 @@
     <loc>https://xlarms.us/product.html?sku=NV05000517</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=NV05000518</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=NV05000520</loc>
   </url>
   <url>
@@ -30011,9 +30260,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NV05001346</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=NV05001367</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NV05002513</loc>
@@ -30041,6 +30287,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NV05002706</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=NV05002809</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NV05002813</loc>
@@ -30080,6 +30329,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NV05002929</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=NV06000047</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=NV06000055</loc>
@@ -30178,6 +30430,9 @@
     <loc>https://xlarms.us/product.html?sku=ODACC-ARCA-CLAMP-LEVER</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=ODACC-B1-HAND-ML-BLK</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=ODACC-ML-ARCA-TRAX</loc>
   </url>
   <url>
@@ -30211,6 +30466,9 @@
     <loc>https://xlarms.us/product.html?sku=ODOS-BS-HFRB-9</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=ODOS-BS-HFRB-AR15</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=ODOS-ZULU-KIT-BLU</loc>
   </url>
   <url>
@@ -30224,9 +30482,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ODOWG-SMC-BLK-5-5</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=ODOWG-SMC-BLK-6-5</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ODOWG-SMC-MC-6-5</loc>
@@ -30274,6 +30529,12 @@
     <loc>https://xlarms.us/product.html?sku=OERLU-40C</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=OERO-20C</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=OEROC-30C</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=OERR-6</loc>
   </url>
   <url>
@@ -30283,10 +30544,10 @@
     <loc>https://xlarms.us/product.html?sku=OERR30-6</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=OERR35K-6C</loc>
+    <loc>https://xlarms.us/product.html?sku=OERR35-24</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=OERR50-6</loc>
+    <loc>https://xlarms.us/product.html?sku=OERR35K-6C</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=OERRC-6</loc>
@@ -30301,13 +30562,7 @@
     <loc>https://xlarms.us/product.html?sku=OERRU30K-6C</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=OERW30-60C</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=OERWK25-2C</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=OESX-100</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=OEVNTX4-C</loc>
@@ -30331,7 +30586,7 @@
     <loc>https://xlarms.us/product.html?sku=OEVX230D-C</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=OEWP-2</loc>
+    <loc>https://xlarms.us/product.html?sku=OEWG-10C</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=OHC-CLR-1</loc>
@@ -30733,9 +30988,6 @@
     <loc>https://xlarms.us/product.html?sku=OTRW-903-A-FC</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=OUT40626</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=OUT40959</loc>
   </url>
   <url>
@@ -30817,6 +31069,9 @@
     <loc>https://xlarms.us/product.html?sku=PAO-GLX-1XMP-CYCLOPS</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=PAO-GLX-1XMP-CYCLOPS-G</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=PAO-GLX-MD-21S</loc>
   </url>
   <url>
@@ -30851,6 +31106,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PAO-SLX-1-6X24S-NOVA-G</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PAO-SLX-5XMP-AUR-MIL</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PAO-SLX-MD-21</loc>
@@ -30896,9 +31154,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PAOPLXC8XRAPTOR556YG2</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=PAOSLX-3XMP-RAPTOR-7YP</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PAOSLX3XMPRAPTOR5YPFDE</loc>
@@ -31010,6 +31265,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PG-FI42</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PG-FIBG2</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PG-G526</loc>
@@ -31324,9 +31582,6 @@
     <loc>https://xlarms.us/product.html?sku=PISGO12B</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=PIU22B</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=PIU243B</loc>
   </url>
   <url>
@@ -31405,9 +31660,6 @@
     <loc>https://xlarms.us/product.html?sku=PL77506</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=PL77508</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=PL77517</loc>
   </url>
   <url>
@@ -31480,10 +31732,22 @@
     <loc>https://xlarms.us/product.html?sku=PMC10B</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=PMC223XM</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=PMC25A</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=PMC308XM</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=PMC32A</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PMC380A</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PMC38G</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PMC38G-BP</loc>
@@ -31505,6 +31769,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PMC44D</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PMC45A</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PMC45B</loc>
@@ -31541,9 +31808,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=POF01143</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=POF01235</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=POF01237</loc>
@@ -31630,9 +31894,6 @@
     <loc>https://xlarms.us/product.html?sku=PP1170-000-130</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=PP1170-000-190</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=PP1200</loc>
   </url>
   <url>
@@ -31666,10 +31927,13 @@
     <loc>https://xlarms.us/product.html?sku=PPM600-0270-100</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=PPUCBUCK9</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=PPUPP22250</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=PPUPP22H</loc>
+    <loc>https://xlarms.us/product.html?sku=PPUPP223F1</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PPUPP2431</loc>
@@ -31697,6 +31961,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PPUPP3006G</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PPUPP300BF</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PPUPP30301</loc>
@@ -31753,7 +32020,13 @@
     <loc>https://xlarms.us/product.html?sku=PPUPPD7T</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=PPUPPD92</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=PPUPPH25</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PPUPPH357MF</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PPUPPH380AF</loc>
@@ -31763,9 +32036,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PPUPPH45F</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=PPUPPMK338</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PPUPPMK65C</loc>
@@ -31781,6 +32051,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PPV550</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PPV700</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PPV730</loc>
@@ -31832,9 +32105,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PPVCV800-0000-TAN</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=PRO102</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PRO10P</loc>
@@ -31906,9 +32176,6 @@
     <loc>https://xlarms.us/product.html?sku=PRO9KT-CX</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=PRO9P</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=PROAD1</loc>
   </url>
   <url>
@@ -31964,9 +32231,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PROSILH-INTP-BLUE-8PK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=PROSPLTR-MB-8PK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PROTACTPREC-BLUE-8PK</loc>
@@ -32095,10 +32359,22 @@
     <loc>https://xlarms.us/product.html?sku=PTR105</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=PTRJK12SBS-0120101</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PTRV2-0090102</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=PWS3G2FSC12A-1F</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=PWSEBT-RLCN-KIT</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=PWSMK1-M1U-762X39-16</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=PWSMK1-M2-LWR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=PWSMK1-M2U-762X39-16</loc>
@@ -32170,16 +32446,13 @@
     <loc>https://xlarms.us/product.html?sku=Q-CB-M18-1-5</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=Q-FIX-86-12IN-PISTOL</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=Q-GB-ADJ</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=Q-MINIFIX-556-12INPSTL</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=Q-RE-CBXL-5-8X24</loc>
+    <loc>https://xlarms.us/product.html?sku=Q-PLAN-B-9K</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=Q-TOOL-MULTI-FIX</loc>
@@ -32326,6 +32599,9 @@
     <loc>https://xlarms.us/product.html?sku=RADFP75BBP3</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RADFP8000BP</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RADFP8000RD</loc>
   </url>
   <url>
@@ -32336,9 +32612,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RADLS0800CS</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=RADLS0820CS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RADOBO110CS</loc>
@@ -32392,7 +32665,16 @@
     <loc>https://xlarms.us/product.html?sku=RAFRF00325</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RAFRF00966</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RAFRF01560</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RAFRF01674</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RAFRF01861</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RCBS09203</loc>
@@ -32455,9 +32737,6 @@
     <loc>https://xlarms.us/product.html?sku=RCBS32901</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=RCBS87062</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=RCBS90164</loc>
   </url>
   <url>
@@ -32492,6 +32771,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RCSTOPSTPYL</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RDN10065</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RDN10097</loc>
@@ -32689,6 +32971,9 @@
     <loc>https://xlarms.us/product.html?sku=REM21205</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=REM21238</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=REM21292</loc>
   </url>
   <url>
@@ -32761,6 +33046,9 @@
     <loc>https://xlarms.us/product.html?sku=REM23744</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=REM23777</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=REM23781</loc>
   </url>
   <url>
@@ -32768,6 +33056,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=REM23970</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=REM24026</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=REM24027EA</loc>
@@ -32834,6 +33125,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=REM28428</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=REM28430</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=REM28755</loc>
@@ -32986,9 +33280,6 @@
     <loc>https://xlarms.us/product.html?sku=REP100-031</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=REP100-038</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=REP100-051</loc>
   </url>
   <url>
@@ -33077,6 +33368,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=REP100-330</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=REP100-331</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=REP100-337</loc>
@@ -33190,19 +33484,25 @@
     <loc>https://xlarms.us/product.html?sku=RETRACEWAL-28</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RETRXP22-BLK-10TH</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RETRXP22-BLK-13</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RETRXP22-BLK-ODSL-13TH</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RETRXP22-FDE-BLKS-13TH</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RETRXP22-OD-BLKS-13TH</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RISE12002</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RISE12003</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=RISE12005</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RISERA-030-BLK</loc>
@@ -33244,7 +33544,10 @@
     <loc>https://xlarms.us/product.html?sku=RISERA-6ARC-CU-BRN-18</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=RISERA-735-F-BC</loc>
+    <loc>https://xlarms.us/product.html?sku=RISERA-CLR-RAVE</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RISERA-CLR-REV</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RISERA-SL-223</loc>
@@ -33319,13 +33622,25 @@
     <loc>https://xlarms.us/product.html?sku=RM1CBLKOSP10COMPSPL</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RM1CBLKOSP15COMPSPL</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RM1CBLKOSP15SPL</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RM1CBLKOSPSPL</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RM1CFDEOSPSPL</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RM1CGRYOSP10CA-P</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=RM1CGRYOSPSPL</loc>
+    <loc>https://xlarms.us/product.html?sku=RM1CODGOSP10SPL</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RM1CODGOSP15SPL</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RM1CODGOSPSPL</loc>
@@ -33400,16 +33715,7 @@
     <loc>https://xlarms.us/product.html?sku=ROSBL-145-GVT-556-7-M</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ROSBL-145-M4-556-7-C</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=ROSBL-16-GVT-556-7-M</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=ROSBL-16-HB-300BLK-8-P</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=ROSBL-16-HB-556-7-C</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ROSBL-G17-9MM-M-STD</loc>
@@ -33487,6 +33793,9 @@
     <loc>https://xlarms.us/product.html?sku=RRAXBT31751B-V1</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RSDTM001</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RSDTM003</loc>
   </url>
   <url>
@@ -33532,7 +33841,7 @@
     <loc>https://xlarms.us/product.html?sku=RSMB001</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=RSMB010</loc>
+    <loc>https://xlarms.us/product.html?sku=RSMB014</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RSMB024</loc>
@@ -33553,6 +33862,9 @@
     <loc>https://xlarms.us/product.html?sku=RSOA009</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RSOA010</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RSOA011</loc>
   </url>
   <url>
@@ -33562,10 +33874,10 @@
     <loc>https://xlarms.us/product.html?sku=RSOF002</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=RSOF005</loc>
+    <loc>https://xlarms.us/product.html?sku=RSOF007</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=RSOF007</loc>
+    <loc>https://xlarms.us/product.html?sku=RSOF008</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RSOP001</loc>
@@ -33575,6 +33887,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RSOP006</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RSOP007</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RSOP008</loc>
@@ -33595,6 +33910,9 @@
     <loc>https://xlarms.us/product.html?sku=RUG03701</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RUG03810</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RUG03811</loc>
   </url>
   <url>
@@ -33602,6 +33920,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG03839</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG03854</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG03857</loc>
@@ -33619,10 +33940,19 @@
     <loc>https://xlarms.us/product.html?sku=RUG04511E</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RUG08359</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG08371</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RUG11030</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG13758</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG13778E</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG16402</loc>
@@ -33688,19 +34018,40 @@
     <loc>https://xlarms.us/product.html?sku=RUG19447</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RUG19450</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RUG19451</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG19497</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RUG19498</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RUG19552</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG23705</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG28500</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG28501E</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG29100</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG32002</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG32009</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG40183</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG46901</loc>
@@ -33725,6 +34076,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG46909</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG46910</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG46910E</loc>
@@ -33757,6 +34111,12 @@
     <loc>https://xlarms.us/product.html?sku=RUG46919E</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RUG46926</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG46930</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RUG46936</loc>
   </url>
   <url>
@@ -33764,6 +34124,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG46939E</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG46941</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG46941E</loc>
@@ -33781,6 +34144,9 @@
     <loc>https://xlarms.us/product.html?sku=RUG46947E</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RUG46967</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RUG46973E</loc>
   </url>
   <url>
@@ -33793,7 +34159,16 @@
     <loc>https://xlarms.us/product.html?sku=RUG46993</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RUG46995</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RUG56903</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG56905</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RUG56931</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG57152</loc>
@@ -33841,9 +34216,6 @@
     <loc>https://xlarms.us/product.html?sku=RUG90295</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=RUG90296</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=RUG90318</loc>
   </url>
   <url>
@@ -33883,6 +34255,9 @@
     <loc>https://xlarms.us/product.html?sku=RUG90631</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RUG90668</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RUG90674</loc>
   </url>
   <url>
@@ -33905,9 +34280,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG91001</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=RUG91002</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RUG91003</loc>
@@ -33982,6 +34354,9 @@
     <loc>https://xlarms.us/product.html?sku=RWR0148</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RWR0166</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RWR0176</loc>
   </url>
   <url>
@@ -34000,16 +34375,22 @@
     <loc>https://xlarms.us/product.html?sku=RWR0323</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RWR0391</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RWR0414</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RWR0415</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RWR0431</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RWR0437</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RWR0541</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=RWR0561</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RWR0567</loc>
@@ -34048,10 +34429,16 @@
     <loc>https://xlarms.us/product.html?sku=RWR0845</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=RWR0847</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=RWR0853</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RWR0855</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=RWR0859</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=RWR0872</loc>
@@ -34165,9 +34552,6 @@
     <loc>https://xlarms.us/product.html?sku=SA-DS-EMR-GEN456</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SA-G17-ME-5-GLD</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SA-G19-MAGWELL-BLK</loc>
   </url>
   <url>
@@ -34216,9 +34600,6 @@
     <loc>https://xlarms.us/product.html?sku=SA-P365-XMACRO-PMW-BLK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SA-SA-ROC-442-RMSC</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SA-SA-S15-ME-5-BLK</loc>
   </url>
   <url>
@@ -34259,9 +34640,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SABS7B-HCBK</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SABSDP-G-03</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SABSL-MAG-P1C-7</loc>
@@ -34345,6 +34723,12 @@
     <loc>https://xlarms.us/product.html?sku=SB10A</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SB10B</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SB12BSH</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SB22250B</loc>
   </url>
   <url>
@@ -34357,7 +34741,16 @@
     <loc>https://xlarms.us/product.html?sku=SB3006C</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SB3006M2</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SB300BLKB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SB303B</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SB308A</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SB308C</loc>
@@ -34372,6 +34765,9 @@
     <loc>https://xlarms.us/product.html?sku=SB32A</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SB357A</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SB357B</loc>
   </url>
   <url>
@@ -34379,6 +34775,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SB375B</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SB380A</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SB38A</loc>
@@ -34399,6 +34798,9 @@
     <loc>https://xlarms.us/product.html?sku=SB44A</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SB45A</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SB45C</loc>
   </url>
   <url>
@@ -34412,6 +34814,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SB65B</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SB65C</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SB65XA</loc>
@@ -34435,10 +34840,19 @@
     <loc>https://xlarms.us/product.html?sku=SB76239B</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SB76254RA</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SB762SUBB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SB762TOK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SB857JSB</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SB9C</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SBL102</loc>
@@ -34564,9 +34978,6 @@
     <loc>https://xlarms.us/product.html?sku=SCOAC2605</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SCOAC2609</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SCOAC2632</loc>
   </url>
   <url>
@@ -34586,6 +34997,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SCOAC622</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SCOAC626</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SCOAC865</loc>
@@ -34774,9 +35188,6 @@
     <loc>https://xlarms.us/product.html?sku=SDS21000426</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SDS21000427</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SDS21000430</loc>
   </url>
   <url>
@@ -34792,7 +35203,7 @@
     <loc>https://xlarms.us/product.html?sku=SEEK0010640004-F</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SEEK0011710231-F</loc>
+    <loc>https://xlarms.us/product.html?sku=SEEK0011710233-F</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SEEK0011710275-F</loc>
@@ -34814,6 +35225,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SEEK0011710357-F</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SEEK0011710359-F</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SEEK0011710363-F</loc>
@@ -34852,6 +35266,9 @@
     <loc>https://xlarms.us/product.html?sku=SEEK10620006</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SEEK11510031</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SEEK11510039</loc>
   </url>
   <url>
@@ -34873,9 +35290,6 @@
     <loc>https://xlarms.us/product.html?sku=SEEK11710499F</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SEEK11710501F</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SF-ROD-556</loc>
   </url>
   <url>
@@ -34886,12 +35300,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SF-ROD-762</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SF3P-556-1-2X28</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SF3P-556-5-8-24</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SF3P-68-58-24</loc>
@@ -35053,6 +35461,9 @@
     <loc>https://xlarms.us/product.html?sku=SFSFLFP123-KIT</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SFSOCOM556-RC4-DE</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SFSOCOM6-MINI4-BK</loc>
   </url>
   <url>
@@ -35125,9 +35536,6 @@
     <loc>https://xlarms.us/product.html?sku=SFX400U-A-RD</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SFXC3-A</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SFXC3-B</loc>
   </url>
   <url>
@@ -35161,9 +35569,6 @@
     <loc>https://xlarms.us/product.html?sku=SG211CA-9-BXR3</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SG211CA-9-BXR3-RXSL</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SG211CA-9-GT4</loc>
   </url>
   <url>
@@ -35174,6 +35579,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SG211CA-9-GT4-RXSL</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SG211F-9-BXR3</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SG211F-9-BXR3-RXSL</loc>
@@ -35671,13 +36079,16 @@
     <loc>https://xlarms.us/product.html?sku=SG8901966</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SG8901967</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SG8901994</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SG8902000</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SG8902025</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SG8902040</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SG8902041</loc>
@@ -35705,9 +36116,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SG938-9-TXR3-AMBI</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SG938M-9-BRG-AMBI</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SG938M-9-LEGION</loc>
@@ -35776,6 +36184,12 @@
     <loc>https://xlarms.us/product.html?sku=SGE7RMGK160-20</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SGE9MMA1</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SGE9MMA1-365</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SGE9MMA1-COMP-50</loc>
   </url>
   <url>
@@ -35836,6 +36250,9 @@
     <loc>https://xlarms.us/product.html?sku=SGPCROSS-223-11B</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SGPCROSS-300B-9B</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SGR516G3-556N-16B</loc>
   </url>
   <url>
@@ -35848,7 +36265,13 @@
     <loc>https://xlarms.us/product.html?sku=SGRM400-SDI-16B-R5FX</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SGRMCX-556N-16B-LT-B</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SGRMPX-16B-9-35</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SGRSPEAR-68-16B-NG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SGSOA10033</loc>
@@ -35933,6 +36356,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SGSOEC42320</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SGSOF2R10L</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SGSOF2RLF01</loc>
@@ -36055,6 +36481,9 @@
     <loc>https://xlarms.us/product.html?sku=SGSOR5105</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SGSOR5111</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SGSOR5193</loc>
   </url>
   <url>
@@ -36068,6 +36497,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SGSOR8T811</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SGSORJ5101</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SGSORJ5XAMR01</loc>
@@ -36098,9 +36530,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SGSORMSR101-FMSRC</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SGSORMSR102</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SGSORMSR111</loc>
@@ -36232,9 +36661,6 @@
     <loc>https://xlarms.us/product.html?sku=SGSOTM61200</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SGSOTM62000</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SGSOTM63000</loc>
   </url>
   <url>
@@ -36313,6 +36739,9 @@
     <loc>https://xlarms.us/product.html?sku=SGSOZ6E1242</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SGSOZ6E1642</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SGSOZ6WP10</loc>
   </url>
   <url>
@@ -36344,6 +36773,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SGSOZT1002</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SGTAPER-CAP-556</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SGTAPER-CAP-762</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SGTRG-320-FLAT-BLK</loc>
@@ -36691,6 +37126,9 @@
     <loc>https://xlarms.us/product.html?sku=SI-AR-CMS-CFG-BK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SI-AR-E-LRPLT</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SI-AR-EBC</loc>
   </url>
   <url>
@@ -36722,6 +37160,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SI-AR-S-SS-BK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SI-AR-SMC-BK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SI-AR-SMC-RED</loc>
@@ -36790,6 +37231,9 @@
     <loc>https://xlarms.us/product.html?sku=SI-EMP-G43X-BK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SI-EMP-G940</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SI-EMP-P320</loc>
   </url>
   <url>
@@ -36854,9 +37298,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SI-KINGCOMP-308-762</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SI-LINK-ANCHOR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SI-LINK-CFG-RED</loc>
@@ -37010,9 +37451,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SL1134760</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SL1134764</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SL1206522</loc>
@@ -37187,9 +37625,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SL5198-53-411</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SL571-895-411</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SL578-283-411</loc>
@@ -37399,9 +37834,6 @@
     <loc>https://xlarms.us/product.html?sku=SL7378-750-411</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SL7378-835-411</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SL7378V2-895-411</loc>
   </url>
   <url>
@@ -37433,6 +37865,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SLIP60339-DEA</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SLIP60341EA</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SLJ-C7</loc>
@@ -37495,10 +37930,16 @@
     <loc>https://xlarms.us/product.html?sku=SM39007</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SM39015</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SM39017</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SM39020</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SME-TGTCAM</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SME-TGTCAM-LR</loc>
@@ -37582,9 +38023,6 @@
     <loc>https://xlarms.us/product.html?sku=SOG12-02-02-43</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SOG13-11-05-43</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SOG13-11-06-43</loc>
   </url>
   <url>
@@ -37619,12 +38057,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SOGF01TN-CP</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SOGF06TN-CP</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SOGF08-N</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SOGF10N-CP</loc>
@@ -37738,9 +38170,6 @@
     <loc>https://xlarms.us/product.html?sku=SOLGW145-LFB-556CL</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SOLGW16PRECISIOSPR6ARC</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SOLGW18PRECISIONSPR223</loc>
   </url>
   <url>
@@ -37780,6 +38209,9 @@
     <loc>https://xlarms.us/product.html?sku=SOLGWPISTOLGASTUBE</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SON50-1003-02</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SOPS-1808-E</loc>
   </url>
   <url>
@@ -37802,6 +38234,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SPBAW920308CFG</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SPBAW920308CFKRG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SPBAW920308M</loc>
@@ -37900,6 +38335,9 @@
     <loc>https://xlarms.us/product.html?sku=SPEC9459B-COA</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SPEC9459BCACOMPPAC</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SPEC9459BCOMP15PAC</loc>
   </url>
   <url>
@@ -37963,7 +38401,13 @@
     <loc>https://xlarms.us/product.html?sku=SPHCP9379BOSPPAC</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SPHL916556B</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SPHP9201</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SPHP9202</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SPKN90640B</loc>
@@ -38021,6 +38465,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SPKSLPK301</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SPKST5BG01</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SPKST9BG01</loc>
@@ -38215,10 +38662,16 @@
     <loc>https://xlarms.us/product.html?sku=SPPH9119AOSPAC</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SPPI9209LCA</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SPPO9227AOS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SPPO9227AOSPAC</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SPPO9228AOS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SPPO9228AOSPAC</loc>
@@ -38381,9 +38834,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SPYBY24GPGY</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SPYBY24GSGY</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SPYC07BKP</loc>
@@ -38770,9 +39220,6 @@
     <loc>https://xlarms.us/product.html?sku=SPYFB53GP</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SPYLBKP3</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SPYLPCBL3</loc>
   </url>
   <url>
@@ -38977,9 +39424,6 @@
     <loc>https://xlarms.us/product.html?sku=ST8789</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=ST8800</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=ST9001</loc>
   </url>
   <url>
@@ -39134,6 +39578,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=STICKYSM-3</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=STICKYSM-4</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=STICKYSM-5</loc>
@@ -39460,9 +39907,6 @@
     <loc>https://xlarms.us/product.html?sku=STL74175</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=STL74431</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=STL74752</loc>
   </url>
   <url>
@@ -39473,9 +39917,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=STL75455</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=STL85177</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=STL85180</loc>
@@ -39583,9 +40024,6 @@
     <loc>https://xlarms.us/product.html?sku=STTBUFFERTUBEKIT</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=STTENHANCEDBCG556</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=STTFWDAST</loc>
   </url>
   <url>
@@ -39617,6 +40055,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=STVS762124F</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=STVS9MM115F</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=STVS9MM124F</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=STY610551</loc>
@@ -39745,9 +40189,6 @@
     <loc>https://xlarms.us/product.html?sku=SV22559</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV22561</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SV22562</loc>
   </url>
   <url>
@@ -39784,6 +40225,9 @@
     <loc>https://xlarms.us/product.html?sku=SV28800</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SV32008</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SV32023</loc>
   </url>
   <url>
@@ -39799,22 +40243,31 @@
     <loc>https://xlarms.us/product.html?sku=SV32101</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV32104</loc>
+    <loc>https://xlarms.us/product.html?sku=SV32230</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SV32233</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SV32257</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SV32258</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV32259</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV32260</loc>
+    <loc>https://xlarms.us/product.html?sku=SV32262</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV32266</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV32321</loc>
+    <loc>https://xlarms.us/product.html?sku=SV32267</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV32324</loc>
+    <loc>https://xlarms.us/product.html?sku=SV32321</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV32337</loc>
@@ -39826,10 +40279,10 @@
     <loc>https://xlarms.us/product.html?sku=SV32361</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV32384</loc>
+    <loc>https://xlarms.us/product.html?sku=SV32385</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV32385</loc>
+    <loc>https://xlarms.us/product.html?sku=SV32407</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV32414</loc>
@@ -39839,6 +40292,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV32425</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SV32431</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SV32435</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV32456</loc>
@@ -39889,12 +40348,6 @@
     <loc>https://xlarms.us/product.html?sku=SV32545</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV32554</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SV32566</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SV32577</loc>
   </url>
   <url>
@@ -39902,9 +40355,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV32580</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SV32584</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV32597</loc>
@@ -39943,6 +40393,9 @@
     <loc>https://xlarms.us/product.html?sku=SV32726</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SV32727</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SV32730</loc>
   </url>
   <url>
@@ -39967,9 +40420,6 @@
     <loc>https://xlarms.us/product.html?sku=SV32908</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV32949</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SV32955</loc>
   </url>
   <url>
@@ -39977,9 +40427,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV40217</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SV45125</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV46000</loc>
@@ -40012,7 +40459,7 @@
     <loc>https://xlarms.us/product.html?sku=SV56308</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SV57043</loc>
+    <loc>https://xlarms.us/product.html?sku=SV57000</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV57376</loc>
@@ -40031,6 +40478,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV57666</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SV57697</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SV57798</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SV58007</loc>
@@ -40231,9 +40684,6 @@
     <loc>https://xlarms.us/product.html?sku=SW13572</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SW13573</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SW13585</loc>
   </url>
   <url>
@@ -40262,6 +40712,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SW13782</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SW13807</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SW13809</loc>
@@ -40354,9 +40807,6 @@
     <loc>https://xlarms.us/product.html?sku=SW14079</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SW14090</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SW14091</loc>
   </url>
   <url>
@@ -40426,6 +40876,9 @@
     <loc>https://xlarms.us/product.html?sku=SW14193</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SW14194</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SW14195</loc>
   </url>
   <url>
@@ -40462,9 +40915,6 @@
     <loc>https://xlarms.us/product.html?sku=SW14295</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SW14312</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SW14313</loc>
   </url>
   <url>
@@ -40472,9 +40922,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SW14371</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=SW14375</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SW14376</loc>
@@ -40564,6 +41011,9 @@
     <loc>https://xlarms.us/product.html?sku=SW14634</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SW14639</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SW14656</loc>
   </url>
   <url>
@@ -40624,10 +41074,16 @@
     <loc>https://xlarms.us/product.html?sku=SW14825</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=SW14827</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=SW14913</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SW14914</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SW14915</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SW14916</loc>
@@ -40744,9 +41200,6 @@
     <loc>https://xlarms.us/product.html?sku=SW163500-A</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=SW163501-A</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=SW163504-A</loc>
   </url>
   <url>
@@ -40763,6 +41216,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SW163690</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=SW163808-A</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=SW164192-A</loc>
@@ -40897,9 +41353,6 @@
     <loc>https://xlarms.us/product.html?sku=TAC1081230</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TAC1081240</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TALON001G</loc>
   </url>
   <url>
@@ -41005,9 +41458,6 @@
     <loc>https://xlarms.us/product.html?sku=TANBR</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TANGPACK10</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TANGRK-B</loc>
   </url>
   <url>
@@ -41054,9 +41504,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TDBGV-ML1-FDE</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=TDBGVMK46FDE</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TDBGVMK46KBL</loc>
@@ -41200,9 +41647,6 @@
     <loc>https://xlarms.us/product.html?sku=TEKR17-CANIK-MC9L</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TEKR17-ECHELON</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TEKR17-GLOCK</loc>
   </url>
   <url>
@@ -41257,6 +41701,9 @@
     <loc>https://xlarms.us/product.html?sku=TEKR17-TAURUS-GX4</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TEKR17-TAURUS-TX22</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TEKR17-USFLAG-01</loc>
   </url>
   <url>
@@ -41300,6 +41747,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TEKR36-AR15-OD</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TEKR36-CZSCORPION</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TEKR36-MOSSBERG</loc>
@@ -41377,9 +41827,6 @@
     <loc>https://xlarms.us/product.html?sku=TG132MP</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TG13A6</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TG13CZ1A</loc>
   </url>
   <url>
@@ -41402,9 +41849,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TG13GL3A</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=TG13GL3PC</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TG13GL4A</loc>
@@ -41788,10 +42232,16 @@
     <loc>https://xlarms.us/product.html?sku=TI1-GX2P931G</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TI1-GX2P931G-10</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TI1-GX2P931LP-10</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI1-GX2P931O</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TI1-GX2P931O-10</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI1-GX2P939</loc>
@@ -41863,6 +42313,9 @@
     <loc>https://xlarms.us/product.html?sku=TI1-GX4XL941-10</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TI1-RPC941-SIB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TI1-TH10041</loc>
   </url>
   <url>
@@ -41929,6 +42382,9 @@
     <loc>https://xlarms.us/product.html?sku=TI2-350145RH</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TI2-35081RH</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TI2-35085RH</loc>
   </url>
   <url>
@@ -41954,6 +42410,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI2-440085RH</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TI2-440089</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI2-441021PFS</loc>
@@ -42052,7 +42511,13 @@
     <loc>https://xlarms.us/product.html?sku=TI2-513039</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TI2-605021</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TI2-605021PLY</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TI2-605029</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI2-605029PLY</loc>
@@ -42086,6 +42551,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI2-650049</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TI2-650121</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TI2-650129</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI2-650131</loc>
@@ -42122,6 +42593,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI2-850121</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TI2-850129</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI2-850139</loc>
@@ -42185,6 +42659,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI2-856P39</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TI2-905021</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TI2-905029</loc>
@@ -42271,6 +42748,9 @@
     <loc>https://xlarms.us/product.html?sku=TIM1022-2C</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TIM1022CE</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TIM2-STAGE-1022CEBL</loc>
   </url>
   <url>
@@ -42298,6 +42778,9 @@
     <loc>https://xlarms.us/product.html?sku=TIM510-V2THIN</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TIM512-V2</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TIM512-V2THIN</loc>
   </url>
   <url>
@@ -42313,13 +42796,34 @@
     <loc>https://xlarms.us/product.html?sku=TIM533</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TIM604</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TIM609</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TIM631</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TIM633</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TIM641C</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TIM641C-ST</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TIM642C</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TIM642C-ST</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TIM645C</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TIM646C</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TIM650ST</loc>
@@ -42328,7 +42832,16 @@
     <loc>https://xlarms.us/product.html?sku=TIM660CE</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TIM661-S</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TIM667S</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TIM667S-ST</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TIM668S</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TIM670</loc>
@@ -42359,6 +42872,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TIMALPHAGLOCK3-4-GLD</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TIMALPHAGLOCK3-4-GRN</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TIMALPHAGLOCK3-4-L-BLK</loc>
@@ -42433,6 +42949,9 @@
     <loc>https://xlarms.us/product.html?sku=TIMALPHARXM-RED</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TIMAR49ERSAFETY</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TIMARPRO</loc>
   </url>
   <url>
@@ -42461,6 +42980,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TIMMP5</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TIMSCORPION-ST</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TIMSWMP</loc>
@@ -42631,10 +43153,10 @@
     <loc>https://xlarms.us/product.html?sku=TKJRT1XU309SB</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TKJRTXA31316MT</loc>
+    <loc>https://xlarms.us/product.html?sku=TKJRTAC382L</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TKJRTXA31822MT</loc>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXA31316MT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TKJRTXA33122MT</loc>
@@ -42649,7 +43171,7 @@
     <loc>https://xlarms.us/product.html?sku=TKJRTXA72022MT</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TKJRTXAGB31424</loc>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXA78222MT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TKJRTXAGB31620</loc>
@@ -42688,7 +43210,7 @@
     <loc>https://xlarms.us/product.html?sku=TKJRTXATM31624</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TKJRTXATM38226</loc>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXB31620MT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TKJRTXB31822MT</loc>
@@ -42715,6 +43237,12 @@
     <loc>https://xlarms.us/product.html?sku=TKJRTXB43122MT</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXB47022MT</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXB47122MT</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TKJRTXC316S</loc>
   </url>
   <url>
@@ -42722,6 +43250,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TKJRTXC382CAS</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXE31216MT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TKJRTXE31422MT</loc>
@@ -42748,7 +43279,16 @@
     <loc>https://xlarms.us/product.html?sku=TKJRTXG38222MT</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXRBS318</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXRBS320</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TKJRTXRBS331R10</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXRSV316</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TKJRTXRT319</loc>
@@ -42763,7 +43303,10 @@
     <loc>https://xlarms.us/product.html?sku=TKJRTXVA316</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TKJRTXVA331R10</loc>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXVW316</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TKJRTXVW318</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TKJRTXVW370</loc>
@@ -42794,9 +43337,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TM740734</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=TM740735</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TM750700</loc>
@@ -42952,9 +43492,6 @@
     <loc>https://xlarms.us/product.html?sku=TMS30H</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TMS30L</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TMS30M</loc>
   </url>
   <url>
@@ -42976,19 +43513,25 @@
     <loc>https://xlarms.us/product.html?sku=TPPA101032</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TPPA101194</loc>
+    <loc>https://xlarms.us/product.html?sku=TPPA101088</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TPPA101203</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TPPA101256</loc>
+    <loc>https://xlarms.us/product.html?sku=TPPA101222</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TPPA101333</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TPPA101334</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TPPA101337</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TPPA101338</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TPPA201376</loc>
@@ -43120,13 +43663,16 @@
     <loc>https://xlarms.us/product.html?sku=TRAC32064</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TRAC32065</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TRAC32067</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TRAC32068</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRAC32075</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=TRAC32076</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRAC32078</loc>
@@ -43139,6 +43685,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRAC32096</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TRAC32112</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRAC32113</loc>
@@ -43192,9 +43741,6 @@
     <loc>https://xlarms.us/product.html?sku=TRCRHX1056-C-2900051</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TRCRHX1556-C-2900052</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TRCRHX1650-C-2900053</loc>
   </url>
   <url>
@@ -43208,9 +43754,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRDE01-600188</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=TRFN04-C-600988</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRGL01-600210</loc>
@@ -43328,6 +43871,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRHR424-C-2700001</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TRHR940-C-2700006</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRHUNTER-24-3</loc>
@@ -43576,6 +44122,9 @@
     <loc>https://xlarms.us/product.html?sku=TRTA11J</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TRTA11J-308</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TRTA31-C-100552</loc>
   </url>
   <url>
@@ -43591,7 +44140,13 @@
     <loc>https://xlarms.us/product.html?sku=TRTA31-D-100548</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TRTA31-D-100549</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TRTA31-D-100554</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TRTA31F</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRTA31H</loc>
@@ -43609,6 +44164,9 @@
     <loc>https://xlarms.us/product.html?sku=TRTA31RCO-M150CP-G</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TRTA31RCO-M4CP</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TRTA31RCOM150CP</loc>
   </url>
   <url>
@@ -43618,7 +44176,7 @@
     <loc>https://xlarms.us/product.html?sku=TRTA33-C-400378</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TRTA44-C-400329</loc>
+    <loc>https://xlarms.us/product.html?sku=TRTA33-C-400383</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRTA47-C-400341</loc>
@@ -43678,9 +44236,6 @@
     <loc>https://xlarms.us/product.html?sku=TRTR20G</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TRTR22-1</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TRTR24-3G</loc>
   </url>
   <url>
@@ -43691,6 +44246,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRTR25-C-200086</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TRTR25-C-200089</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRTR25-C-200090</loc>
@@ -43733,6 +44291,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRUTP-1022BLT-SS</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TRUTP-1022CMPRC-BLBL</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TRUTP-1022CMPRC-BLSS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRUTP-CMICRO-C</loc>
@@ -43789,9 +44353,6 @@
     <loc>https://xlarms.us/product.html?sku=TRUTP-P365B-XTBC</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TRUTP-P365B-XTBL</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TRUTP-P365DS-BL-RMS</loc>
   </url>
   <url>
@@ -43819,9 +44380,6 @@
     <loc>https://xlarms.us/product.html?sku=TRUTP-P365FS-BC-RMS</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TRUTP-P365MUC-BL</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TRUTP-P365MUC-SS</loc>
   </url>
   <url>
@@ -43847,9 +44405,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRUTP-RXMB-XC</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=TRUTP-RXMB-XTBC</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRUTP-RXMB-XTBL</loc>
@@ -43898,6 +44453,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRYSGAS-875-00BT-00</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TRYSGRI-TRG-A0BT-00</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TRYSGRI-TRG-A0FT-00</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TRYSGRI-VRT-00BT-00</loc>
@@ -43975,6 +44536,9 @@
     <loc>https://xlarms.us/product.html?sku=TS23137</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TS23144</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TS23152</loc>
   </url>
   <url>
@@ -44047,10 +44611,19 @@
     <loc>https://xlarms.us/product.html?sku=TS99033</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TSO1022SBX-MB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TSO1022SR-STD</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TSO1022TE-MB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TSOATE2QSBHBLK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TSOPLIV45TEMBRF</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TSOTDSBX-MB</loc>
@@ -44059,7 +44632,13 @@
     <loc>https://xlarms.us/product.html?sku=TSOXRA2GMG</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=TSOXRA2MB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=TSOXRA2QS</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TSPXRA2TDMOD</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TTIBM9BPV2-00</loc>
@@ -44090,6 +44669,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TTIGBP940-006</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=TTIGBP940-01</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TTIGBP940-05</loc>
@@ -44212,16 +44794,10 @@
     <loc>https://xlarms.us/product.html?sku=TTTR70-SAB-02-TNP</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TTTR70-SBB-14-TNC</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TTTR70-SBS-13-TBF</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TTTR70-SBS-13-TNC</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=TTTR70-SBS-14-TNF</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=TTTR70-SDB-33-TNC</loc>
@@ -44353,9 +44929,6 @@
     <loc>https://xlarms.us/product.html?sku=TYTD-HCATMAGEX3-BLK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=TYTD-MPMW-FS-BLK</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=TYTD-MPTRIG-FSC-BLKBLK</loc>
   </url>
   <url>
@@ -44456,12 +45029,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=UD11240</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=UD12001</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=UD20074</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=UD20080</loc>
@@ -45229,9 +45796,6 @@
     <loc>https://xlarms.us/product.html?sku=UTYFUS-MHF</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=UTYGC-SF-BC-BLK</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=UTYLA385</loc>
   </url>
   <url>
@@ -45347,9 +45911,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=UX2255212</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=UX2292301</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=UX2292325</loc>
@@ -45481,9 +46042,6 @@
     <loc>https://xlarms.us/product.html?sku=VTX5306-IBK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WA2842475</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=WA2842521</loc>
   </url>
   <url>
@@ -45604,9 +46162,6 @@
     <loc>https://xlarms.us/product.html?sku=WA4797067</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WA5030300</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-ASG4L2</loc>
   </url>
   <url>
@@ -45640,9 +46195,6 @@
     <loc>https://xlarms.us/product.html?sku=WALGWP-CRPAS-TL</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WALGWP-CRSEM</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-CRSEM-TL</loc>
   </url>
   <url>
@@ -45659,6 +46211,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-DFM</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-DFM-BT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-DFM-BTN</loc>
@@ -45721,6 +46276,9 @@
     <loc>https://xlarms.us/product.html?sku=WALGWP-FKDM-YL</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-FM3GFP</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-FOAMPLUG1000BX</loc>
   </url>
   <url>
@@ -45766,6 +46324,9 @@
     <loc>https://xlarms.us/product.html?sku=WALGWP-FPM1-FDE</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-FPM1-GY</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-FPM1-PKMO</loc>
   </url>
   <url>
@@ -45781,7 +46342,13 @@
     <loc>https://xlarms.us/product.html?sku=WALGWP-IKNFF1-AMB</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-IKNFF1-CLR</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-IKNFF2-AMB</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-IKNFF2-CLR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-IKNFF2-SMK</loc>
@@ -45791,6 +46358,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-IKNFF4-SMK</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-IKNOF-CLR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-INFM-BL</loc>
@@ -45874,6 +46444,9 @@
     <loc>https://xlarms.us/product.html?sku=WALGWP-RSEM-KPT</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-RSEM-LEB</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-RSEM-LEO</loc>
   </url>
   <url>
@@ -45955,10 +46528,16 @@
     <loc>https://xlarms.us/product.html?sku=WALGWP-RSMPAS</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-RSMPAS-COR</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-RSMPAS-ODG</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-RSMPAS-SGN</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-RSTR-BT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-RZRARC-BLK</loc>
@@ -45971,6 +46550,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-RZRCL-FDE</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-RZRWT</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-RZRWT-BT</loc>
@@ -45995,9 +46577,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-TPRCORD-BL</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=WALGWP-WLK1MEM</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-WRSGL-AMB</loc>
@@ -46075,6 +46654,9 @@
     <loc>https://xlarms.us/product.html?sku=WALGWP-YWFM2-PNK</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WALGWP-YWFM2GFP-LTL</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WALGWP-YWSG-CLR</loc>
   </url>
   <url>
@@ -46094,6 +46676,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WC22P</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WC25G</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WC298BBP</loc>
@@ -46133,6 +46718,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WC320-FST</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WC320-SR</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WC320-XCSB</loc>
@@ -46267,6 +46855,9 @@
     <loc>https://xlarms.us/product.html?sku=WCTR-GTM</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WCTR-GTR</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WCTR-LOWERK-10</loc>
   </url>
   <url>
@@ -46280,9 +46871,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WCTR-TTU-M2-F</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=WH1078948</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WH1081959</loc>
@@ -46384,6 +46972,9 @@
     <loc>https://xlarms.us/product.html?sku=WMDNIBXGB</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WMDNIBXUA300BO-16</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WMDNMGTC</loc>
   </url>
   <url>
@@ -46393,13 +46984,13 @@
     <loc>https://xlarms.us/product.html?sku=WMDNMGTPL</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WN511303392</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=WN511304392</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WN511320395</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WN512268395</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WN512327395</loc>
@@ -46409,12 +47000,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WN512459395</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=WN521111102</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=WN521154102</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WN524200102</loc>
@@ -46433,6 +47018,12 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WN534174117</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WN534177124</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WN534190137</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WN534190141</loc>
@@ -46456,7 +47047,13 @@
     <loc>https://xlarms.us/product.html?sku=WN534217141</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WN534255137</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WN534255140</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WN534255141</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WN534259140</loc>
@@ -46481,9 +47078,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WN535700220</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=WN535700226</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WN5357092002</loc>
@@ -46606,9 +47200,6 @@
     <loc>https://xlarms.us/product.html?sku=WNQ3174BX</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WNQ4170BX</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=WNQ4206BX</loc>
   </url>
   <url>
@@ -46696,7 +47287,7 @@
     <loc>https://xlarms.us/product.html?sku=WNSM556</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WNSTH1234</loc>
+    <loc>https://xlarms.us/product.html?sku=WNSM9FN115</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNSTH12355</loc>
@@ -46733,6 +47324,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNSTLB2036</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WNSUP300BLK</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNSUP350</loc>
@@ -46792,6 +47386,12 @@
     <loc>https://xlarms.us/product.html?sku=WNUSA357SJHPBX</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WNUSA380VP</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WNUSA38SPVP</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WNUSA45250</loc>
   </url>
   <url>
@@ -46802,6 +47402,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNUSA65CM</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WNUSAB121</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNW3030AL</loc>
@@ -46876,7 +47479,13 @@
     <loc>https://xlarms.us/product.html?sku=WNX223DS</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=WNX223R2</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=WNX22H2</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WNX22MH</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNX2432</loc>
@@ -46898,6 +47507,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNX30061</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=WNX30064</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNX300BLK</loc>
@@ -46949,9 +47561,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNX4134</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=WNX4136</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WNX4137</loc>
@@ -47221,9 +47830,6 @@
     <loc>https://xlarms.us/product.html?sku=WR7902M</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WR7904M</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=WR7911M</loc>
   </url>
   <url>
@@ -47482,9 +48088,6 @@
     <loc>https://xlarms.us/product.html?sku=WTAPACHE-9MM-CMNDR-BLK</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WV48001</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=WV48016</loc>
   </url>
   <url>
@@ -47587,9 +48190,6 @@
     <loc>https://xlarms.us/product.html?sku=WV48434</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WV48440</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=WV48449</loc>
   </url>
   <url>
@@ -47624,9 +48224,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WV49150</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=WV49164</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=WV49303</loc>
@@ -47800,9 +48397,6 @@
     <loc>https://xlarms.us/product.html?sku=WYOSP1230PGM</loc>
   </url>
   <url>
-    <loc>https://xlarms.us/product.html?sku=WYOSP2030PGG</loc>
-  </url>
-  <url>
     <loc>https://xlarms.us/product.html?sku=WYR653156EH</loc>
   </url>
   <url>
@@ -47846,9 +48440,6 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=XGGL19-23-G5</loc>
-  </url>
-  <url>
-    <loc>https://xlarms.us/product.html?sku=XGGL26-27</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=XGGL26-27-G5</loc>
@@ -48223,6 +48814,9 @@
     <loc>https://xlarms.us/product.html?sku=YHM-1251</loc>
   </url>
   <url>
+    <loc>https://xlarms.us/product.html?sku=YHM-2155-28</loc>
+  </url>
+  <url>
     <loc>https://xlarms.us/product.html?sku=YHM-226</loc>
   </url>
   <url>
@@ -48281,6 +48875,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=YHM-5415A</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=YHM-6036-28</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=YHM-85-MB-A</loc>
@@ -48407,6 +49004,9 @@
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ZASZR7762XR</loc>
+  </url>
+  <url>
+    <loc>https://xlarms.us/product.html?sku=ZASZR90556FS</loc>
   </url>
   <url>
     <loc>https://xlarms.us/product.html?sku=ZASZS70</loc>
