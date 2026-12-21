@@ -47,7 +47,7 @@
 
 const crypto = require('crypto');
 const nodemailer = require('nodemailer');
-const { S3Client, PutObjectCommand } = require('@aws-sdk/client-s3');
+const { S3Client, PutObjectCommand, GetObjectCommand } = require('@aws-sdk/client-s3');
 
 const ORDERS_PREFIX = 'orders-private';
 const PHONE = '(678) 691-6375';
@@ -276,13 +276,26 @@ exports.handler = async (event, context) => {
       if (process.env.WASABI_BUCKET && process.env.WASABI_KEY && process.env.WASABI_SECRET) {
         try {
           const { client, bucket } = wasabiClient();
-          await client.send(new PutObjectCommand({
-            Bucket: bucket,
-            Key: `${ORDERS_PREFIX}/${orderId}/record.json`,
-            Body: Buffer.from(JSON.stringify(record, null, 2), 'utf8'),
-            ContentType: 'application/json',
-            ServerSideEncryption: 'AES256',
-          }));
+          let stored = false;
+          for (let attempt = 1; attempt <= 3 && !stored; attempt++) {
+            try {
+              await client.send(new PutObjectCommand({
+                Bucket: bucket,
+                Key: `${ORDERS_PREFIX}/${orderId}/record.json`,
+                Body: Buffer.from(JSON.stringify(record, null, 2), 'utf8'),
+                ContentType: 'application/json',
+                ServerSideEncryption: 'AES256',
+              }));
+              const back = await client.send(new GetObjectCommand({
+                Bucket: bucket, Key: `${ORDERS_PREFIX}/${orderId}/record.json`,
+              }));
+              const parsed = JSON.parse(await back.Body.transformToString());
+              stored = parsed && parsed.id === orderId && parsed.status === record.status;
+            } catch (e2) {
+              console.error(`intake-charge record store attempt ${attempt} failed for ${orderId}:`, e2 && e2.message);
+            }
+          }
+          if (!stored) throw new Error('order record not verified in storage after 3 attempts');
         } catch (e) {
           console.error(`intake-charge ${orderId}: order record storage FAILED (charge succeeded):`, e && e.message);
         }
