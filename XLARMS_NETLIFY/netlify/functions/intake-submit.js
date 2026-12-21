@@ -80,8 +80,16 @@ function normPhone(p) {
   const d = String(p || '').replace(/\D/g, '');
   return d.length > 10 ? d.slice(-10) : d;
 }
+// Verified-paid exceptions: orders charged live on Authorize.net before the
+// Dec 18, 2026 response-parse fix were stored as status 'test' / transId 0,
+// so the paid check below rejects a customer who really paid. Each ID here
+// was verified against Authorize.net (ORD-20261218-d8e270 = trans
+// 81961719698, $15 captured). Do not add an ID without that verification.
+const VERIFIED_PAID_PICKUP_ORDERS = new Set(['ORD-20261218-D8E270']);
 function isPaidPickupOrder(rec) {
   if (!rec || typeof rec !== 'object') return false;
+  if (rec.id && VERIFIED_PAID_PICKUP_ORDERS.has(String(rec.id).toUpperCase())
+      && rec.fulfillment === 'pickup' && Number(rec.amountCharged) >= 15) return true;
   if (rec.fulfillment !== 'pickup') return false;
   if (rec.status !== 'paid') return false;
   if (!(Number(rec.amountCharged) >= 15)) return false;
