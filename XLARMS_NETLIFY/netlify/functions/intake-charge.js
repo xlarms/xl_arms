@@ -204,6 +204,12 @@ exports.handler = async (event, context) => {
     // createTransactionResponse at all. Treat that as a test approval —
     // no money moves and there is no transaction ID.
     let testMode = false;
+    // Guard (Dec 21, 2026): live + flat Ok + no transaction = loud failure,
+    // never a silent 'test' approval (see authnet-charge.js Dec 18 bug).
+    if (!ctr && m === 'live' && data && data.messages && data.messages.resultCode === 'Ok') {
+      console.error(`intake-charge ${orderId}: LIVE Ok with no transactionResponse — refusing to mark test.`);
+      return fail(502, `The payment system did not answer clearly. Please call ${PHONE} before trying again so you are not charged twice.`);
+    }
     if (!ctr && data && data.messages && data.messages.resultCode === 'Ok') {
       testMode = true;
       ctr = {
