@@ -554,6 +554,8 @@ form.addEventListener('submit',async function(e){
   }
   if(!res.ok||!data.ok){throw new Error((data&&data.error)||'Send failed.');}
   form.innerHTML='<h2>Received — thank you</h2><p>We received your pickup information. We will call you to confirm your pickup time.</p><p>Bring your original Georgia ID/license and sign the official Form 4473 in person at pickup — that step is required. This pre-copy does not replace the official form.</p><p>Questions? Call <a href="tel:+16786916375">(678) 691-6375</a>, 7 days 10am–6pm EST.</p>';
+  var psDone=document.getElementById('paySection');
+  if(psDone)psDone.style.display='none';
   note.textContent='';
  }catch(err){
   if(timer){clearTimeout(timer);timer=null;}
