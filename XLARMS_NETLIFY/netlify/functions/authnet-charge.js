@@ -720,6 +720,14 @@ exports.handler = async (event, context) => {
   // carries a transactionResponse, so this can never mark a live charge
   // as paid.
   let testMode = false;
+  // Guard (Dec 21, 2026): a flat Ok with no transactionResponse in LIVE
+  // mode must never become a 'test' approval — that hid a real $15 charge
+  // on Dec 18 and later blocked the customer's pickup intake. Test
+  // approvals are sandbox-only; live + unparseable = loud failure.
+  if (!ctr && m === 'live' && data && data.messages && data.messages.resultCode === 'Ok') {
+    console.error(`authnet-charge ${orderId}: LIVE Ok with no transactionResponse — refusing to mark test.`);
+    return fail(502, `The payment system did not answer clearly. Please call ${PHONE} before trying again so you are not charged twice.`);
+  }
   if (!ctr && data && data.messages && data.messages.resultCode === 'Ok') {
     testMode = true;
     ctr = {
