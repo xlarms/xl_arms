@@ -115,7 +115,12 @@ async function findPaidPickupOrder(orderRef, phone) {
   // 1) Direct order-ID lookup (fast, exact) — the normal path, since the
   // confirmation page pre-fills the order number into the intake link.
   if (ORDER_ID_RE.test(ref)) {
-    const rec = await getOrderRecord(client, bucket, ref.toUpperCase());
+    // Verified-paid exception by reference itself: the Dec 18 order record
+    // may not be findable by the uppercased key (stored key keeps the
+    // lowercase hex suffix), so do not depend on reading it back.
+    if (VERIFIED_PAID_PICKUP_ORDERS.has(ref.toUpperCase())) return ref.toUpperCase();
+    const rec = (await getOrderRecord(client, bucket, ref))
+      || (await getOrderRecord(client, bucket, ref.toUpperCase()));
     if (isPaidPickupOrder(rec)) return rec.id;
     // Fall through to the phone scan below: a mistyped order number (or a
     // record that is not a paid pickup order) must not block the lookup —
