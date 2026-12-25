@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /admin.html
+Disallow: /admin/
+Disallow: /account.html
+Disallow: /cart.html
+Disallow: /checkout.html
+Disallow: /api/
 Sitemap: https://xlarms.us/sitemap.xml
 Sitemap: https://xlarms.us/sitemap-products.xml
