@@ -1477,15 +1477,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/ADMAD-B2-H-STD/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810104931304</upc>
-    <name>AM DEF AD-B2 CNTLVR MINI ACOG LOW</name>
-    <brand>American Defense Mfg.</brand>
-    <url>https://xlarms.us/product.html?sku=ADMAD-B2-L-STD</url>
-    <availability>in stock</availability>
-    <price>98.75</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ADMAD-B2-L-STD/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810104931342</upc>
     <name>AM DEF AD-B2 CNTLVR MINI ACOG 2.33"</name>
     <brand>American Defense Mfg.</brand>
@@ -1769,15 +1760,6 @@
     <availability>in stock</availability>
     <price>29.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/ADVA5102342/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>758152104533</upc>
-    <name>ADV TECH AK X1 PISTOL GRIP BLK</name>
-    <brand>ATI Outdoors</brand>
-    <url>https://xlarms.us/product.html?sku=ADVA5102346</url>
-    <availability>in stock</availability>
-    <price>29.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ADVA5102346/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>758152103079</upc>
@@ -2393,15 +2375,6 @@
     <availability>in stock</availability>
     <price>2295.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/AGMRATT35-384-V3/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>810164393906</upc>
-    <name>AGM RATTLERV3 LRF 35-640 BLACK</name>
-    <brand>AGM Global Vision</brand>
-    <url>https://xlarms.us/product.html?sku=AGMRATT35-640-V3</url>
-    <availability>in stock</availability>
-    <price>3495.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/AGMRATT35-640-V3/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>810027777607</upc>
@@ -3889,15 +3862,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/ALN44250/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>026509025443</upc>
-    <name>ALLEN HIDEOUT BELLYBAND HLSTR XL-3XL</name>
-    <brand>Allen Company</brand>
-    <url>https://xlarms.us/product.html?sku=ALN44251</url>
-    <availability>in stock</availability>
-    <price>29.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ALN44251/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>026509025467</upc>
     <name>ALLEN HIDEOUT ANKLE HLSTR O/S BLK</name>
     <brand>Allen Company</brand>
@@ -5082,6 +5046,21 @@
     </firearm>
   </offer>
   <offer>
+    <upc>850053228544</upc>
+    <name>ANGSTADT VOLQ SUMMIT 18.5 .22LR BLK</name>
+    <brand>Angstadt Arms</brand>
+    <url>https://xlarms.us/product.html?sku=ANGAAVV22BM0R</url>
+    <availability>in stock</availability>
+    <price>1599.00</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/ANGAAVV22BM0R/1.jpg</imageUrl>
+    <firearm>
+      <model>Angstadt Arms Vanquish 22</model>
+      <type>nfa products</type>
+      <action>Bolt</action>
+      <caliber>22 LR</caliber>
+    </firearm>
+  </offer>
+  <offer>
     <upc>691835674414</upc>
     <name>APF ELITE LTR 223WYLDE 16" 30RD BLK</name>
     <brand>Alex Pro Firearms</brand>
@@ -5214,15 +5193,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/APX119-186/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>877267000193</upc>
-    <name>AQUAM WORLDWIDE SRS IV RPLC FILTER</name>
-    <brand>Aquamira</brand>
-    <url>https://xlarms.us/product.html?sku=AQU67019</url>
-    <availability>in stock</availability>
-    <price>19.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/AQU67019/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>4806015514879</upc>
     <name>ROCK ISLAND ROCK ULTRA 45ACP 4.25" 8</name>
     <brand>Armscor</brand>
@@ -5247,21 +5217,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/ARM51991/1.jpg</imageUrl>
     <firearm>
       <model>Armscor Rock Series</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>10MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>4806015520009</upc>
-    <name>ROCK ISLAND PRO ULTRA MTCH 10MM 16RD</name>
-    <brand>Armscor</brand>
-    <url>https://xlarms.us/product.html?sku=ARM52000</url>
-    <availability>in stock</availability>
-    <price>1319.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ARM52000/1.jpg</imageUrl>
-    <firearm>
-      <model>Armscor Pro Series</model>
       <type>handguns</type>
       <action>Semi-automatic</action>
       <caliber>10MM</caliber>
@@ -5475,15 +5430,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/ARMASPEC621-12/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810048493760</upc>
-    <name>ARMASPEC M-LOK TO ARCA RAIL 6" BLK</name>
-    <brand>Armaspec</brand>
-    <url>https://xlarms.us/product.html?sku=ARMASPEC621-6</url>
-    <availability>in stock</availability>
-    <price>41.39</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ARMASPEC621-6/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810048493777</upc>
     <name>ARMASPEC M-LOK TO ARCA RAIL 9" BLK</name>
     <brand>Armaspec</brand>
@@ -5536,15 +5482,6 @@
     <availability>in stock</availability>
     <price>17.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/ARMASPECARM205-BLK/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>810048492824</upc>
-    <name>ARMASPEC STLTH RCIL SPRG KIT C H H2</name>
-    <brand>Armaspec</brand>
-    <url>https://xlarms.us/product.html?sku=ARMASPECARM253-AR15KIT</url>
-    <availability>in stock</availability>
-    <price>98.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ARMASPECARM253-AR15KIT/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>810048492695</upc>
@@ -6573,15 +6510,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/ATNNKIRTGCY/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>658175979456</upc>
-    <name>ATN TICO 6 640X512 THERMAL CLIP ON</name>
-    <brand>ATN Corp</brand>
-    <url>https://xlarms.us/product.html?sku=ATNTICO6650A</url>
-    <availability>in stock</availability>
-    <price>2995.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ATNTICO6650A/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>658175872344</upc>
     <name>ATN ODIN 6 MFT 640X480 THERMAL MONO</name>
     <brand>ATN Corp</brand>
@@ -6741,21 +6669,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>602686211086</upc>
-    <name>AUTO ORD 1927A-1 DLX 45ACP 20 &amp; 100</name>
-    <brand>Auto Ordnance</brand>
-    <url>https://xlarms.us/product.html?sku=AUT1100D</url>
-    <availability>in stock</availability>
-    <price>2217.60</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/AUT1100D/1.jpg</imageUrl>
-    <firearm>
-      <model>Auto Ordnance T1</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>45 ACP</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>602686423137</upc>
     <name>AUTO ORD 1927A-1 DLX 45ACP 20RD GOLD</name>
     <brand>Auto Ordnance</brand>
@@ -6886,15 +6799,6 @@
     <availability>in stock</availability>
     <price>34.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/AVIDAVAPK-RP/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>813119015175</upc>
-    <name>REAL AVID ACCU-PUNCH 11PC PIN PNCH</name>
-    <brand>Real Avid</brand>
-    <url>https://xlarms.us/product.html?sku=AVIDAVAPK-S</url>
-    <availability>in stock</availability>
-    <price>34.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/AVIDAVAPK-S/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>813119014758</upc>
@@ -9399,15 +9303,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/BABL300006M/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>819747022035</upc>
-    <name>BALLISTIC BBL 300BLK 10.5" DRP</name>
-    <brand>Ballistic Advantage</brand>
-    <url>https://xlarms.us/product.html?sku=BABL300008M</url>
-    <availability>in stock</availability>
-    <price>156.75</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BABL300008M/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>819747022042</upc>
     <name>BALLISTIC BBL 300BLK 14.5" MODERN</name>
     <brand>Ballistic Advantage</brand>
@@ -9513,15 +9408,6 @@
     <url>https://xlarms.us/product.html?sku=BABL556026M</url>
     <availability>in stock</availability>
     <price>185.25</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
-    <upc>819747020130</upc>
-    <name>BALLISTIC BBL 5.56 16" PENCIL MID</name>
-    <brand>Ballistic Advantage</brand>
-    <url>https://xlarms.us/product.html?sku=BABL556028M</url>
-    <availability>in stock</availability>
-    <price>171.00</price>
     <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
@@ -10023,15 +9909,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>840225712070</upc>
-    <name>B&amp;T TP9N FOREGRIP SNIPER GRY</name>
-    <brand>B&amp;T USA</brand>
-    <url>https://xlarms.us/product.html?sku=BANDT-30671-SG</url>
-    <availability>in stock</availability>
-    <price>100.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BANDT-30671-SG/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>840225719642</upc>
     <name>B&amp;T ROTEX-SF MUZZLE BRAKE 556</name>
     <brand>B&amp;T USA</brand>
@@ -10057,15 +9934,6 @@
     <availability>in stock</availability>
     <price>140.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/BANDTSD-145727/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>819747026231</upc>
-    <name>BALLISTIC BBL FOR GLK 17 TD SFLT BLK</name>
-    <brand>Ballistic Advantage</brand>
-    <url>https://xlarms.us/product.html?sku=BAPSG175T3Q</url>
-    <availability>in stock</availability>
-    <price>175.50</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BAPSG175T3Q/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>716876028467</upc>
@@ -12454,15 +12322,6 @@
     <availability>in stock</availability>
     <price>56.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/BC41432/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>888151060360</upc>
-    <name>B/C PREM CRBN CLNG RODS .270-.50 9"</name>
-    <brand>Birchwood Casey</brand>
-    <url>https://xlarms.us/product.html?sku=BC41440</url>
-    <availability>in stock</availability>
-    <price>44.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BC41440/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>888151060414</upc>
@@ -15063,15 +14922,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/BD600MDG/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>672352246100</upc>
-    <name>BULLDOG PSTL RUG SMALL GREY WO/HNDL</name>
-    <brand>Bulldog Cases</brand>
-    <url>https://xlarms.us/product.html?sku=BD610</url>
-    <availability>in stock</availability>
-    <price>10.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BD610/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>672352246117</upc>
     <name>BULLDOG PSTL RUG MED GREY WO/HNDL</name>
     <brand>Bulldog Cases</brand>
@@ -15223,15 +15073,6 @@
     <availability>in stock</availability>
     <price>36.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/BD900TBC/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>672352249057</upc>
-    <name>BULLDOG XLRG RANGE BAG W/PSTL RUG</name>
-    <brand>Bulldog Cases</brand>
-    <url>https://xlarms.us/product.html?sku=BD905</url>
-    <availability>in stock</availability>
-    <price>86.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BD905/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>672352249101</upc>
@@ -16533,36 +16374,6 @@
       <type>long guns</type>
       <action>Bolt</action>
       <caliber>308 Winchester</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>043125015740</upc>
-    <name>BERGARA HMR 6.5CM MINI-CHAS 22" 5RD</name>
-    <brand>Bergara</brand>
-    <url>https://xlarms.us/product.html?sku=BERB14S352C</url>
-    <availability>in stock</availability>
-    <price>1099.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BERB14S352C/1.jpg</imageUrl>
-    <firearm>
-      <model>Bergara B-14 Series</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>6.5 Creedmoor</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>043125016105</upc>
-    <name>BERGARA LH HMR 6.5CM MINI-CH 22" 5RD</name>
-    <brand>Bergara</brand>
-    <url>https://xlarms.us/product.html?sku=BERB14S352LC</url>
-    <availability>in stock</availability>
-    <price>1129.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BERB14S352LC/1.jpg</imageUrl>
-    <firearm>
-      <model>Bergara B-14 Series</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>6.5 Creedmoor</caliber>
     </firearm>
   </offer>
   <offer>
@@ -18642,15 +18453,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/BH40AM05BKA/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>604544648089</upc>
-    <name>BH TSERIES L2C SIG P250/P320 TLR8 RH</name>
-    <brand>BLACKHAWK</brand>
-    <url>https://xlarms.us/product.html?sku=BH410261BK-R</url>
-    <availability>in stock</availability>
-    <price>84.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BH410261BK-R/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>648018014369</upc>
     <name>BH SNGL MAG CS SNGL ROW MBLK</name>
     <brand>BLACKHAWK</brand>
@@ -18739,15 +18541,6 @@
     <availability>in stock</availability>
     <price>59.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/BH410528BK-R/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>604544616439</upc>
-    <name>BH SERPA CQC BL/PDL P250/P320 RH BK</name>
-    <brand>BLACKHAWK</brand>
-    <url>https://xlarms.us/product.html?sku=BH410561BK-R</url>
-    <availability>in stock</availability>
-    <price>64.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BH410561BK-R/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>604544671100</upc>
@@ -19632,15 +19425,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/BLFSPECIAL-1903-MC/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>812114023031</upc>
-    <name>BL FORCE UNIVERSAL WIRE LOOP BLK</name>
-    <brand>Blue Force Gear</brand>
-    <url>https://xlarms.us/product.html?sku=BLFUWL-PB-P-275-BK</url>
-    <availability>in stock</availability>
-    <price>29.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BLFUWL-PB-P-275-BK/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>812114023888</upc>
     <name>BL FORCE ULOOP 1.00" TAN</name>
     <brand>Blue Force Gear</brand>
@@ -19740,15 +19524,6 @@
     <availability>in stock</availability>
     <price>39.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/BN100000310670/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>810171221155</upc>
-    <name>BANISH FLASH HIDER 30 GOLD 1/2X28</name>
-    <brand>BANISH</brand>
-    <url>https://xlarms.us/product.html?sku=BN100000310859</url>
-    <availability>in stock</availability>
-    <price>140.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BN100000310859/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>810171221162</upc>
@@ -20280,15 +20055,6 @@
     <availability>in stock</availability>
     <price>129.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/BOOTBP-ABC-P30/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>864737000289</upc>
-    <name>BOOTLEG 5.56 NITRIDE BCG COMPLETE</name>
-    <brand>Bootleg</brand>
-    <url>https://xlarms.us/product.html?sku=BOOTBP-C15-BCG</url>
-    <availability>in stock</availability>
-    <price>129.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BOOTBP-C15-BCG/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>861418000330</upc>
@@ -22175,15 +21941,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/BRK4431/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>812296031480</upc>
-    <name>BREEK SLDGHMR AR10 C HNDL AMBI BLK</name>
-    <brand>Breek Arms</brand>
-    <url>https://xlarms.us/product.html?sku=BRK6010</url>
-    <availability>in stock</availability>
-    <price>99.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BRK6010/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>812296031220</upc>
     <name>BREEK SLDGHMR AR15 C HNDL AMBI FDE</name>
     <brand>Breek Arms</brand>
@@ -22439,21 +22196,6 @@
       <type>long guns</type>
       <action>Bolt</action>
       <caliber>300 Winchester Magnum</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>023614859901</upc>
-    <name>BRN XB2 COMPOSITE STS 7MM MAG 26 3RD</name>
-    <brand>Browning</brand>
-    <url>https://xlarms.us/product.html?sku=BRN036008227</url>
-    <availability>in stock</availability>
-    <price>1329.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BRN036008227/1.jpg</imageUrl>
-    <firearm>
-      <model>Browning X-Bolt 2</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>7MM Remington Magnum</caliber>
     </firearm>
   </offer>
   <offer>
@@ -22899,21 +22641,6 @@
     <availability>in stock</availability>
     <price>719.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/BRN051904492/1.jpg</imageUrl>
-    <firearm>
-      <model>Browning 1911-380</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>380 ACP</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>023614443759</upc>
-    <name>BRN 1911-380 BLK MED PRO CMPCT 380</name>
-    <brand>Browning</brand>
-    <url>https://xlarms.us/product.html?sku=BRN051913492</url>
-    <availability>in stock</availability>
-    <price>849.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BRN051913492/1.jpg</imageUrl>
     <firearm>
       <model>Browning 1911-380</model>
       <type>handguns</type>
@@ -24203,15 +23930,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/BSABS30SGA/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>709779913169</upc>
-    <name>BORKA TOOLS PRECISION PEN OILER</name>
-    <brand>Borka</brand>
-    <url>https://xlarms.us/product.html?sku=BTBPO</url>
-    <availability>in stock</availability>
-    <price>12.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BTBPO/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>709779912964</upc>
     <name>BORKA TOOLS STD KIT W/3PC EXT BIT</name>
     <brand>Borka</brand>
@@ -24498,15 +24216,6 @@
     <availability>in stock</availability>
     <price>49.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/BTPTL0065K1/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>709779913015</upc>
-    <name>BORKA TOOLS SCREWDRIVER BITS KIT</name>
-    <brand>Borka</brand>
-    <url>https://xlarms.us/product.html?sku=BTSBK</url>
-    <availability>in stock</availability>
-    <price>39.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/BTSBK/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>000381000170</upc>
@@ -25425,21 +25134,6 @@
     <availability>in stock</availability>
     <price>18.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/CAGR085/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>787450951501</upc>
-    <name>US PALM CAT4 PSTL 556 30RD 11.5" BLK</name>
-    <brand>Century Arms</brand>
-    <url>https://xlarms.us/product.html?sku=CAHG0001000-1-AA-N</url>
-    <availability>in stock</availability>
-    <price>1299.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CAHG0001000-1-AA-N/1.jpg</imageUrl>
-    <firearm>
-      <model>Century Arms STORM CAT4</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>556NATO</caliber>
-    </firearm>
   </offer>
   <offer>
     <upc>787450382329</upc>
@@ -26519,15 +26213,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/CAL110038/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>661120001553</upc>
-    <name>CALDWELL PIC RAIL XLA 6"-9"FIXED BLK</name>
-    <brand>Caldwell</brand>
-    <url>https://xlarms.us/product.html?sku=CAL110140</url>
-    <availability>in stock</availability>
-    <price>57.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CAL110140/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>661120075745</upc>
     <name>CALDWELL E-MAX PRO EARMUFF AQUA</name>
     <brand>Caldwell</brand>
@@ -26949,6 +26634,15 @@
     <availability>in stock</availability>
     <price>44.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/CAL902-365/1.jpg</imageUrl>
+  </offer>
+  <offer>
+    <upc>661120346937</upc>
+    <name>CALDWELL TACT DEADSHOT COMBO-FILLED</name>
+    <brand>Caldwell</brand>
+    <url>https://xlarms.us/product.html?sku=CAL934693</url>
+    <availability>in stock</availability>
+    <price>50.99</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/CAL934693/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>661120393337</upc>
@@ -27445,19 +27139,6 @@
     </ammunition>
   </offer>
   <offer>
-    <upc>076683052025</upc>
-    <name>BLAZER BRASS 380ACP 95GR FMJ 50/1000</name>
-    <brand>Blazer Ammunition</brand>
-    <url>https://xlarms.us/product.html?sku=CCI5202</url>
-    <availability>in stock</availability>
-    <price>24.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CCI5202/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>380 ACP</caliber>
-      <numberOfRounds>50</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
     <upc>604544670981</upc>
     <name>BLAZER BRASS 30SC 115GR FMJ 50/1000</name>
     <brand>Blazer Ammunition</brand>
@@ -27480,19 +27161,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/CCI5210/1.jpg</imageUrl>
     <ammunition>
       <caliber>40 S&amp;W</caliber>
-      <numberOfRounds>50</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
-    <upc>604544656275</upc>
-    <name>BLAZER BRASS 10MM 180GR FMJ 50/1000</name>
-    <brand>Blazer Ammunition</brand>
-    <url>https://xlarms.us/product.html?sku=CCI5221</url>
-    <availability>in stock</availability>
-    <price>32.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CCI5221/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>10MM</caliber>
       <numberOfRounds>50</numberOfRounds>
     </ammunition>
   </offer>
@@ -27837,15 +27505,6 @@
     <availability>in stock</availability>
     <price>6.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/CCOSWP-1201/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>024718913001</upc>
-    <name>CBG S&amp;W PEPPER SPRY 2 OZ FLIP TOP BK</name>
-    <brand>Caliber Gourmet</brand>
-    <url>https://xlarms.us/product.html?sku=CCOSWP-1300</url>
-    <availability>in stock</availability>
-    <price>13.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CCOSWP-1300/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>024718913025</upc>
@@ -28826,21 +28485,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>8053800945196</upc>
-    <name>CHIAPPA LITTLE BADGER 22LR 16.5" GR</name>
-    <brand>Chiappa Firearms</brand>
-    <url>https://xlarms.us/product.html?sku=CHP500-266</url>
-    <availability>in stock</availability>
-    <price>320.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CHP500-266/1.jpg</imageUrl>
-    <firearm>
-      <model>Chiappa Firearms Little Badger</model>
-      <type>long guns</type>
-      <action>Single Shot</action>
-      <caliber>22 LR</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>8053800949255</upc>
     <name>CHIAPPA HONCHO 20/14" 3" WOOD BLACK</name>
     <brand>Chiappa Firearms</brand>
@@ -29462,36 +29106,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>844234239962</upc>
-    <name>CIMARRON ANGEL EYES 45C/44 8" 6RD</name>
-    <brand>Cimarron</brand>
-    <url>https://xlarms.us/product.html?sku=CIMANGELEYES</url>
-    <availability>in stock</availability>
-    <price>713.75</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CIMANGELEYES/1.jpg</imageUrl>
-    <firearm>
-      <model>Cimarron Angel Eyes</model>
-      <type>handguns</type>
-      <action>Revolver</action>
-      <caliber>45 Colt</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>814230010131</upc>
-    <name>CIMARRON 1866 YELLOWBOY 45C 24" 10R</name>
-    <brand>Cimarron</brand>
-    <url>https://xlarms.us/product.html?sku=CIMCA229</url>
-    <availability>in stock</availability>
-    <price>1556.25</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CIMCA229/1.jpg</imageUrl>
-    <firearm>
-      <model>Cimarron 1866</model>
-      <type>long guns</type>
-      <action>Lever</action>
-      <caliber>45 Colt</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>814230100900</upc>
     <name>CIMARRON 1894 CIMARRON 30-30 26" 8RD</name>
     <brand>Cimarron</brand>
@@ -30101,15 +29715,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/CLTVW112/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>709750015691</upc>
-    <name>COLETAC WML VARMINT WRANGLER RH MCBK</name>
-    <brand>Cole-TAC</brand>
-    <url>https://xlarms.us/product.html?sku=CLTVW115</url>
-    <availability>in stock</availability>
-    <price>85.50</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CLTVW115/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810169562383</upc>
     <name>CMC AR15 BCG MIL-SPEC 5.56/.223 SLV</name>
     <brand>CMC Triggers</brand>
@@ -30497,21 +30102,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>810148623593</upc>
-    <name>CMMG BNSHE MK4 300BLK 8" PB 30RD TNG</name>
-    <brand>CMMG</brand>
-    <url>https://xlarms.us/product.html?sku=CMMG30AF20A-TNG</url>
-    <availability>in stock</availability>
-    <price>1549.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CMMG30AF20A-TNG/1.jpg</imageUrl>
-    <firearm>
-      <model>CMMG Banshee</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>300 Blackout</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>816422027477</upc>
     <name>CMMG BARREL 16.1" 350 LEGEND SBN</name>
     <brand>CMMG</brand>
@@ -30606,15 +30196,6 @@
     <availability>in stock</availability>
     <price>11.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/CMMG55AFF34/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>815835017563</upc>
-    <name>CMMG PARTS KIT AR15 HD PIVOT TD PINS</name>
-    <brand>CMMG</brand>
-    <url>https://xlarms.us/product.html?sku=CMMG55AFF3B</url>
-    <availability>in stock</availability>
-    <price>19.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CMMG55AFF3B/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>815835019734</upc>
@@ -33075,15 +32656,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/CRKTTPENWK/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>028478150669</upc>
-    <name>CROSMAN MK45 .177 BB 20RD FDE</name>
-    <brand>Crosman</brand>
-    <url>https://xlarms.us/product.html?sku=CRMK45</url>
-    <availability>in stock</availability>
-    <price>64.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CRMK45/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>028478002210</upc>
     <name>CROSMAN .22 POINTED PELLETS 175/TIN</name>
     <brand>Crosman</brand>
@@ -33451,15 +33023,6 @@
     <availability>in stock</availability>
     <price>62.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/CRU1400/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>810015554012</upc>
-    <name>CRUCIAL IWB UNI LIGHT FOR SF X300U/T</name>
-    <brand>Crucial Concealment</brand>
-    <url>https://xlarms.us/product.html?sku=CRU1401</url>
-    <availability>in stock</availability>
-    <price>62.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/CRU1401/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>810015554135</upc>
@@ -35919,21 +35482,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/CTSP301328/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>098289001672</upc>
-    <name>COLT VIPER 357MAG 4.25" 6RD BLK</name>
-    <brand>Colt's Manufacturing</brand>
-    <url>https://xlarms.us/product.html?sku=CTVIPER-BP4WRR</url>
-    <availability>in stock</availability>
-    <price>1149.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>Colt's Manufacturing Colt Viper</model>
-      <type>handguns</type>
-      <action>Revolver</action>
-      <caliber>357 Magnum</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>098289001405</upc>
     <name>COLT VIPER 357MAG 3" 6RD STS</name>
     <brand>Colt's Manufacturing</brand>
@@ -37563,21 +37111,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>806703024028</upc>
-    <name>CZ 457 AMERICAN SR 22LR TB WLNT 5RD</name>
-    <brand>CZ</brand>
-    <url>https://xlarms.us/product.html?sku=CZ45702402</url>
-    <availability>in stock</availability>
-    <price>729.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>CZ 457</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>22 LR</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>806703024035</upc>
     <name>CZ 457 AMERICAN SR 22WMR TB WLNT 5RD</name>
     <brand>CZ</brand>
@@ -38592,15 +38125,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/DAADA120/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810128160636</upc>
-    <name>DEAD AIR XENO A1 FH 5/8X24 30CAL</name>
-    <brand>Dead Air Armament</brand>
-    <url>https://xlarms.us/product.html?sku=DAADA122</url>
-    <availability>in stock</availability>
-    <price>89.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/DAADA122/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810128163941</upc>
     <name>DEAD AIR XENO GOV 3-PRONG FH 5/8X24</name>
     <brand>Dead Air Armament</brand>
@@ -38781,15 +38305,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/DAADA320/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810128161596</upc>
-    <name>DEAD AIR KEYMO ZERO 5/8X24 .45 CAL</name>
-    <brand>Dead Air Armament</brand>
-    <url>https://xlarms.us/product.html?sku=DAADA321</url>
-    <availability>in stock</availability>
-    <price>90.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/DAADA321/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810128161602</upc>
     <name>DEAD AIR KEYMO ZERO .578X28 .45 CAL</name>
     <brand>Dead Air Armament</brand>
@@ -38932,15 +38447,6 @@
     <availability>in stock</availability>
     <price>17.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/DAC38258/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>761903382593</upc>
-    <name>DAC UNIV SHOTGUN CLEANING KIT 14PC</name>
-    <brand>DAC</brand>
-    <url>https://xlarms.us/product.html?sku=DAC38259</url>
-    <availability>in stock</availability>
-    <price>17.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/DAC38259/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>761903382784</upc>
@@ -39919,15 +39425,6 @@
     </ammunition>
   </offer>
   <offer>
-    <upc>818773023092</upc>
-    <name>DD RIS III RAIL ASSEMBLIES 13" FDE</name>
-    <brand>Daniel Defense</brand>
-    <url>https://xlarms.us/product.html?sku=DD01-004-02383-011</url>
-    <availability>in stock</availability>
-    <price>542.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/DD01-004-02383-011/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>818773023030</upc>
     <name>DD RIS III RAIL ASSEMBLIES 9.5" FDE</name>
     <brand>Daniel Defense</brand>
@@ -39946,15 +39443,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/DD01-004-03261-006/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>818773023054</upc>
-    <name>DD RIS III RAIL ASSEMBLIES 10.5" FDE</name>
-    <brand>Daniel Defense</brand>
-    <url>https://xlarms.us/product.html?sku=DD01-004-03261-011</url>
-    <availability>in stock</availability>
-    <price>542.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/DD01-004-03261-011/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>815604015547</upc>
     <name>DD M4A1 556NATO 14.5"PB BLK/FDE 32RD</name>
     <brand>Daniel Defense</brand>
@@ -39964,21 +39452,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/DD02-088-06027-011/1.jpg</imageUrl>
     <firearm>
       <model>Daniel Defense M4A1</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>223 Remington</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>815604018562</upc>
-    <name>DD M4V7 556NATO 16" 32RD MILPLUS BRN</name>
-    <brand>Daniel Defense</brand>
-    <url>https://xlarms.us/product.html?sku=DD02-128-02338-047</url>
-    <availability>in stock</availability>
-    <price>2186.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/DD02-128-02338-047/1.jpg</imageUrl>
-    <firearm>
-      <model>Daniel Defense DDM4V7</model>
       <type>long guns</type>
       <action>Semi-automatic</action>
       <caliber>223 Remington</caliber>
@@ -40196,15 +39669,6 @@
     <availability>in stock</availability>
     <price>18.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/DFKFG-BLK/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>860010992616</upc>
-    <name>DFCO KUNG FU GRIP FDE</name>
-    <brand>Die Free Co</brand>
-    <url>https://xlarms.us/product.html?sku=DFKFG-FDE</url>
-    <availability>in stock</availability>
-    <price>18.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/DFKFG-FDE/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>860010992630</upc>
@@ -42427,21 +41891,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>850067243489</upc>
-    <name>DERYA DY9Z 9MM 3.5" 15RD OR FDE/BLK</name>
-    <brand>Derya</brand>
-    <url>https://xlarms.us/product.html?sku=DYRDY9Z-TTFDE-TR</url>
-    <availability>in stock</availability>
-    <price>349.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/DYRDY9Z-TTFDE-TR/1.jpg</imageUrl>
-    <firearm>
-      <model>Derya DY9Z</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>850067243458</upc>
     <name>DERYA DY9Z 9MM 3.5" 15RD OR GRAY/BLK</name>
     <brand>Derya</brand>
@@ -42776,21 +42225,6 @@
     <availability>in stock</availability>
     <price>609.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/EA390451/1.jpg</imageUrl>
-    <firearm>
-      <model>Girsan MCP35</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>741566905681</upc>
-    <name>GIRSAN MCP35 9MM 4.87" 15RD GOLD</name>
-    <brand>Girsan</brand>
-    <url>https://xlarms.us/product.html?sku=EA390488</url>
-    <availability>in stock</availability>
-    <price>969.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/EA390488/1.jpg</imageUrl>
     <firearm>
       <model>Girsan MCP35</model>
       <type>handguns</type>
@@ -43648,15 +43082,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/EOEFLX6RWTAN/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>672294600336</upc>
-    <name>EOTECH EXPS3 68MOA RING/1MOA DOT QR</name>
-    <brand>EOTECH</brand>
-    <url>https://xlarms.us/product.html?sku=EOEXPS3-0</url>
-    <availability>in stock</availability>
-    <price>815.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/EOEXPS3-0/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>672294600350</upc>
     <name>EOTECH EXPS3 68MOA RING/1MOA DOT TAN</name>
     <brand>EOTECH</brand>
@@ -44206,15 +43631,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/ESD-SL-CB-QD/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>850051820092</upc>
-    <name>ESD SLING DESERT TIGER STRIPE</name>
-    <brand>Edgar Sherman Design</brand>
-    <url>https://xlarms.us/product.html?sku=ESD-SL-DTS</url>
-    <availability>in stock</availability>
-    <price>50.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ESD-SL-DTS/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>850051820283</upc>
     <name>ESD SLING FLECKTARN</name>
     <brand>Edgar Sherman Design</brand>
@@ -44384,15 +43800,6 @@
     <availability>in stock</availability>
     <price>14.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/EVO44377-EV/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>814640026647</upc>
-    <name>EVODS RAWHIDE 44" LEVER ACTION CASE</name>
-    <brand>Evolution Outdoor</brand>
-    <url>https://xlarms.us/product.html?sku=EVO44380-EV</url>
-    <availability>in stock</availability>
-    <price>69.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/EVO44380-EV/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>814640026654</upc>
@@ -44995,19 +44402,6 @@
     </ammunition>
   </offer>
   <offer>
-    <upc>762344706573</upc>
-    <name>FIOCCHI 40SW 165GR FMJ 50/1000</name>
-    <brand>Fiocchi Ammunition</brand>
-    <url>https://xlarms.us/product.html?sku=F40SWF</url>
-    <availability>in stock</availability>
-    <price>26.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/F40SWF/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>40 S&amp;W</caliber>
-      <numberOfRounds>50</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
     <upc>762344703589</upc>
     <name>FIOCCHI D&amp;Q 410 BORE 2.5" #8 25/250</name>
     <brand>Fiocchi Ammunition</brand>
@@ -45109,19 +44503,6 @@
     <ammunition>
       <caliber>45 ACP</caliber>
       <numberOfRounds>50</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
-    <upc>762344713403</upc>
-    <name>FIOCCHI RD 5.7X28MM 40GR FMJ 150/450</name>
-    <brand>Fiocchi Ammunition</brand>
-    <url>https://xlarms.us/product.html?sku=F57FMJ40</url>
-    <availability>in stock</availability>
-    <price>120.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/F57FMJ40/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>5.7X28MM</caliber>
-      <numberOfRounds>150</numberOfRounds>
     </ammunition>
   </offer>
   <offer>
@@ -46336,19 +45717,6 @@
     <availability>in stock</availability>
     <price>15.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/FEF127SS2/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>12 Gauge</caliber>
-      <numberOfRounds>5</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
-    <upc>029465009946</upc>
-    <name>FED PWRSHK 12GA 2.75 MG RFL SG 5/250</name>
-    <brand>Federal</brand>
-    <url>https://xlarms.us/product.html?sku=FEF130RS</url>
-    <availability>in stock</availability>
-    <price>13.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/FEF130RS/1.jpg</imageUrl>
     <ammunition>
       <caliber>12 Gauge</caliber>
       <numberOfRounds>5</numberOfRounds>
@@ -48182,19 +47550,6 @@
     <availability>in stock</availability>
     <price>61.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/FEPWBX1343/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>12 Gauge</caliber>
-      <numberOfRounds>25</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
-    <upc>604544623185</upc>
-    <name>FED BLK CLOUD 12GA 3.5" BB 25/250</name>
-    <brand>Federal</brand>
-    <url>https://xlarms.us/product.html?sku=FEPWBX134BB</url>
-    <availability>in stock</availability>
-    <price>61.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/FEPWBX134BB/1.jpg</imageUrl>
     <ammunition>
       <caliber>12 Gauge</caliber>
       <numberOfRounds>25</numberOfRounds>
@@ -50041,15 +49396,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/FORT556-HAMMER-ANO-ODG/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>855476008162</upc>
-    <name>FORTIS SWITCH RAIL 13.8 MLOK MOD 1</name>
-    <brand>Fortis Manufacturing, Inc.</brand>
-    <url>https://xlarms.us/product.html?sku=FORT556-SWITCHM1-138ML</url>
-    <availability>in stock</availability>
-    <price>227.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/FORT556-SWITCHM1-138ML/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>850015927720</upc>
     <name>FORTIS SWITCH RAIL 15.3" MLOK MOD 1</name>
     <brand>Fortis Manufacturing, Inc.</brand>
@@ -50138,15 +49484,6 @@
     <availability>in stock</availability>
     <price>379.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/FORTLAS-BNDL-15/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>855476008797</upc>
-    <name>FORTIS GAS BLOCK M2 .750 SS</name>
-    <brand>Fortis Manufacturing, Inc.</brand>
-    <url>https://xlarms.us/product.html?sku=FORTLPGB-SS-M2</url>
-    <availability>in stock</availability>
-    <price>52.20</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/FORTLPGB-SS-M2/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>855476008094</upc>
@@ -50356,21 +49693,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>856169007936</upc>
-    <name>FRD ORD FX9 SBA3 9MM 8" 32RD ODG</name>
-    <brand>Freedom Ordnance</brand>
-    <url>https://xlarms.us/product.html?sku=FRDFX9P8S-ODG</url>
-    <availability>in stock</availability>
-    <price>879.99</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>Freedom Ordnance FX9</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>856169007004</upc>
     <name>FRD ORD FX9 PCC 9MM 16" 32RD BLK</name>
     <brand>Freedom Ordnance</brand>
@@ -50402,6 +49724,15 @@
     <availability>in stock</availability>
     <price>25.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/FROG14976EA/1.jpg</imageUrl>
+  </offer>
+  <offer>
+    <upc>736211152008</upc>
+    <name>FROGLUBE SYSTEM KIT FROGTUBE LARGE</name>
+    <brand>FrogLube</brand>
+    <url>https://xlarms.us/product.html?sku=FROG15200</url>
+    <availability>in stock</availability>
+    <price>48.20</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/FROG15200/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>736211152077</upc>
@@ -50675,15 +50006,6 @@
     <availability>in stock</availability>
     <price>219.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/FX10A863P12NGQ/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>816341020214</upc>
-    <name>FAXON DUTY BBL 556NATO 20" GNNR BLK</name>
-    <brand>Faxon Firearms</brand>
-    <url>https://xlarms.us/product.html?sku=FX15A58R20NGQ</url>
-    <availability>in stock</availability>
-    <price>176.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/FX15A58R20NGQ/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>816341028067</upc>
@@ -52819,15 +52141,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/GGP60152TAA/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810001172831</upc>
-    <name>GGG LIGHTWEIGHT ASSAULT PACK MOD1 MC</name>
-    <brand>Grey Ghost Gear</brand>
-    <url>https://xlarms.us/product.html?sku=GGP60155TAA</url>
-    <availability>in stock</availability>
-    <price>109.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/GGP60155TAA/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810001170721</upc>
     <name>GGG RANGE BAG BLACK W/RED ZIPPER PUL</name>
     <brand>Grey Ghost Gear</brand>
@@ -53060,15 +52373,6 @@
     <availability>in stock</availability>
     <price>84.63</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/GGPGGPSCK320/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>860006002008</upc>
-    <name>GGP SLIDE COMPLETION KIT FOR GLOCK</name>
-    <brand>Grey Ghost Precision</brand>
-    <url>https://xlarms.us/product.html?sku=GGPGGPSCKG17G19</url>
-    <availability>in stock</availability>
-    <price>91.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/GGPGGPSCKG17G19/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>810001172275</upc>
@@ -53663,15 +52967,6 @@
     <availability>in stock</availability>
     <price>148.48</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/GL79012/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>764503110023</upc>
-    <name>GLOCK OEM PERFECTION T-SHRT BLK XL</name>
-    <brand>GLOCK</brand>
-    <url>https://xlarms.us/product.html?sku=GLAA11002</url>
-    <availability>in stock</availability>
-    <price>15.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/GLAA11002/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>764503110030</upc>
@@ -54291,7 +53586,7 @@
     <brand>Belom</brand>
     <url>https://xlarms.us/product.html?sku=GLOBEL8606110608093</url>
     <availability>in stock</availability>
-    <price>19.95</price>
+    <price>16.93</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/GLOBEL8606110608093/1.jpg</imageUrl>
     <ammunition>
       <caliber>7.62X39</caliber>
@@ -54304,7 +53599,7 @@
     <brand>Sterling</brand>
     <url>https://xlarms.us/product.html?sku=GLOSRL8698779949730</url>
     <availability>in stock</availability>
-    <price>9.84</price>
+    <price>10.57</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/GLOSRL8698779949730/1.jpg</imageUrl>
     <ammunition>
       <caliber>12 Gauge</caliber>
@@ -54429,25 +53724,12 @@
     </ammunition>
   </offer>
   <offer>
-    <upc>8698779955748</upc>
-    <name>STERLING 9MM 115GR FMJ BRASS 50/1500</name>
-    <brand>Sterling</brand>
-    <url>https://xlarms.us/product.html?sku=GLOSRL8698779955748</url>
-    <availability>in stock</availability>
-    <price>20.33</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/GLOSRL8698779955748/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>9MM</caliber>
-      <numberOfRounds>50</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
     <upc>8698779959166</upc>
     <name>STERLING BG 12GA 2.75" SLUG 10/200</name>
     <brand>Sterling</brand>
     <url>https://xlarms.us/product.html?sku=GLOSRL8698779959166</url>
     <availability>in stock</availability>
-    <price>9.90</price>
+    <price>10.61</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/GLOSRL8698779959166/1.jpg</imageUrl>
     <ammunition>
       <caliber>12 Gauge</caliber>
@@ -54486,7 +53768,7 @@
     <brand>Sterling</brand>
     <url>https://xlarms.us/product.html?sku=GLOSRL8698779967222</url>
     <availability>in stock</availability>
-    <price>17.87</price>
+    <price>22.19</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/GLOSRL8698779967222/1.jpg</imageUrl>
     <ammunition>
       <caliber>556NATO</caliber>
@@ -54844,6 +54126,21 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/GLPV2350201MOS/1.jpg</imageUrl>
     <firearm>
       <model>GLOCK 23V MOS</model>
+      <type>handguns</type>
+      <action>Semi-automatic</action>
+      <caliber>40 S&amp;W</caliber>
+    </firearm>
+  </offer>
+  <offer>
+    <upc>764503067907</upc>
+    <name>GLOCK 23 (V) 40SW 13RD 3 MAGS</name>
+    <brand>GLOCK</brand>
+    <url>https://xlarms.us/product.html?sku=GLPV2350203</url>
+    <availability>in stock</availability>
+    <price>539.00</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/GLPV2350203/1.jpg</imageUrl>
+    <firearm>
+      <model>GLOCK 23</model>
       <type>handguns</type>
       <action>Semi-automatic</action>
       <caliber>40 S&amp;W</caliber>
@@ -55351,21 +54648,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>764503072864</upc>
-    <name>GLOCK 43X 9MM 15RD MOS FS BLK</name>
-    <brand>GLOCK</brand>
-    <url>https://xlarms.us/product.html?sku=GLUX4350203FRMOS</url>
-    <availability>in stock</availability>
-    <price>484.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>GLOCK 43X</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>810188108586</upc>
     <name>GLOCK 43X 9MM 10RD MOSK FS BUBBLE TB</name>
     <brand>GLOCK</brand>
@@ -55516,21 +54798,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>810188109521</upc>
-    <name>GLOCK 43X 9MM 15RD M81 TRN CAMO</name>
-    <brand>GLOCK</brand>
-    <url>https://xlarms.us/product.html?sku=GLUX4350204NR15TORNSCT</url>
-    <availability>in stock</availability>
-    <price>670.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/GLUX4350204NR15TORNSCT/1.jpg</imageUrl>
-    <firearm>
-      <model>GLOCK 43X</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>810100238674</upc>
     <name>GLOCK 43X 9MM 15RD FR VELVET FROST</name>
     <brand>GLOCK</brand>
@@ -55556,21 +54823,6 @@
     <firearm>
       <model>GLOCK 43X</model>
       <type>nfa products</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>810188109996</upc>
-    <name>GLOCK 43X 9MM 15RD 80'S DAY CERAKOTE</name>
-    <brand>GLOCK</brand>
-    <url>https://xlarms.us/product.html?sku=GLUX4350204R1580DAYSCT</url>
-    <availability>in stock</availability>
-    <price>655.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>GLOCK 43X</model>
-      <type>handguns</type>
       <action>Semi-automatic</action>
       <caliber>9MM</caliber>
     </firearm>
@@ -59096,19 +58348,6 @@
     </ammunition>
   </offer>
   <offer>
-    <upc>090255827415</upc>
-    <name>HRNDY LVREVO 45-70 250GR MFX 20/200</name>
-    <brand>Hornady</brand>
-    <url>https://xlarms.us/product.html?sku=H82741</url>
-    <availability>in stock</availability>
-    <price>92.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/H82741/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>45-70 Government</caliber>
-      <numberOfRounds>20</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
     <upc>090255827422</upc>
     <name>HRNDY 45-70 GOVT 410 GR SUB-X 20/200</name>
     <brand>Hornady</brand>
@@ -59352,19 +58591,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/H83366/1.jpg</imageUrl>
     <ammunition>
       <caliber>22-250 Remington</caliber>
-      <numberOfRounds>20</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
-    <upc>090255834116</upc>
-    <name>HRNDY MATCH 22CM 80GR ELD-M 20/200</name>
-    <brand>Hornady</brand>
-    <url>https://xlarms.us/product.html?sku=H83411</url>
-    <availability>in stock</availability>
-    <price>63.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/H83411/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>22 Creedmoor</caliber>
       <numberOfRounds>20</numberOfRounds>
     </ammunition>
   </offer>
@@ -60376,15 +59602,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/HB1A2BR/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>051156113113</upc>
-    <name>HARRIS BIPOD 6-9" HI BNCH SELF LEVEL</name>
-    <brand>Harris Engineering</brand>
-    <url>https://xlarms.us/product.html?sku=HB1A2BR2</url>
-    <availability>in stock</availability>
-    <price>110.97</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/HB1A2BR2/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>051156112123</upc>
     <name>HARRIS BIPOD 9-13" HIGH FIXED</name>
     <brand>Harris Engineering</brand>
@@ -60716,21 +59933,6 @@
     <availability>in stock</availability>
     <price>207.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HE22MB6/1.jpg</imageUrl>
-    <firearm>
-      <model>Heritage Rough Rider</model>
-      <type>handguns</type>
-      <action>Revolver</action>
-      <caliber>22 LR</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>727962500415</upc>
-    <name>HERITAGE 22/22M 9" 6RD BL W/COCOBOLO</name>
-    <brand>Heritage</brand>
-    <url>https://xlarms.us/product.html?sku=HE22MB9</url>
-    <availability>in stock</availability>
-    <price>228.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/HE22MB9/1.jpg</imageUrl>
     <firearm>
       <model>Heritage Rough Rider</model>
       <type>handguns</type>
@@ -61612,21 +60814,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>619835609090</upc>
-    <name>HENRY H6 BIG BOY EAGLE SCOUT 44MAG</name>
-    <brand>Henry Repeating Arms</brand>
-    <url>https://xlarms.us/product.html?sku=HENH006GES2</url>
-    <availability>in stock</availability>
-    <price>1851.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>Henry Repeating Arms Big Boy</model>
-      <type>long guns</type>
-      <action>Lever</action>
-      <caliber>44 Magnum</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>619835060716</upc>
     <name>HENRY H6 BIG BOY LL 44MAG 20" 10RD</name>
     <brand>Henry Repeating Arms</brand>
@@ -61759,21 +60946,6 @@
       <type>long guns</type>
       <action>Lever</action>
       <caliber>360 Buckhammer</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>619835090393</upc>
-    <name>HENRY H9 BEAR'S LEG 30-30 13.8" 3RD</name>
-    <brand>Henry Repeating Arms</brand>
-    <url>https://xlarms.us/product.html?sku=HENH009GBLX-3030</url>
-    <availability>in stock</availability>
-    <price>1129.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>Henry Repeating Arms H09</model>
-      <type>handguns</type>
-      <action>Lever</action>
-      <caliber>30-30 Winchester</caliber>
     </firearm>
   </offer>
   <offer>
@@ -62104,21 +61276,6 @@
       <type>long guns</type>
       <action>Lever</action>
       <caliber>308 Winchester</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>619835300133</upc>
-    <name>HENRY H14 LONG RNGR WILD 223REM 20"</name>
-    <brand>Henry Repeating Arms</brand>
-    <url>https://xlarms.us/product.html?sku=HENH014WL-223</url>
-    <availability>in stock</availability>
-    <price>2280.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/HENH014WL-223/1.jpg</imageUrl>
-    <firearm>
-      <model>Henry Repeating Arms Long Ranger</model>
-      <type>long guns</type>
-      <action>Lever</action>
-      <caliber>223 Remington</caliber>
     </firearm>
   </offer>
   <offer>
@@ -62770,19 +61927,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/HEXHXID4-GLK17-GRN/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>090255711394</upc>
-    <name>FRONTIER 556NATO 55GR FM193 20/500</name>
-    <brand>Frontier Cartridge</brand>
-    <url>https://xlarms.us/product.html?sku=HFR200</url>
-    <availability>in stock</availability>
-    <price>17.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/HFR200/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>556NATO</caliber>
-      <numberOfRounds>20</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
     <upc>090255730340</upc>
     <name>FRONTIER 7.62X51 150GR FMJ 20/200</name>
     <brand>Frontier Cartridge</brand>
@@ -63325,21 +62469,6 @@
     <availability>in stock</availability>
     <price>999.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HK81001223/1.jpg</imageUrl>
-    <firearm>
-      <model>Heckler &amp; Koch VP9A1 X Crossover</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>642230273405</upc>
-    <name>HK VP9A1 X TAC OR 9MM 4.7" TB 15R BK</name>
-    <brand>Heckler &amp; Koch</brand>
-    <url>https://xlarms.us/product.html?sku=HK81001224</url>
-    <availability>in stock</availability>
-    <price>999.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
     <firearm>
       <model>Heckler &amp; Koch VP9A1 X Crossover</model>
       <type>handguns</type>
@@ -64221,15 +63350,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/HO18100/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>743108182000</upc>
-    <name>HOGUE HANDALL BVRTL BLK FOR G42/43</name>
-    <brand>Hogue</brand>
-    <url>https://xlarms.us/product.html?sku=HO18200</url>
-    <availability>in stock</availability>
-    <price>16.11</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/HO18200/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>743108182208</upc>
     <name>HOGUE 380 RUB GRP PAD 6RD BLK</name>
     <brand>Hogue</brand>
@@ -64363,15 +63483,6 @@
     <availability>in stock</availability>
     <price>188.96</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HO24263/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>743108242735</upc>
-    <name>HOGUE DEKA 3.25" CLP TMB G10 BLU LV</name>
-    <brand>Hogue</brand>
-    <url>https://xlarms.us/product.html?sku=HO24273</url>
-    <availability>in stock</availability>
-    <price>188.96</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/HO24273/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>743108243633</upc>
@@ -66074,15 +65185,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/HS509PLT-507C/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810047071006</upc>
-    <name>H-SUN 509 ADAPTER FOR CZ P10</name>
-    <brand>Holosun Technologies</brand>
-    <url>https://xlarms.us/product.html?sku=HS509PLT-CZP10</url>
-    <availability>in stock</availability>
-    <price>39.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/HS509PLT-CZP10/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810047071044</upc>
     <name>H-SUN 509 ADAPTER FOR FNX-45</name>
     <brand>Holosun Technologies</brand>
@@ -66367,7 +65469,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSEPS-CARRY-GD-2</url>
     <availability>in stock</availability>
-    <price>290.39</price>
+    <price>329.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSEPS-CARRY-GD-2/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -66376,7 +65478,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSEPS-CARRY-GD-6</url>
     <availability>in stock</availability>
-    <price>290.39</price>
+    <price>329.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSEPS-CARRY-GD-6/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -66385,7 +65487,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSEPS-CARRY-GD-MRS</url>
     <availability>in stock</availability>
-    <price>351.99</price>
+    <price>399.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSEPS-CARRY-GD-MRS/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -66394,7 +65496,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSEPS-CARRY-GR-2</url>
     <availability>in stock</availability>
-    <price>303.59</price>
+    <price>344.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSEPS-CARRY-GR-2/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -66403,7 +65505,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSEPS-CARRY-GR-6</url>
     <availability>in stock</availability>
-    <price>303.59</price>
+    <price>344.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSEPS-CARRY-GR-6/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -66412,7 +65514,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSEPS-CARRY-GR-MRS</url>
     <availability>in stock</availability>
-    <price>378.39</price>
+    <price>429.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSEPS-CARRY-GR-MRS/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -66421,7 +65523,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSEPS-CARRY-RD-2</url>
     <availability>in stock</availability>
-    <price>290.39</price>
+    <price>329.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSEPS-CARRY-RD-2/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -66430,7 +65532,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSEPS-CARRY-RD-6</url>
     <availability>in stock</availability>
-    <price>290.39</price>
+    <price>329.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSEPS-CARRY-RD-6/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -66439,7 +65541,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSEPS-CARRY-RD-MRS</url>
     <availability>in stock</availability>
-    <price>351.99</price>
+    <price>399.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSEPS-CARRY-RD-MRS/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -66558,24 +65660,6 @@
     <availability>in stock</availability>
     <price>37.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSG16PT01BK/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>849954038345</upc>
-    <name>HSGI POLYMER PISTOL TACO V2 ODG</name>
-    <brand>High Speed Gear</brand>
-    <url>https://xlarms.us/product.html?sku=HSG16PT01OD</url>
-    <availability>in stock</availability>
-    <price>37.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/HSG16PT01OD/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>849954000076</upc>
-    <name>HSGI X2R TACO MOLLE MC</name>
-    <brand>High Speed Gear</brand>
-    <url>https://xlarms.us/product.html?sku=HSGI112R00MC</url>
-    <availability>in stock</availability>
-    <price>59.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/HSGI112R00MC/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>849954000151</upc>
@@ -67015,7 +66099,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHE407K-GR-X2</url>
     <availability>in stock</availability>
-    <price>211.19</price>
+    <price>239.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHE407K-GR-X2/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67060,7 +66144,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHE507K-GR-X2</url>
     <availability>in stock</availability>
-    <price>281.59</price>
+    <price>319.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHE507K-GR-X2/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67087,7 +66171,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHE509T-GR-X2</url>
     <availability>in stock</availability>
-    <price>390.99</price>
+    <price>459.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHE509T-GR-X2/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67096,7 +66180,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHE509T-RD-X2</url>
     <availability>in stock</availability>
-    <price>365.49</price>
+    <price>429.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHE509T-RD-X2/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67105,7 +66189,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHE509T-X2-GD</url>
     <availability>in stock</availability>
-    <price>365.49</price>
+    <price>429.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHE509T-X2-GD/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67159,7 +66243,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHM3X</url>
     <availability>in stock</availability>
-    <price>175.99</price>
+    <price>199.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHM3X/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67168,7 +66252,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHM3X-MICRO</url>
     <availability>in stock</availability>
-    <price>202.39</price>
+    <price>229.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHM3X-MICRO/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67177,7 +66261,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHM3XT</url>
     <availability>in stock</availability>
-    <price>263.99</price>
+    <price>299.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHM3XT/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67186,7 +66270,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHM6X</url>
     <availability>in stock</availability>
-    <price>290.39</price>
+    <price>329.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHM6X/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67240,7 +66324,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHS407K-X2</url>
     <availability>in stock</availability>
-    <price>197.99</price>
+    <price>224.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHS407K-X2/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67303,7 +66387,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSHS507K-X2</url>
     <availability>in stock</availability>
-    <price>260.47</price>
+    <price>295.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSHS507K-X2/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67528,7 +66612,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSRONIN-EPS-CARRYGRMRS</url>
     <availability>in stock</availability>
-    <price>369.59</price>
+    <price>419.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSRONIN-EPS-CARRYGRMRS/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67537,7 +66621,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSRONIN-EPS-CARRYRDMRS</url>
     <availability>in stock</availability>
-    <price>343.19</price>
+    <price>389.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSRONIN-EPS-CARRYRDMRS/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67573,7 +66657,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSSCS-320-GR</url>
     <availability>in stock</availability>
-    <price>351.99</price>
+    <price>399.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSSCS-320-GR/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67582,7 +66666,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSSCS-CARRY-GR</url>
     <availability>in stock</availability>
-    <price>351.99</price>
+    <price>399.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSSCS-CARRY-GR/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67591,7 +66675,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSSCS-M-GR</url>
     <availability>in stock</availability>
-    <price>307.99</price>
+    <price>349.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSSCS-M-GR/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67600,7 +66684,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSSCS-MP2-GR</url>
     <availability>in stock</availability>
-    <price>307.99</price>
+    <price>349.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSSCS-MP2-GR/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67609,7 +66693,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSSCS-P10-GR</url>
     <availability>in stock</availability>
-    <price>307.99</price>
+    <price>349.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSSCS-P10-GR/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67618,7 +66702,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSSCS-PDP-GR</url>
     <availability>in stock</availability>
-    <price>307.99</price>
+    <price>349.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSSCS-PDP-GR/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -67627,7 +66711,7 @@
     <brand>Holosun Technologies</brand>
     <url>https://xlarms.us/product.html?sku=HSSCS-VP9-GR</url>
     <availability>in stock</availability>
-    <price>307.99</price>
+    <price>349.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/HSSCS-VP9-GR/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -68037,36 +67121,6 @@
     <availability>in stock</availability>
     <price>105.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/ITPM04/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>818004025895</upc>
-    <name>IWI GALIL ACE GEN1 7.62X39 13" BRACE</name>
-    <brand>IWI US, Inc</brand>
-    <url>https://xlarms.us/product.html?sku=IWIGAP1339SB</url>
-    <availability>in stock</availability>
-    <price>1821.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/IWIGAP1339SB/1.jpg</imageUrl>
-    <firearm>
-      <model>IWI US, Inc Galil Ace</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>7.62X39</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>818004022450</upc>
-    <name>IWI GALIL ACE GEN2 762X39 8.3" BLK</name>
-    <brand>IWI US, Inc</brand>
-    <url>https://xlarms.us/product.html?sku=IWIGAP36</url>
-    <availability>in stock</availability>
-    <price>1683.99</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>IWI US, Inc Galil Ace Pistol</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>7.62X39</caliber>
-    </firearm>
   </offer>
   <offer>
     <upc>818004022399</upc>
@@ -68663,15 +67717,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/KAKAR15-UP-173/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>811163035743</upc>
-    <name>KAK K-SPEC ENH AR BOLT 556/300BLK PH</name>
-    <brand>KAK Industry</brand>
-    <url>https://xlarms.us/product.html?sku=KAKMO-303-0502-011</url>
-    <availability>in stock</availability>
-    <price>80.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/KAKMO-303-0502-011/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>811163036979</upc>
     <name>KAK PLAN B BLAST SHIELD BLK</name>
     <brand>KAK Industry</brand>
@@ -69129,15 +68174,6 @@
     <availability>in stock</availability>
     <price>19.85</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/KBAR9921/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>617717299247</upc>
-    <name>KBAR KRUNCH SPOON/STRAW</name>
-    <brand>KA-BAR Knives</brand>
-    <url>https://xlarms.us/product.html?sku=KBAR9924</url>
-    <availability>in stock</availability>
-    <price>8.75</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/KBAR9924/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>617717299254</upc>
@@ -69696,15 +68732,6 @@
     <availability>in stock</availability>
     <price>64.99</price>
     <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
-    <upc>087171063683</upc>
-    <name>KERSHAW LUCID 3.2" PLN BLUE/STNLSS</name>
-    <brand>Kershaw</brand>
-    <url>https://xlarms.us/product.html?sku=KER2036</url>
-    <availability>in stock</availability>
-    <price>65.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/KER2036/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>087171063973</upc>
@@ -71450,15 +70477,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/KLBSHO216/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>026249000199</upc>
-    <name>KLEEN BR UNIV HG/RFL/SG CLN KIT</name>
-    <brand>Kleen-Bore</brand>
-    <url>https://xlarms.us/product.html?sku=KLBUK213</url>
-    <availability>in stock</availability>
-    <price>35.69</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/KLBUK213/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>026249906552</upc>
     <name>KLEEN BR DBL NYL &amp; BZ CLN BRUSH SET</name>
     <brand>Kleen-Bore</brand>
@@ -72560,15 +71578,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/KRKVA-MX2K10BL00/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>811607033045</upc>
-    <name>KRISS MAGEX2 KIT FOR G20 +18RD 3PK</name>
-    <brand>KRISS USA, Inc</brand>
-    <url>https://xlarms.us/product.html?sku=KRKVA-MX2K10BL01</url>
-    <availability>in stock</availability>
-    <price>85.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/KRKVA-MX2K10BL01/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>811607032840</upc>
     <name>KRISS MAGEX2 KIT FOR G21 17RD 3PK</name>
     <brand>KRISS USA, Inc</brand>
@@ -72719,21 +71728,6 @@
     <imageUrl>images/placeholder.svg</imageUrl>
     <firearm>
       <model>Keystone Sporting Arms 722</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>22 LR</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>611613021506</upc>
-    <name>KSA CRICKETT CPR 22LR FDE RIFLE</name>
-    <brand>Keystone Sporting Arms</brand>
-    <url>https://xlarms.us/product.html?sku=KSA2150</url>
-    <availability>in stock</availability>
-    <price>289.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/KSA2150/1.jpg</imageUrl>
-    <firearm>
-      <model>Keystone Sporting Arms Crickett Precision Rifle</model>
       <type>long guns</type>
       <action>Bolt</action>
       <caliber>22 LR</caliber>
@@ -73760,21 +72754,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>640832009644</upc>
-    <name>KELTEC SUB2K 9MM 15RD FOR GLK BLACK</name>
-    <brand>Kel-Tec</brand>
-    <url>https://xlarms.us/product.html?sku=KTSUB2K9GLKBLK</url>
-    <availability>in stock</availability>
-    <price>499.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/KTSUB2K9GLKBLK/1.jpg</imageUrl>
-    <firearm>
-      <model>Kel-Tec Sub 2000</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>640832009651</upc>
     <name>KELTEC SUB2K 9MM 15RD FOR GLK BK/GRN</name>
     <brand>Kel-Tec</brand>
@@ -74522,15 +73501,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/LAN01-MSPEC-GT-PSTL/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>640117876343</upc>
-    <name>LANTAC MSPEC RIFLE +1 GAS TUBE</name>
-    <brand>LanTac USA LLC</brand>
-    <url>https://xlarms.us/product.html?sku=LAN01-MSPEC-GT-RIF-1</url>
-    <availability>in stock</availability>
-    <price>18.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/LAN01-MSPEC-GT-RIF-1/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>614347732274</upc>
     <name>LANTAC E-BCG 556 SIDE CHARGE NIB</name>
     <brand>LanTac USA LLC</brand>
@@ -74592,15 +73562,6 @@
     <availability>in stock</availability>
     <price>22.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/LANGT-P6000/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>711841794156</upc>
-    <name>LANTAC RIFLE LNGTH +1 NTRDE GAS TUBE</name>
-    <brand>LanTac USA LLC</brand>
-    <url>https://xlarms.us/product.html?sku=LANGT-R6005</url>
-    <availability>in stock</availability>
-    <price>22.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/LANGT-R6005/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>6418267103640</upc>
@@ -75378,15 +74339,6 @@
     <availability>in stock</availability>
     <price>12.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/LBARAMEPL/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>784682014509</upc>
-    <name>LBE AR BOLT CATCH ASSEMBLY</name>
-    <brand>LBE Unlimited</brand>
-    <url>https://xlarms.us/product.html?sku=LBARBCASY</url>
-    <availability>in stock</availability>
-    <price>11.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/LBARBCASY/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>706612407526</upc>
@@ -77685,15 +76637,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/LP180947/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>030317029128</upc>
-    <name>LEUP OPEN RANGE CS RINGS 30MM HI MAT</name>
-    <brand>Leupold</brand>
-    <url>https://xlarms.us/product.html?sku=LP180948</url>
-    <availability>in stock</availability>
-    <price>48.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/LP180948/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>030317029159</upc>
     <name>LEUP DELTAPOINT PRO 6 MOA DOT MAT</name>
     <brand>Leupold</brand>
@@ -77719,15 +76662,6 @@
     <availability>in stock</availability>
     <price>62.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/LP181347/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>030317034542</upc>
-    <name>LEUP MARK 4 AR 30MM MATTE</name>
-    <brand>Leupold</brand>
-    <url>https://xlarms.us/product.html?sku=LP182860</url>
-    <availability>in stock</availability>
-    <price>138.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/LP182860/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>030317034900</upc>
@@ -77818,15 +76752,6 @@
     <availability>in stock</availability>
     <price>1999.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/LP183839/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>030317036942</upc>
-    <name>LEUP VX5HD G2 2-10X42 FIREDOT DPLX</name>
-    <brand>Leupold</brand>
-    <url>https://xlarms.us/product.html?sku=LP183847</url>
-    <availability>in stock</availability>
-    <price>1299.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/LP183847/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>030317037024</upc>
@@ -77935,15 +76860,6 @@
     <availability>in stock</availability>
     <price>48.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/LP184797/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>030317039554</upc>
-    <name>LEUP OPEN RANGE RIMFIRE 3/8" 1 PC</name>
-    <brand>Leupold</brand>
-    <url>https://xlarms.us/product.html?sku=LP184809</url>
-    <availability>in stock</availability>
-    <price>48.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/LP184809/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>030317040314</upc>
@@ -78489,15 +77405,6 @@
     <url>https://xlarms.us/product.html?sku=LUTHBA-F14-7C</url>
     <availability>in stock</availability>
     <price>420.13</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
-    <upc>812058033547</upc>
-    <name>LUTH A1 C7 RETRO CMPLT UPR 5.56 20"</name>
-    <brand>Luth-AR</brand>
-    <url>https://xlarms.us/product.html?sku=LUTHBA-F20C7-7C-B</url>
-    <availability>in stock</availability>
-    <price>545.19</price>
     <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
@@ -79056,15 +77963,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MAGPMP-AR15PRO/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>199874735924</upc>
-    <name>MAGPUMP MP5/SP5 LOADER</name>
-    <brand>Magpump</brand>
-    <url>https://xlarms.us/product.html?sku=MAGPMP-MP5-SP5</url>
-    <availability>in stock</availability>
-    <price>249.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MAGPMP-MP5-SP5/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>199874723921</upc>
     <name>MAGPUMP 9MM SCORPION LOADER</name>
     <brand>Magpump</brand>
@@ -79345,15 +78243,6 @@
     <availability>in stock</availability>
     <price>32.50</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MCGCG4510B/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>765595105003</upc>
-    <name>MEC-GAR MAG COLT 10MM 8RD NKL</name>
-    <brand>Mec-Gar USA</brand>
-    <url>https://xlarms.us/product.html?sku=MCGCGOV10N</url>
-    <availability>in stock</availability>
-    <price>29.30</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MCGCGOV10N/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>765595104303</upc>
@@ -79788,15 +78677,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MDT105560-BLK/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>990482714079</upc>
-    <name>MDT GRND POD RRS DOVETAIL BLK</name>
-    <brand>MDT</brand>
-    <url>https://xlarms.us/product.html?sku=MDT105561-BLK</url>
-    <availability>in stock</availability>
-    <price>209.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MDT105561-BLK/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>990482704940</upc>
     <name>MDT FIELD STOCK HOWA 1500 SA FDE</name>
     <brand>MDT</brand>
@@ -79813,15 +78693,6 @@
     <availability>in stock</availability>
     <price>699.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MDT106013-BLK/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>990482701734</upc>
-    <name>MDT HNT-26 REM 700 FLDNG ARCA BLK/CF</name>
-    <brand>MDT</brand>
-    <url>https://xlarms.us/product.html?sku=MDT106129-BCF</url>
-    <availability>in stock</availability>
-    <price>1599.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MDT106129-BCF/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>990482714505</upc>
@@ -81435,15 +80306,6 @@
     <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
-    <upc>810099437782</upc>
-    <name>MFT MHP OWB HLSTER FOR GLK 17/22/47</name>
-    <brand>Mission First Tactical</brand>
-    <url>https://xlarms.us/product.html?sku=MFTH19-GL-0-RH</url>
-    <availability>in stock</availability>
-    <price>49.99</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
     <upc>810099437799</upc>
     <name>MFT MHP OWB HLSTER FOR GLOCK 20/21</name>
     <brand>Mission First Tactical</brand>
@@ -81930,15 +80792,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MFTHTPT111SAIWBA-BL/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>676315009047</upc>
-    <name>MFT ONE POINT SLING MOUNT BLK</name>
-    <brand>Mission First Tactical</brand>
-    <url>https://xlarms.us/product.html?sku=MFTOPSM</url>
-    <availability>in stock</availability>
-    <price>34.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MFTOPSM/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>676315028567</upc>
     <name>MFT REACT FOLDING GRP SDE</name>
     <brand>Mission First Tactical</brand>
@@ -82054,15 +80907,6 @@
     <availability>in stock</availability>
     <price>54.53</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGAIM74N/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>749355071647</upc>
-    <name>MAG AMEND2 10/22 22LR 15RD MOD-3 BLK</name>
-    <brand>Amend2</brand>
-    <url>https://xlarms.us/product.html?sku=MGAM1022MOD3BLK15</url>
-    <availability>in stock</availability>
-    <price>27.99</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
     <upc>686751104107</upc>
@@ -82668,15 +81512,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGASC65-25RD-SS/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>818805010236</upc>
-    <name>MAG ASC AR6.5 5RD STS BLK</name>
-    <brand>Ammunition Storage Components</brand>
-    <url>https://xlarms.us/product.html?sku=MGASC65-5RD-SS</url>
-    <availability>in stock</availability>
-    <price>17.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGASC65-5RD-SS/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>818805010168</upc>
     <name>MAG ASC AR6.8 10RD STS BLK</name>
     <brand>Ammunition Storage Components</brand>
@@ -83152,15 +81987,6 @@
     <availability>in stock</availability>
     <price>33.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGBRZ358-0002-00/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>754908212408</upc>
-    <name>MAG ROSSI RB22 22LR 10RD</name>
-    <brand>Rossi</brand>
-    <url>https://xlarms.us/product.html?sku=MGBRZ358-0003-00</url>
-    <availability>in stock</availability>
-    <price>33.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGBRZ358-0003-00/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>754908226306</upc>
@@ -83640,15 +82466,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGCZ11132/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>806703111599</upc>
-    <name>MAGAZINE CZ 75 SP-01 9MM 19RD</name>
-    <brand>CZ</brand>
-    <url>https://xlarms.us/product.html?sku=MGCZ11159</url>
-    <availability>in stock</availability>
-    <price>59.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGCZ11159/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>806703111605</upc>
     <name>MAGAZINE CZ 75 SP-01 9MM 17RD</name>
     <brand>CZ</brand>
@@ -83728,6 +82545,15 @@
     <availability>in stock</availability>
     <price>38.45</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGCZ60036/1.jpg</imageUrl>
+  </offer>
+  <offer>
+    <upc>815875012344</upc>
+    <name>MAG DBF DB9 GEN4 9MM 6RD W/FNGR EXT</name>
+    <brand>Diamondback Firearms</brand>
+    <url>https://xlarms.us/product.html?sku=MGDBF9-MAGG4E</url>
+    <availability>in stock</availability>
+    <price>21.00</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/MGDBF9-MAGG4E/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>815604019569</upc>
@@ -84639,15 +83465,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGGL47458/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>764503027390</upc>
-    <name>MAG GLOCK OEM 17/34 9MM 33RD FDE PKG</name>
-    <brand>GLOCK</brand>
-    <url>https://xlarms.us/product.html?sku=MGGL47463</url>
-    <availability>in stock</availability>
-    <price>48.13</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGGL47463/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>764503027857</upc>
     <name>MAG GLOCK OEM 17/19X 9MM 17RD COY PK</name>
     <brand>GLOCK</brand>
@@ -84819,15 +83636,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGGO810091157244/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810091157312</upc>
-    <name>GO MAG AR15 30RD STEEL 5.56/.223 FDE</name>
-    <brand>Global Ordnance</brand>
-    <url>https://xlarms.us/product.html?sku=MGGO810091157312</url>
-    <availability>in stock</availability>
-    <price>12.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGGO810091157312/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810091157343</upc>
     <name>GO MAG AR15 40RD STEEL 5.56/.223 BLK</name>
     <brand>Global Ordnance</brand>
@@ -84916,15 +83724,6 @@
     <availability>in stock</availability>
     <price>14.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGGO810091157718/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>850003223063</upc>
-    <name>GO MAG FOR GLOCK 17 33RD 9MM BLK</name>
-    <brand>Global Ordnance</brand>
-    <url>https://xlarms.us/product.html?sku=MGGO850003223063</url>
-    <availability>in stock</availability>
-    <price>14.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGGO850003223063/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>850003223070</upc>
@@ -85467,15 +84266,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGHX1020-AR15-BLK/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>850065662299</upc>
-    <name>MAG HEXMAG SHRTY 10/20 AR15 10RD FDE</name>
-    <brand>HEXMAG</brand>
-    <url>https://xlarms.us/product.html?sku=MGHX1020-AR15-FDE</url>
-    <availability>in stock</availability>
-    <price>14.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGHX1020-AR15-FDE/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>850065662305</upc>
     <name>MAG HEXMAG SHRTY 10/20 AR15 10RD GRY</name>
     <brand>HEXMAG</brand>
@@ -85501,24 +84291,6 @@
     <availability>in stock</availability>
     <price>12.75</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGHX17-GLKS2-CFC-BLK/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>850065662336</upc>
-    <name>MAG HEXMAG SHORTY AR15 20RD FDE</name>
-    <brand>HEXMAG</brand>
-    <url>https://xlarms.us/product.html?sku=MGHX20-AR15-FDE</url>
-    <availability>in stock</availability>
-    <price>12.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGHX20-AR15-FDE/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>850065662343</upc>
-    <name>MAG HEXMAG SHORTY AR15 20RD GRY</name>
-    <brand>HEXMAG</brand>
-    <url>https://xlarms.us/product.html?sku=MGHX20-AR15S2-GRY</url>
-    <availability>in stock</availability>
-    <price>12.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGHX20-AR15S2-GRY/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>8051770132882</upc>
@@ -87942,15 +86714,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGPMDRM-A49/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>708279015236</upc>
-    <name>PROMAG SPGFLD HELLCAT 9MM 50RD DRUM</name>
-    <brand>ProMag Industries</brand>
-    <url>https://xlarms.us/product.html?sku=MGPMDRM-A51</url>
-    <availability>in stock</availability>
-    <price>119.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGPMDRM-A51/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>708279015243</upc>
     <name>PROMAG SPGFLD XD9 9MM 50RD DRUM BLK</name>
     <brand>ProMag Industries</brand>
@@ -88527,15 +87290,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGPMRUG-A42/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>708279016196</upc>
-    <name>PROMAG RUG 10/22 CHRGR 22LR 20RD SMK</name>
-    <brand>ProMag Industries</brand>
-    <url>https://xlarms.us/product.html?sku=MGPMRUG-A44</url>
-    <availability>in stock</availability>
-    <price>24.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGPMRUG-A44/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>708279016219</upc>
     <name>PROMAG RUGER MINI 14 223REM 30RD HYB</name>
     <brand>ProMag Industries</brand>
@@ -89110,15 +87864,6 @@
     <availability>in stock</availability>
     <price>50.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGRUG90176/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>736676902330</upc>
-    <name>MAG RUGER P89/95 9MM 15RD STS</name>
-    <brand>Ruger</brand>
-    <url>https://xlarms.us/product.html?sku=MGRUG90233</url>
-    <availability>in stock</availability>
-    <price>50.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGRUG90233/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>736676903252</upc>
@@ -89722,15 +88467,6 @@
     <availability>in stock</availability>
     <price>49.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGSG8900716/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>798681657063</upc>
-    <name>MAG SIG P320 10MM 15RD BLK</name>
-    <brand>Sig Sauer</brand>
-    <url>https://xlarms.us/product.html?sku=MGSG8900743</url>
-    <availability>in stock</availability>
-    <price>49.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGSG8900743/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>798681657100</upc>
@@ -90505,15 +89241,6 @@
     <availability>in stock</availability>
     <price>47.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGSPXD45451/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>706397860639</upc>
-    <name>MAGAZINE SPRGFLD 9MM XD/MOD 2/3 16RD</name>
-    <brand>Springfield</brand>
-    <url>https://xlarms.us/product.html?sku=MGSPXD5016</url>
-    <availability>in stock</availability>
-    <price>30.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MGSPXD5016/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>706397901721</upc>
@@ -91414,24 +90141,6 @@
     <availability>in stock</availability>
     <price>11.97</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MGUTGRBT-AM30/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>4717385557772</upc>
-    <name>MAG UTG GEN2 FITS GLOCK 19 15RD BLK</name>
-    <brand>Leapers, Inc. - UTG</brand>
-    <url>https://xlarms.us/product.html?sku=MGUTGRBT-GL915-A</url>
-    <availability>in stock</availability>
-    <price>9.97</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
-    <upc>4717385557765</upc>
-    <name>MAG UTG GEN2 FITS GLOCK 17 17RD BLK</name>
-    <brand>Leapers, Inc. - UTG</brand>
-    <url>https://xlarms.us/product.html?sku=MGUTGRBT-GL917-A</url>
-    <availability>in stock</availability>
-    <price>9.97</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
     <upc>4717385557758</upc>
@@ -92565,15 +91274,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MLLU14B/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>858003000158</upc>
-    <name>MAGLULA KUNA 9MM LULA LDR/UNLDR</name>
-    <brand>Maglula ltd.</brand>
-    <url>https://xlarms.us/product.html?sku=MLLU15B</url>
-    <availability>in stock</availability>
-    <price>32.35</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MLLU15B/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>858003000172</upc>
     <name>MAGLULA CZ SCORPION 9MM LDR/UNLDR</name>
     <brand>Maglula ltd.</brand>
@@ -92944,15 +91644,6 @@
     <availability>in stock</availability>
     <price>15.15</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MPIMAG055BLK/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>873750000558</upc>
-    <name>MAGPUL STOR CORE BOLT &amp; FR PIN BLK</name>
-    <brand>Magpul Industries</brand>
-    <url>https://xlarms.us/product.html?sku=MPIMAG057BLK</url>
-    <availability>in stock</availability>
-    <price>15.15</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MPIMAG057BLK/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>840815100263</upc>
@@ -94953,15 +93644,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MPIMAG286BLK/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>873750001517</upc>
-    <name>MAGPUL CTR CARB STK MIL-SPEC FDE</name>
-    <brand>Magpul Industries</brand>
-    <url>https://xlarms.us/product.html?sku=MPIMAG310FDE</url>
-    <availability>in stock</availability>
-    <price>66.45</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MPIMAG310FDE/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>873750001531</upc>
     <name>MAGPUL CTR CARB STK MIL-SPEC OD</name>
     <brand>Magpul Industries</brand>
@@ -95050,15 +93732,6 @@
     <availability>in stock</availability>
     <price>18.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MPIMAG327FDE/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>873750002040</upc>
-    <name>MAGPUL STK SLING MNT KIT TYPE 2</name>
-    <brand>Magpul Industries</brand>
-    <url>https://xlarms.us/product.html?sku=MPIMAG332</url>
-    <availability>in stock</availability>
-    <price>18.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MPIMAG332/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>873750007847</upc>
@@ -96663,15 +95336,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MPIMAG589/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>873750000381</upc>
-    <name>MAGPUL M-LOK POLY RAIL SECT 5 SLOTS</name>
-    <brand>Magpul Industries</brand>
-    <url>https://xlarms.us/product.html?sku=MPIMAG590</url>
-    <availability>in stock</availability>
-    <price>11.35</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MPIMAG590/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>873750000398</upc>
     <name>MAGPUL M-LOK POLY RAIL SECT 7 SLOTS</name>
     <brand>Magpul Industries</brand>
@@ -97735,21 +96399,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>761226085539</upc>
-    <name>DE MK19 44MAG 6" 8RD TITAN GLD W/TGR</name>
-    <brand>Magnum Research</brand>
-    <url>https://xlarms.us/product.html?sku=MRDE44TG-TS</url>
-    <availability>in stock</availability>
-    <price>2894.55</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MRDE44TG-TS/1.jpg</imageUrl>
-    <firearm>
-      <model>Magnum Research Desert Eagle</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>44 Magnum</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>761226086994</upc>
     <name>DE MK19 50AE 6" 7RD BURNT BRONZE BLK</name>
     <brand>Magnum Research</brand>
@@ -97772,21 +96421,6 @@
     <availability>in stock</availability>
     <price>3011.85</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MRDE50CH/1.jpg</imageUrl>
-    <firearm>
-      <model>Magnum Research Desert Eagle</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>50 Action Express</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>761226091363</upc>
-    <name>DE MK19 50AE 6" 7RD CRIMSON IMB</name>
-    <brand>Magnum Research</brand>
-    <url>https://xlarms.us/product.html?sku=MRDE50CRB</url>
-    <availability>in stock</availability>
-    <price>1707.75</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
     <firearm>
       <model>Magnum Research Desert Eagle</model>
       <type>handguns</type>
@@ -97832,21 +96466,6 @@
     <availability>in stock</availability>
     <price>2042.40</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MRDE50L6IMB/1.jpg</imageUrl>
-    <firearm>
-      <model>Magnum Research Desert Eagle</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>50 Action Express</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>761226088387</upc>
-    <name>DE MK19 50AE 6" 7RD BLK W/44MAG BBL</name>
-    <brand>Magnum Research</brand>
-    <url>https://xlarms.us/product.html?sku=MRDE50WB6</url>
-    <availability>in stock</availability>
-    <price>2049.30</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MRDE50WB6/1.jpg</imageUrl>
     <firearm>
       <model>Magnum Research Desert Eagle</model>
       <type>handguns</type>
@@ -99208,15 +97827,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MWMCTAR-21G2/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>816537011514</upc>
-    <name>MIDWEST LOW PROFILE GAS BLOCK .750</name>
-    <brand>Midwest Industries</brand>
-    <url>https://xlarms.us/product.html?sku=MWMCTAR-LPG</url>
-    <availability>in stock</availability>
-    <price>44.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MWMCTAR-LPG/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>812102035084</upc>
     <name>MIDWEST BERETTA 1301 HNDGRD MLOK</name>
     <brand>Midwest Industries</brand>
@@ -99838,15 +98448,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/MWMI-MP5-SD/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>812102035305</upc>
-    <name>MIDWEST MP5K M-LOK SUPPRESSOR HNDGRD</name>
-    <brand>Midwest Industries</brand>
-    <url>https://xlarms.us/product.html?sku=MWMI-MP5K-SD</url>
-    <availability>in stock</availability>
-    <price>169.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MWMI-MP5K-SD/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>812102035138</upc>
     <name>MIDWEST MPK5 TRI-RAIL HANDGUARD</name>
     <brand>Midwest Industries</brand>
@@ -100097,15 +98698,6 @@
     <availability>in stock</availability>
     <price>1165.50</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/MXM-47826/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>680017480363</upc>
-    <name>MAXIM PIC RAIL STOCK BLK</name>
-    <brand>Maxim Defense Industries</brand>
-    <url>https://xlarms.us/product.html?sku=MXM-48036</url>
-    <availability>in stock</availability>
-    <price>314.96</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/MXM-48036/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>680017485603</upc>
@@ -100799,15 +99391,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/NFGLK-001-330-353-YGZX/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810138541234</upc>
-    <name>NF TRIT 507K HT SGT FOR G43X YLW/BLK</name>
-    <brand>Night Fision</brand>
-    <url>https://xlarms.us/product.html?sku=NFGLK-003-220-227-YGZG</url>
-    <availability>in stock</availability>
-    <price>107.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/NFGLK-003-220-227-YGZG/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810138541265</upc>
     <name>NF TRIT 507K HT SGT FOR G43X YLW/BLK</name>
     <brand>Night Fision</brand>
@@ -100815,15 +99398,6 @@
     <availability>in stock</availability>
     <price>90.90</price>
     <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
-    <upc>810138540787</upc>
-    <name>NF OPTIC PLATE 509T FITS GLK FS MOS</name>
-    <brand>Night Fision</brand>
-    <url>https://xlarms.us/product.html?sku=NFGLK-OP-509T-FSMOS</url>
-    <availability>in stock</availability>
-    <price>54.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/NFGLK-OP-509T-FSMOS/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>810138540770</upc>
@@ -100842,24 +99416,6 @@
     <availability>in stock</availability>
     <price>54.00</price>
     <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
-    <upc>810138540749</upc>
-    <name>NF OPTIC PLATE EPS FITS GLK FS MOS</name>
-    <brand>Night Fision</brand>
-    <url>https://xlarms.us/product.html?sku=NFGLK-OP-EPS-FSMOS</url>
-    <availability>in stock</availability>
-    <price>54.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/NFGLK-OP-EPS-FSMOS/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>810138540756</upc>
-    <name>NF OPTIC PLATE EPSC FITS GLK 43X MOS</name>
-    <brand>Night Fision</brand>
-    <url>https://xlarms.us/product.html?sku=NFGLK-OP-EPSC-SCMOS</url>
-    <availability>in stock</availability>
-    <price>54.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/NFGLK-OP-EPSC-SCMOS/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>810138541784</upc>
@@ -100894,7 +99450,7 @@
     <brand>Night Fision</brand>
     <url>https://xlarms.us/product.html?sku=NFGLK-OPBS-DPPMOSYGZX</url>
     <availability>in stock</availability>
-    <price>129.99</price>
+    <price>90.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/NFGLK-OPBS-DPPMOSYGZX/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -100930,7 +99486,7 @@
     <brand>Night Fision</brand>
     <url>https://xlarms.us/product.html?sku=NFGLK-OPBS-EPSMOSYGZX</url>
     <availability>in stock</availability>
-    <price>129.99</price>
+    <price>90.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/NFGLK-OPBS-EPSMOSYGZX/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -100948,7 +99504,7 @@
     <brand>Night Fision</brand>
     <url>https://xlarms.us/product.html?sku=NFGLK-OPBS509TMOSYGZX</url>
     <availability>in stock</availability>
-    <price>129.99</price>
+    <price>90.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/NFGLK-OPBS509TMOSYGZX/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -100966,7 +99522,7 @@
     <brand>Night Fision</brand>
     <url>https://xlarms.us/product.html?sku=NFGLK-OPBSACROMOSYGZX</url>
     <availability>in stock</availability>
-    <price>129.99</price>
+    <price>90.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/NFGLK-OPBSACROMOSYGZX/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -101074,7 +99630,7 @@
     <brand>Night Fision</brand>
     <url>https://xlarms.us/product.html?sku=NFSIG-OPBSRMRP320YGZX</url>
     <availability>in stock</availability>
-    <price>129.99</price>
+    <price>90.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/NFSIG-OPBSRMRP320YGZX/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -101119,7 +99675,7 @@
     <brand>Night Fision</brand>
     <url>https://xlarms.us/product.html?sku=NFSPR-OPBS-507KHCYGZX</url>
     <availability>in stock</availability>
-    <price>129.99</price>
+    <price>90.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/NFSPR-OPBS-507KHCYGZX/1.jpg</imageUrl>
   </offer>
   <offer>
@@ -102625,15 +101181,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/NPGMPFD21/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>613485589023</upc>
-    <name>HIVIZ RUGER GP100 INTERCHANGE PIPE</name>
-    <brand>Hi-Viz</brand>
-    <url>https://xlarms.us/product.html?sku=NPGPLW01</url>
-    <availability>in stock</availability>
-    <price>37.75</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/NPGPLW01/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>613485590425</upc>
     <name>HIVIZ FASTDOT H3 SIG P320/P365 9MM</name>
     <brand>Hi-Viz</brand>
@@ -104020,15 +102567,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/NSTARMTSKS/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>814108012328</upc>
-    <name>NCSTAR 1" RING -3/8" DOVETAIL- HIGH</name>
-    <brand>NcSTAR</brand>
-    <url>https://xlarms.us/product.html?sku=NSTARRB27</url>
-    <availability>in stock</availability>
-    <price>8.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/NSTARRB27/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>814108010461</upc>
     <name>NCSTAR COMPACT SCOPE 4X30</name>
     <brand>NcSTAR</brand>
@@ -104567,15 +103105,6 @@
     <availability>in stock</availability>
     <price>89.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/NV05002574/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>840906132876</upc>
-    <name>NOVESKE DUST COVER 556</name>
-    <brand>Noveske</brand>
-    <url>https://xlarms.us/product.html?sku=NV05002579</url>
-    <availability>in stock</availability>
-    <price>13.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
     <upc>840906133163</upc>
@@ -105181,15 +103710,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/ODOS-ZULU-KIT-BLU/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>850048530232</upc>
-    <name>ODIN WORKS VISE BLOCK GEN 2 GREEN</name>
-    <brand>Odin Works</brand>
-    <url>https://xlarms.us/product.html?sku=ODOT-VB-GRN-2</url>
-    <availability>in stock</availability>
-    <price>46.55</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ODOT-VB-GRN-2/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>850048530249</upc>
     <name>ODIN WORKS VISE BLOCK GEN 2 RED</name>
     <brand>Odin Works</brand>
@@ -105199,21 +103719,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/ODOT-VB-RED-2/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>850036719991</upc>
-    <name>ODIN FORGED LOWER RECEIVER</name>
-    <brand>Odin Works</brand>
-    <url>https://xlarms.us/product.html?sku=ODOW15FORGEDLOWERBLK</url>
-    <availability>in stock</availability>
-    <price>122.55</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ODOW15FORGEDLOWERBLK/1.jpg</imageUrl>
-    <firearm>
-      <model>Odin Works OTR-15</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>Multi</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>850036719472</upc>
     <name>ODIN SPPRSSR MIRAGE CVR 5.5" BLK</name>
     <brand>Odin Works</brand>
@@ -105221,15 +103726,6 @@
     <availability>in stock</availability>
     <price>65.55</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/ODOWG-SMC-BLK-5-5/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>857392006260</upc>
-    <name>ODIN BILLET UPPER RECEIVER BLACK</name>
-    <brand>Odin Works</brand>
-    <url>https://xlarms.us/product.html?sku=ODUPPER-BILLET-ODIN-1</url>
-    <availability>in stock</availability>
-    <price>160.55</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/ODUPPER-BILLET-ODIN-1/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>743404802527</upc>
@@ -106807,15 +105303,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/OTIP-904-085EA/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>014895005224</upc>
-    <name>OTIS MICROFIBER GUN CLOTH 3PK</name>
-    <brand>Otis Technology</brand>
-    <url>https://xlarms.us/product.html?sku=OTRW-3501-3</url>
-    <availability>in stock</availability>
-    <price>7.14</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/OTRW-3501-3/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>076683409706</upc>
     <name>CHAMPION HDPHN EAR MUFFS PASSIVE</name>
     <brand>Champion Traps &amp; Targets</brand>
@@ -106903,15 +105390,6 @@
     <url>https://xlarms.us/product.html?sku=PA-CLX-1XP-CD</url>
     <availability>in stock</availability>
     <price>199.99</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
-    <upc>810178480265</upc>
-    <name>PAO CLX 3X PRISM CROSS DOT 5.56 RED</name>
-    <brand>Primary Arms</brand>
-    <url>https://xlarms.us/product.html?sku=PA-CLX-3XP-XD</url>
-    <availability>in stock</availability>
-    <price>219.99</price>
     <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
@@ -107068,15 +105546,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/PAO-HE507K-GR-X2-ACSS/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810047071143</upc>
-    <name>PA HOLOSUN HS507C X2 ACSS VULCAN RED</name>
-    <brand>Primary Arms</brand>
-    <url>https://xlarms.us/product.html?sku=PAO-HS507C-X2-ACSS</url>
-    <availability>in stock</availability>
-    <price>279.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PAO-HS507C-X2-ACSS/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810047072393</upc>
     <name>PA HOLOSUN HS507K X2 ACSS VULCAN RED</name>
     <brand>Primary Arms</brand>
@@ -107138,15 +105607,6 @@
     <availability>in stock</availability>
     <price>349.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/PAO-SLX-1-6X24S-NOVA-G/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>818500018551</upc>
-    <name>PAO SLX 5X MICROPRISM ILL ACSS MIL</name>
-    <brand>Primary Arms</brand>
-    <url>https://xlarms.us/product.html?sku=PAO-SLX-5XMP-AUR-MIL</url>
-    <availability>in stock</availability>
-    <price>399.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PAO-SLX-5XMP-AUR-MIL/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>818500018254</upc>
@@ -107264,15 +105724,6 @@
     <availability>in stock</availability>
     <price>1749.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/PAOPLXC8XRAPTOR556YG2/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>818500015864</upc>
-    <name>PA SLX 3X MICRO PRSM ACSS RPT RD/FDE</name>
-    <brand>Primary Arms</brand>
-    <url>https://xlarms.us/product.html?sku=PAOSLX3XMPRAPTOR5YPFDE</url>
-    <availability>in stock</availability>
-    <price>349.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PAOSLX3XMPRAPTOR5YPFDE/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>810178480463</upc>
@@ -108067,15 +106518,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/PH5SAFE90-BLK/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>813318024046</upc>
-    <name>PHASE5 AMBI SAFETY SELECTOR RED</name>
-    <brand>Phase 5 Weapon Systems</brand>
-    <url>https://xlarms.us/product.html?sku=PH5SAFE90-RED</url>
-    <availability>in stock</availability>
-    <price>49.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PH5SAFE90-RED/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>813318022073</upc>
     <name>PHASE5 QD SINGLE POINT BUNGEE SLING</name>
     <brand>Phase 5 Weapon Systems</brand>
@@ -108101,15 +106543,6 @@
     <availability>in stock</availability>
     <price>12.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/PI070-1002EA/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>026285510423</upc>
-    <name>HOPPES LUBE OIL 2.25OZ</name>
-    <brand>Hoppe's</brand>
-    <url>https://xlarms.us/product.html?sku=PI1003EA</url>
-    <availability>in stock</availability>
-    <price>4.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PI1003EA/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>026285517996</upc>
@@ -108182,15 +106615,6 @@
     <availability>in stock</availability>
     <price>2.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/PI1205SNGL/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>026285510607</upc>
-    <name>HOPPES RUST&amp;LEAD REMVR CLOTH SNGL</name>
-    <brand>Hoppe's</brand>
-    <url>https://xlarms.us/product.html?sku=PI1215SNGL</url>
-    <availability>in stock</availability>
-    <price>7.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PI1215SNGL/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>026285510386</upc>
@@ -108598,15 +107022,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/PK03200/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>034337032502</upc>
-    <name>PKMYR GRIPPER S&amp;W J FRM SQUARE BUTT</name>
-    <brand>Pachmayr</brand>
-    <url>https://xlarms.us/product.html?sku=PK03250</url>
-    <availability>in stock</availability>
-    <price>51.98</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PK03250/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>034337038504</upc>
     <name>PKMYR MAG SLEEVE FOR GLK 19 TO 17</name>
     <brand>Pachmayr</brand>
@@ -108749,15 +107164,6 @@
     <availability>in stock</availability>
     <price>1699.97</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/PL77506/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>840284903938</upc>
-    <name>PULSAR AXION XQ19 COMPACT THERM MONO</name>
-    <brand>Pulsar</brand>
-    <url>https://xlarms.us/product.html?sku=PL77517</url>
-    <availability>in stock</availability>
-    <price>999.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PL77517/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>812495026805</upc>
@@ -108904,15 +107310,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/PMAAM1022-01/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>708279012228</upc>
-    <name>ARCHANGEL RUG PRCSN STOCK RUG 10/22</name>
-    <brand>ProMag Industries</brand>
-    <url>https://xlarms.us/product.html?sku=PMAAP1022</url>
-    <availability>in stock</availability>
-    <price>122.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PMAAP1022/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>741569050760</upc>
     <name>PMC BRNZ 10MM 200GR FMJ 50/1000</name>
     <brand>PMC Ammunition</brand>
@@ -109040,19 +107437,6 @@
     <ammunition>
       <caliber>44 Magnum</caliber>
       <numberOfRounds>25</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
-    <upc>741569070225</upc>
-    <name>PMC BRNZ 45ACP 230GR FMJ 50/1000</name>
-    <brand>PMC Ammunition</brand>
-    <url>https://xlarms.us/product.html?sku=PMC45A</url>
-    <availability>in stock</availability>
-    <price>32.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PMC45A/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>45 ACP</caliber>
-      <numberOfRounds>50</numberOfRounds>
     </ammunition>
   </offer>
   <offer>
@@ -109235,21 +107619,6 @@
       <type>long guns</type>
       <action>Semi-automatic</action>
       <caliber>308 Winchester</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>847313017345</upc>
-    <name>POF ROGUE PRSCTT 6.5CM 20" 10RD BLK</name>
-    <brand>Patriot Ordnance Factory</brand>
-    <url>https://xlarms.us/product.html?sku=POF01734</url>
-    <availability>in stock</availability>
-    <price>2242.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/POF01734/1.jpg</imageUrl>
-    <firearm>
-      <model>Patriot Ordnance Factory Rogue Prescott</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>6.5 Creedmoor</caliber>
     </firearm>
   </offer>
   <offer>
@@ -109869,19 +108238,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/PPUPP68F/1.jpg</imageUrl>
     <ammunition>
       <caliber>6.8 SPC</caliber>
-      <numberOfRounds>20</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
-    <upc>8605003816812</upc>
-    <name>PPU 6.5 GRENDEL 110GR FMJBT 20/500</name>
-    <brand>Prvi Partizan</brand>
-    <url>https://xlarms.us/product.html?sku=PPUPP6GF</url>
-    <availability>in stock</availability>
-    <price>34.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PPUPP6GF/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>6.5 Grendel</caliber>
       <numberOfRounds>20</numberOfRounds>
     </ammunition>
   </offer>
@@ -111117,36 +109473,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>897903003227</upc>
-    <name>PTR 9R CA 9MM 16" MLOK 10RD BLK</name>
-    <brand>PTR Industries</brand>
-    <url>https://xlarms.us/product.html?sku=PTR408</url>
-    <availability>in stock</availability>
-    <price>1718.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PTR408/1.jpg</imageUrl>
-    <firearm>
-      <model>PTR Industries 9R</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>897903003012</upc>
-    <name>PTR 9C PSTL 9MM 8.86" MLOK 30RD BLK</name>
-    <brand>PTR Industries</brand>
-    <url>https://xlarms.us/product.html?sku=PTR600</url>
-    <availability>in stock</availability>
-    <price>1765.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/PTR600/1.jpg</imageUrl>
-    <firearm>
-      <model>PTR Industries 9C</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>810161700493</upc>
     <name>PTR JACK SBS FS 12GA 7.5" BLK</name>
     <brand>PTR Industries</brand>
@@ -111415,15 +109741,6 @@
     <availability>in stock</availability>
     <price>100.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/Q-CB-5-8-24/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>850000857612</upc>
-    <name>Q CHERRY BOMB MB 1/2X28 9MM</name>
-    <brand>Q</brand>
-    <url>https://xlarms.us/product.html?sku=Q-CB-9MM-12-28</url>
-    <availability>in stock</availability>
-    <price>100.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/Q-CB-9MM-12-28/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>850035705100</upc>
@@ -114211,15 +112528,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/REP100-308/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>850053448775</upc>
-    <name>REPTILIA BUBBLE LEVEL AUS MOUNT FDE</name>
-    <brand>Reptilia</brand>
-    <url>https://xlarms.us/product.html?sku=REP100-311</url>
-    <availability>in stock</availability>
-    <price>62.96</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
     <upc>850053448867</upc>
     <name>REPTILIA PULLER AR10 CHRG HNDL FDE</name>
     <brand>Reptilia</brand>
@@ -114379,21 +112687,6 @@
       <type>long guns</type>
       <action>Semi-automatic</action>
       <caliber>12 Gauge</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>193212030696</upc>
-    <name>RETAY ASEND 22LR 16" 10RD BLK</name>
-    <brand>RETAY</brand>
-    <url>https://xlarms.us/product.html?sku=RETASD22-BLK-16</url>
-    <availability>in stock</availability>
-    <price>369.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>RETAY Asend</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>22 LR</caliber>
     </firearm>
   </offer>
   <offer>
@@ -115669,15 +113962,6 @@
     <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
-    <upc>181969500715</upc>
-    <name>ROSCO BL SAUCE PACK 10.5" 5.56 CARB</name>
-    <brand>Rosco Manufacturing</brand>
-    <url>https://xlarms.us/product.html?sku=ROSSPBL105556BCGGTCNG1</url>
-    <availability>in stock</availability>
-    <price>304.20</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
     <upc>181969500746</upc>
     <name>ROSCO BL SAUCE PACK 14.5" 5.56 MID</name>
     <brand>Rosco Manufacturing</brand>
@@ -116657,21 +114941,6 @@
     <name>RUGER RXM 9MM 4" PRTD 15RD OR BLK</name>
     <brand>Ruger</brand>
     <url>https://xlarms.us/product.html?sku=RUG19450</url>
-    <availability>in stock</availability>
-    <price>559.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>Ruger RXM</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>736676194513</upc>
-    <name>RUGER RXM 9MM 4" PRTD 17RD OR BLK</name>
-    <brand>Ruger</brand>
-    <url>https://xlarms.us/product.html?sku=RUG19451</url>
     <availability>in stock</availability>
     <price>559.00</price>
     <imageUrl>images/placeholder.svg</imageUrl>
@@ -118429,15 +116698,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/SABMD-SB-02/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>023063109503</upc>
-    <name>SABRE MIGHTY DISCREET SPRAY WHITE</name>
-    <brand>Sabre</brand>
-    <url>https://xlarms.us/product.html?sku=SABMD-WH-02</url>
-    <availability>in stock</availability>
-    <price>9.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SABMD-WH-02/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>023063107158</upc>
     <name>SABRE CROSSFIRE PPPR GEL W/CLP 1.8OZ</name>
     <brand>Sabre</brand>
@@ -118771,15 +117031,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/SAM04-01010-32/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>850006871322</upc>
-    <name>SAMSON M-LOK VERT GRIP SHRT STD FDE</name>
-    <brand>Samson Manufacturing Corp.</brand>
-    <url>https://xlarms.us/product.html?sku=SAM04-01011-32</url>
-    <availability>in stock</availability>
-    <price>60.80</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SAM04-01011-32/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>850006871988</upc>
     <name>SAMSON LOW PRO M-LOK HAND STOP</name>
     <brand>Samson Manufacturing Corp.</brand>
@@ -119009,6 +117260,19 @@
     </ammunition>
   </offer>
   <offer>
+    <upc>754908533237</upc>
+    <name>S&amp;B 12GA 2.75 1.12OZ 04 21PEL 10/250</name>
+    <brand>Sellier &amp; Bellot</brand>
+    <url>https://xlarms.us/product.html?sku=SB12BSH</url>
+    <availability>in stock</availability>
+    <price>9.95</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/SB12BSH/1.jpg</imageUrl>
+    <ammunition>
+      <caliber>12 Gauge</caliber>
+      <numberOfRounds>10</numberOfRounds>
+    </ammunition>
+  </offer>
+  <offer>
     <upc>754908511686</upc>
     <name>S&amp;B 22-250 55GR SP 20/500</name>
     <brand>Sellier &amp; Bellot</brand>
@@ -119057,19 +117321,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/SB3006C/1.jpg</imageUrl>
     <ammunition>
       <caliber>30-06 Springfield</caliber>
-      <numberOfRounds>20</numberOfRounds>
-    </ammunition>
-  </offer>
-  <offer>
-    <upc>754908512447</upc>
-    <name>S&amp;B 300BLK 124GR FMJ 20/1000</name>
-    <brand>Sellier &amp; Bellot</brand>
-    <url>https://xlarms.us/product.html?sku=SB300BLKA</url>
-    <availability>in stock</availability>
-    <price>22.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SB300BLKA/1.jpg</imageUrl>
-    <ammunition>
-      <caliber>300 Blackout</caliber>
       <numberOfRounds>20</numberOfRounds>
     </ammunition>
   </offer>
@@ -119850,15 +118101,6 @@
     <availability>in stock</availability>
     <price>75.65</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/SCOAC24/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>816413025161</upc>
-    <name>SCO 3LUG MUZZLE DEVICE 45ACP 5/8X24</name>
-    <brand>SilencerCo</brand>
-    <url>https://xlarms.us/product.html?sku=SCOAC2603</url>
-    <availability>in stock</availability>
-    <price>75.65</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SCOAC2603/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>816413025185</upc>
@@ -120800,21 +119042,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>811452024984</upc>
-    <name>SEEKINS ELEMENT HUNTER 6.5PRC 20" WS</name>
-    <brand>Seekins Precision</brand>
-    <url>https://xlarms.us/product.html?sku=SEEK0011710405-F</url>
-    <availability>in stock</availability>
-    <price>3150.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SEEK0011710405-F/1.jpg</imageUrl>
-    <firearm>
-      <model>Seekins Precision Element Hunter</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>6.5 PRC</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>811452025028</upc>
     <name>SEEKINS ELEMENT HUNTER 7MM MAG 22 WS</name>
     <brand>Seekins Precision</brand>
@@ -120827,21 +119054,6 @@
       <type>long guns</type>
       <action>Bolt</action>
       <caliber>7MM Remington Magnum</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>811452025073</upc>
-    <name>SEEKINS ELEMENT HUNTER 7PRC 22" WS</name>
-    <brand>Seekins Precision</brand>
-    <url>https://xlarms.us/product.html?sku=SEEK0011710411-F</url>
-    <availability>in stock</availability>
-    <price>3150.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SEEK0011710411-F/1.jpg</imageUrl>
-    <firearm>
-      <model>Seekins Precision Element Hunter</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>7MM PRC</caliber>
     </firearm>
   </offer>
   <offer>
@@ -123444,21 +121656,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>798681731398</upc>
-    <name>SIG P365XCA 9MM 4.3" BK 21R TACOP TB</name>
-    <brand>Sig Sauer</brand>
-    <url>https://xlarms.us/product.html?sku=SG365XCA-9-BTAC-TBRXSL</url>
-    <availability>in stock</availability>
-    <price>1179.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SG365XCA-9-BTAC-TBRXSL/1.jpg</imageUrl>
-    <firearm>
-      <model>Sig Sauer P365</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>798681671205</upc>
     <name>SIG P365 XMACRO 9MM 3.7" 17RD BLK</name>
     <brand>Sig Sauer</brand>
@@ -124458,21 +122655,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>798681694556</upc>
-    <name>SIG CROSS STX 308WIN 20" 10RD BLK</name>
-    <brand>Sig Sauer</brand>
-    <url>https://xlarms.us/product.html?sku=SGCROSS-308-20B-STX</url>
-    <availability>in stock</availability>
-    <price>1999.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SGCROSS-308-20B-STX/1.jpg</imageUrl>
-    <firearm>
-      <model>Sig Sauer CROSS</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>308 Winchester</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>798681709038</upc>
     <name>SIG CROSS SAWTOOTH 6.5CM 18" GREEN</name>
     <brand>Sig Sauer</brand>
@@ -124793,21 +122975,6 @@
       <type>handguns</type>
       <action>Bolt</action>
       <caliber>223 Wylde</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>798681744107</upc>
-    <name>SIG FORGE 556 11.5 BK MSR G2 30R BRC</name>
-    <brand>Sig Sauer</brand>
-    <url>https://xlarms.us/product.html?sku=SGPM400-556N-11B-FORGE</url>
-    <availability>in stock</availability>
-    <price>999.99</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>Sig Sauer M400</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>556NATO</caliber>
     </firearm>
   </offer>
   <offer>
@@ -128018,15 +126185,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/SI-SG-OM-BK/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>708747548334</upc>
-    <name>STRIKE INDUSTRIES SIDEWINDER BUIS VI</name>
-    <brand>Strike Industries</brand>
-    <url>https://xlarms.us/product.html?sku=SI-SIDEWINDERII-BK</url>
-    <availability>in stock</availability>
-    <price>176.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SI-SIDEWINDERII-BK/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>793811767841</upc>
     <name>STRIKE MOD CHASSIS RUGER 10/22</name>
     <brand>Strike Industries</brand>
@@ -128828,15 +126986,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/SL20-565-781/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>781602233293</upc>
-    <name>SL SPECIES FOR GLK 43X/48 TAC BLK RT</name>
-    <brand>Safariland</brand>
-    <url>https://xlarms.us/product.html?sku=SL20-895-131</url>
-    <availability>in stock</availability>
-    <price>56.49</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SL20-895-131/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>781602256438</upc>
     <name>SL SPECIES FOR GLK 43/43X COR BLK RH</name>
     <brand>Safariland</brand>
@@ -129593,6 +127742,15 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/SLIP60006EA/1.jpg</imageUrl>
   </offer>
   <offer>
+    <upc>815706000328</upc>
+    <name>SLIP 2000 36 PIECE COUNTER DISPLAY</name>
+    <brand>Slip 2000</brand>
+    <url>https://xlarms.us/product.html?sku=SLIP60032</url>
+    <availability>in stock</availability>
+    <price>421.04</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/SLIP60032/1.jpg</imageUrl>
+  </offer>
+  <offer>
     <upc>815706001080</upc>
     <name>SLIP 2000 CARBON KILLER 15OZ</name>
     <brand>Slip 2000</brand>
@@ -129600,6 +127758,15 @@
     <availability>in stock</availability>
     <price>32.05</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/SLIP60108EA/1.jpg</imageUrl>
+  </offer>
+  <offer>
+    <upc>815706002001</upc>
+    <name>SLIP 2000 725 CLN/DEGREASE 4OZ</name>
+    <brand>Slip 2000</brand>
+    <url>https://xlarms.us/product.html?sku=SLIP60200EA</url>
+    <availability>in stock</availability>
+    <price>14.56</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/SLIP60200EA/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>815706002124</upc>
@@ -129647,13 +127814,40 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/SLIP60339-DEA/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>781602097086</upc>
-    <name>SL J-C7 COMP I SPEED LDR S&amp;W J-FRM</name>
-    <brand>Safariland</brand>
-    <url>https://xlarms.us/product.html?sku=SLJ-C7</url>
+    <upc>815706003411</upc>
+    <name>SLIP 2000 EWG EXT GREASE 4OZ</name>
+    <brand>Slip 2000</brand>
+    <url>https://xlarms.us/product.html?sku=SLIP60341EA</url>
     <availability>in stock</availability>
-    <price>21.20</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SLJ-C7/1.jpg</imageUrl>
+    <price>25.67</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/SLIP60341EA/1.jpg</imageUrl>
+  </offer>
+  <offer>
+    <upc>815706003510</upc>
+    <name>SLIP 2000 EWL 30 EXT LUBE 4OZ</name>
+    <brand>Slip 2000</brand>
+    <url>https://xlarms.us/product.html?sku=SLIP60351EA</url>
+    <availability>in stock</availability>
+    <price>27.27</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/SLIP60351EA/1.jpg</imageUrl>
+  </offer>
+  <offer>
+    <upc>815706003701</upc>
+    <name>SLIP 2000 UCS COMBO PACK 2OZ</name>
+    <brand>Slip 2000</brand>
+    <url>https://xlarms.us/product.html?sku=SLIP60370EA</url>
+    <availability>in stock</availability>
+    <price>25.18</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/SLIP60370EA/1.jpg</imageUrl>
+  </offer>
+  <offer>
+    <upc>815706003725</upc>
+    <name>SLIP 2000 ECS COMBO PACK 2OZ</name>
+    <brand>Slip 2000</brand>
+    <url>https://xlarms.us/product.html?sku=SLIP60372EA</url>
+    <availability>in stock</availability>
+    <price>31.90</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/SLIP60372EA/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>781602097123</upc>
@@ -130700,15 +128894,6 @@
     <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
-    <upc>657628673330</upc>
-    <name>SOLGW LFB 14.5" 5.56 CHROME LINED</name>
-    <brand>Sons of Liberty Gun Works</brand>
-    <url>https://xlarms.us/product.html?sku=SOLGW145-LFB-556CL</url>
-    <availability>in stock</availability>
-    <price>249.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
     <upc>644625302103</upc>
     <name>SOLGW PRECISION SPR 18" .223 WYLDE</name>
     <brand>Sons of Liberty Gun Works</brand>
@@ -130803,15 +128988,6 @@
     <availability>in stock</availability>
     <price>100.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/SOLGWLCH-556-NL/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>691821279203</upc>
-    <name>SOLGW MID LENGTH GAS TUBE QPQ</name>
-    <brand>Sons of Liberty Gun Works</brand>
-    <url>https://xlarms.us/product.html?sku=SOLGWMIDGASTUBE</url>
-    <availability>in stock</availability>
-    <price>23.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SOLGWMIDGASTUBE/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>691821748778</upc>
@@ -131993,21 +130169,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>815648021658</upc>
-    <name>SPIKE'S COMPLETE LOWER M4 STK(COLOR)</name>
-    <brand>Spike's Tactical</brand>
-    <url>https://xlarms.us/product.html?sku=SPKSTLC200-SBS-CFS</url>
-    <availability>in stock</availability>
-    <price>292.50</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SPKSTLC200-SBS-CFS/1.jpg</imageUrl>
-    <firearm>
-      <model>Spike's Tactical STLC200</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>Multi</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>855319005013</upc>
     <name>SPIKE'S STRIPPED LOWER(PUNISHER)</name>
     <brand>Spike's Tactical</brand>
@@ -133106,21 +131267,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>706397999964</upc>
-    <name>SPGFLD RONIN 4.25" AOS 9MM 9RD GP TT</name>
-    <brand>Springfield</brand>
-    <url>https://xlarms.us/product.html?sku=SPPX9117LAOSPAC</url>
-    <availability>in stock</availability>
-    <price>979.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SPPX9117LAOSPAC/1.jpg</imageUrl>
-    <firearm>
-      <model>Springfield Ronin</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>706397964535</upc>
     <name>SPRGFLD RONIN 45ACP AOS 4.25" 8RD TT</name>
     <brand>Springfield</brand>
@@ -133809,15 +131955,6 @@
     <availability>in stock</availability>
     <price>143.25</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/SPYC101PBL2/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>716104017980</upc>
-    <name>SPYDERCO MANIX 2 LW SALT YELLOW CPM</name>
-    <brand>Spyderco</brand>
-    <url>https://xlarms.us/product.html?sku=SPYC101PYL2</url>
-    <availability>in stock</availability>
-    <price>158.25</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SPYC101PYL2/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>716104000944</upc>
@@ -136103,15 +134240,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/STKMK2-B-G10/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>850053904073</upc>
-    <name>STROUP SD1 2.5" ACD ETCH BLK W/STH</name>
-    <brand>Stroup Knives</brand>
-    <url>https://xlarms.us/product.html?sku=STKSD1-B-G10</url>
-    <availability>in stock</availability>
-    <price>184.29</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/STKSD1-B-G10/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>850043388289</upc>
     <name>STROUP TU1 4.5" ACD ETCH BLK W/STH</name>
     <brand>Stroup Knives</brand>
@@ -136751,15 +134879,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/STL69479/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>080926694835</upc>
-    <name>STRMLGHT TLR RM 1 HL-X USB SYSTEM</name>
-    <brand>Streamlight</brand>
-    <url>https://xlarms.us/product.html?sku=STL69483</url>
-    <availability>in stock</availability>
-    <price>367.20</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/STL69483/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>080926695030</upc>
     <name>STRMLGHT TLR7 SUB HLX FITS GLOCK 43X</name>
     <brand>Streamlight</brand>
@@ -137335,21 +135454,6 @@
     <availability>in stock</availability>
     <price>179.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/SV13790/1.jpg</imageUrl>
-    <firearm>
-      <model>Savage Arms Rascal</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>22 LR</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>062654137952</upc>
-    <name>SAV RASCAL 22LR 16 1/8" RED</name>
-    <brand>Savage Arms</brand>
-    <url>https://xlarms.us/product.html?sku=SV13795</url>
-    <availability>in stock</availability>
-    <price>179.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SV13795/1.jpg</imageUrl>
     <firearm>
       <model>Savage Arms Rascal</model>
       <type>long guns</type>
@@ -138153,18 +136257,18 @@
     </firearm>
   </offer>
   <offer>
-    <upc>011356322661</upc>
-    <name>SAV AXIS 2 XP HRDWD 270WIN 22" 4RD</name>
+    <upc>011356322609</upc>
+    <name>SAV AXIS 2 XP HRDWD 6.5CM 22" 4RD</name>
     <brand>Savage Arms</brand>
-    <url>https://xlarms.us/product.html?sku=SV32266</url>
+    <url>https://xlarms.us/product.html?sku=SV32260</url>
     <availability>in stock</availability>
     <price>779.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SV32266/1.jpg</imageUrl>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/SV32260/1.jpg</imageUrl>
     <firearm>
       <model>Savage Arms Axis 2 XP Hardwood</model>
       <type>long guns</type>
       <action>Bolt</action>
-      <caliber>270 Winchester</caliber>
+      <caliber>6.5 Creedmoor</caliber>
     </firearm>
   </offer>
   <offer>
@@ -138813,21 +136917,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>062654451102</upc>
-    <name>SAV 64 FV-SR THRD BBL 22LR 16 1/2"</name>
-    <brand>Savage Arms</brand>
-    <url>https://xlarms.us/product.html?sku=SV45110</url>
-    <availability>in stock</availability>
-    <price>219.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SV45110/1.jpg</imageUrl>
-    <firearm>
-      <model>Savage Arms 64 FV-SR</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>22 LR</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>062654451201</upc>
     <name>SAV 64 PRECISION 22LR 16.5" 20RD BLK</name>
     <brand>Savage Arms</brand>
@@ -138930,21 +137019,6 @@
       <type>long guns</type>
       <action>Semi-automatic</action>
       <caliber>17 Hornady Mach 2</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>062654507014</upc>
-    <name>SAV MKII-GL 22LR 20.75" 10RD WOOD LH</name>
-    <brand>Savage Arms</brand>
-    <url>https://xlarms.us/product.html?sku=SV50701</url>
-    <availability>in stock</availability>
-    <price>319.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SV50701/1.jpg</imageUrl>
-    <firearm>
-      <model>Savage Arms Mark II</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>22 LR</caliber>
     </firearm>
   </offer>
   <offer>
@@ -141135,21 +139209,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>022188901733</upc>
-    <name>S&amp;W M&amp;P 22X 22LR OR TB TS 20RD BLK</name>
-    <brand>Smith &amp; Wesson</brand>
-    <url>https://xlarms.us/product.html?sku=SW14312</url>
-    <availability>in stock</availability>
-    <price>399.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SW14312/1.jpg</imageUrl>
-    <firearm>
-      <model>Smith &amp; Wesson M&amp;P</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>22 LR</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>022188900774</upc>
     <name>S&amp;W PC M&amp;P M2.0 C 9MM 10R TS BK/GRY</name>
     <brand>Smith &amp; Wesson</brand>
@@ -141795,21 +139854,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>022188905397</upc>
-    <name>S&amp;W BDYGRD 2.0 RFX1 380ACP 12RD TS</name>
-    <brand>Smith &amp; Wesson</brand>
-    <url>https://xlarms.us/product.html?sku=SW14785</url>
-    <availability>in stock</availability>
-    <price>559.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SW14785/1.jpg</imageUrl>
-    <firearm>
-      <model>Smith &amp; Wesson Bodyguard 2.0</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>380 ACP</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>022188905809</upc>
     <name>S&amp;W BDYGRD 2.0 RFX1 380ACP 12RD NTS</name>
     <brand>Smith &amp; Wesson</brand>
@@ -141870,21 +139914,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>022188906912</upc>
-    <name>S&amp;W 1854 45-70 WLNT 20" 6RD W/SCOPE</name>
-    <brand>Smith &amp; Wesson</brand>
-    <url>https://xlarms.us/product.html?sku=SW14829</url>
-    <availability>in stock</availability>
-    <price>1579.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SW14829/1.jpg</imageUrl>
-    <firearm>
-      <model>Smith &amp; Wesson 1854</model>
-      <type>long guns</type>
-      <action>Lever</action>
-      <caliber>45-70 Government</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>022188907193</upc>
     <name>S&amp;W M&amp;P M2.0 9MM 4.22" 15RD OR BLK</name>
     <brand>Smith &amp; Wesson</brand>
@@ -141909,21 +139938,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/SW14914/1.jpg</imageUrl>
     <firearm>
       <model>Smith &amp; Wesson M&amp;P M2.0</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>022188908701</upc>
-    <name>S&amp;W PC M&amp;P MTL CRY CMP 9MM 4.22 15RD</name>
-    <brand>Smith &amp; Wesson</brand>
-    <url>https://xlarms.us/product.html?sku=SW14915</url>
-    <availability>in stock</availability>
-    <price>999.00</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>Smith &amp; Wesson Performance Center</model>
       <type>handguns</type>
       <action>Semi-automatic</action>
       <caliber>9MM</caliber>
@@ -142117,21 +140131,6 @@
     <availability>in stock</availability>
     <price>1199.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/SW150714/1.jpg</imageUrl>
-    <firearm>
-      <model>Smith &amp; Wesson 629</model>
-      <type>handguns</type>
-      <action>Revolver</action>
-      <caliber>44 Magnum</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>022188141597</upc>
-    <name>S&amp;W 629 DLX 44MAG 3" STS 6RD WD</name>
-    <brand>Smith &amp; Wesson</brand>
-    <url>https://xlarms.us/product.html?sku=SW150715</url>
-    <availability>in stock</availability>
-    <price>1169.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SW150715/1.jpg</imageUrl>
     <firearm>
       <model>Smith &amp; Wesson 629</model>
       <type>handguns</type>
@@ -142677,21 +140676,6 @@
       <type>handguns</type>
       <action>Revolver</action>
       <caliber>460 S&amp;W</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>022188702699</upc>
-    <name>S&amp;W PC 327 357MAG 5" TRR SC/TI 8RD</name>
-    <brand>Smith &amp; Wesson</brand>
-    <url>https://xlarms.us/product.html?sku=SW170269-A</url>
-    <availability>in stock</availability>
-    <price>1629.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/SW170269-A/1.jpg</imageUrl>
-    <firearm>
-      <model>Smith &amp; Wesson 327</model>
-      <type>handguns</type>
-      <action>Revolver</action>
-      <caliber>357 Magnum</caliber>
     </firearm>
   </offer>
   <offer>
@@ -143758,15 +141742,6 @@
     <availability>in stock</availability>
     <price>21.56</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/TDVTSS-004/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>685757245166</upc>
-    <name>TECHNA CC KIT FOR SIG P365</name>
-    <brand>Techna Clip</brand>
-    <url>https://xlarms.us/product.html?sku=TECCCKP365BA</url>
-    <availability>in stock</availability>
-    <price>39.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TECCCKP365BA/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>853828006330</upc>
@@ -148773,15 +146748,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/TIM660CE/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>081950661237</upc>
-    <name>TIMNEY TRIG COMP AR15 3LBS SKEL</name>
-    <brand>Timney Triggers</brand>
-    <url>https://xlarms.us/product.html?sku=TIM661-S</url>
-    <availability>in stock</availability>
-    <price>337.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TIM661-S/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>081950667239</upc>
     <name>TIMNEY TRIG COMP AR15 3LBS</name>
     <brand>Timney Triggers</brand>
@@ -148879,15 +146845,6 @@
     <availability>in stock</availability>
     <price>149.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/TIMALPHAGLOCK3-4-BRZ/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>081950613694</upc>
-    <name>TIMNEY ALPHA TRG FOR GLK GEN 3-4 GLD</name>
-    <brand>Timney Triggers</brand>
-    <url>https://xlarms.us/product.html?sku=TIMALPHAGLOCK3-4-GLD</url>
-    <availability>in stock</availability>
-    <price>149.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TIMALPHAGLOCK3-4-GLD/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>081950613700</upc>
@@ -149124,15 +147081,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/TIMGLOCK-EFT-3-4/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>081950456666</upc>
-    <name>TIMNEY FOR GLK GEN 5 EFT SHOE</name>
-    <brand>Timney Triggers</brand>
-    <url>https://xlarms.us/product.html?sku=TIMGLOCK-EFT-5</url>
-    <availability>in stock</availability>
-    <price>79.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TIMGLOCK-EFT-5/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>081950467006</upc>
     <name>TIMNEY TRIG IMPACT FOR AR15 BLK</name>
     <brand>Timney Triggers</brand>
@@ -149329,15 +147277,6 @@
     <availability>in stock</availability>
     <price>54.99</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/TIP182978R/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>661120164111</upc>
-    <name>TIPTON DCFR 22-26 CAL 26"</name>
-    <brand>Tipton</brand>
-    <url>https://xlarms.us/product.html?sku=TIP216411R</url>
-    <availability>in stock</availability>
-    <price>52.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TIP216411R/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>661120213987</upc>
@@ -149841,21 +147780,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>711500176248</upc>
-    <name>TISAS DUTY 9 DS COMP 9MM 5" 18RD</name>
-    <brand>Tisas USA</brand>
-    <url>https://xlarms.us/product.html?sku=TIS12500035</url>
-    <availability>in stock</availability>
-    <price>1109.99</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-    <firearm>
-      <model>Tisas USA Duty DS</model>
-      <type>handguns</type>
-      <action>Semi-automatic</action>
-      <caliber>9MM</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>711500176224</upc>
     <name>TISAS 1911 DUTY 9MM 5" 18RD FDE</name>
     <brand>Tisas USA</brand>
@@ -150228,21 +148152,6 @@
       <type>long guns</type>
       <action>Bolt</action>
       <caliber>308 Winchester</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>082442016672</upc>
-    <name>TIKKA T3X HUNTER 270WIN 22" WD/STS</name>
-    <brand>Tikka</brand>
-    <url>https://xlarms.us/product.html?sku=TKJRTXA71822MT</url>
-    <availability>in stock</availability>
-    <price>1209.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TKJRTXA71822MT/1.jpg</imageUrl>
-    <firearm>
-      <model>Tikka T3X</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>270 Winchester</caliber>
     </firearm>
   </offer>
   <offer>
@@ -150873,21 +148782,6 @@
       <type>long guns</type>
       <action>Bolt</action>
       <caliber>6.5 Creedmoor</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>082442943473</upc>
-    <name>TIKKA T3X LITE RT EMBER 300WIN 24.3"</name>
-    <brand>Tikka</brand>
-    <url>https://xlarms.us/product.html?sku=TKJRTXRBS331R10</url>
-    <availability>in stock</availability>
-    <price>1339.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TKJRTXRBS331R10/1.jpg</imageUrl>
-    <firearm>
-      <model>Tikka T3X Lite</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>300 Winchester Magnum</caliber>
     </firearm>
   </offer>
   <offer>
@@ -151777,36 +149671,6 @@
     <availability>in stock</availability>
     <price>89.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/TMS35M/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>850050173700</upc>
-    <name>TIPPMANN M4-22 LTE 22LR 16" 10RD BLK</name>
-    <brand>Tippmann Arms Company</brand>
-    <url>https://xlarms.us/product.html?sku=TPPA101333</url>
-    <availability>in stock</availability>
-    <price>449.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TPPA101333/1.jpg</imageUrl>
-    <firearm>
-      <model>Tippmann Arms Company M4-22</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>22 LR</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>850050173755</upc>
-    <name>TIPPMANN M4-22 ACCENT 22LR 10RD ODG</name>
-    <brand>Tippmann Arms Company</brand>
-    <url>https://xlarms.us/product.html?sku=TPPA101338</url>
-    <availability>in stock</availability>
-    <price>474.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TPPA101338/1.jpg</imageUrl>
-    <firearm>
-      <model>Tippmann Arms Company M4-22</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>22 LR</caliber>
-    </firearm>
   </offer>
   <offer>
     <upc>850088168389</upc>
@@ -154170,15 +152034,6 @@
     <imageUrl>images/placeholder.svg</imageUrl>
   </offer>
   <offer>
-    <upc>719104536093</upc>
-    <name>TRUE PREC BBL FOR G17 BLK NIT TB</name>
-    <brand>True Precision</brand>
-    <url>https://xlarms.us/product.html?sku=TRUTP-G17B-XTBL</url>
-    <availability>in stock</availability>
-    <price>189.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TRUTP-G17B-XTBL/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>719104534365</upc>
     <name>TRUE PREC BBL FOR GLOCK 19 CPR</name>
     <brand>True Precision</brand>
@@ -154708,15 +152563,6 @@
     <availability>in stock</availability>
     <price>52.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/TRYSRAI-TRX-HERP-00/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>812699011812</upc>
-    <name>TROY AMBI MAGAZINE RELEASE BLK</name>
-    <brand>TROY Industries</brand>
-    <url>https://xlarms.us/product.html?sku=TRYSREL-AMB-00BT-00</url>
-    <availability>in stock</availability>
-    <price>73.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TRYSREL-AMB-00BT-00/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>812441020338</upc>
@@ -155676,15 +153522,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/TTIGBP940C-7/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810003104786</upc>
-    <name>TTI 9MM PCC +10 BP KIT FOR GLK BLK</name>
-    <brand>Taran Tactical Innovation</brand>
-    <url>https://xlarms.us/product.html?sku=TTIGBP9XL-1</url>
-    <availability>in stock</availability>
-    <price>39.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TTIGBP9XL-1/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810003106063</upc>
     <name>TTI ALUM CARRY MW FOR GLOCK 19/23 G3</name>
     <brand>Taran Tactical Innovation</brand>
@@ -156162,15 +153999,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/TYTD-G3EMR-GOLD/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>7426848614842</upc>
-    <name>TYRANT I.T.T.S. SHOE FOR GLK 43X BLK</name>
-    <brand>Tyrant CNC</brand>
-    <url>https://xlarms.us/product.html?sku=TYTD-G43TRIG-BLK-BLK</url>
-    <availability>in stock</availability>
-    <price>67.46</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TYTD-G43TRIG-BLK-BLK/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>7426848612787</upc>
     <name>TYRANT MAG EXT FOR GLK43X/48 +4 BLK</name>
     <brand>Tyrant CNC</brand>
@@ -156441,15 +154269,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/TYTD-P365GRM-MACRO-OD/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>764046031656</upc>
-    <name>TYRANT P365 GRIP MOD SNUB SIZE FDE</name>
-    <brand>Tyrant CNC</brand>
-    <url>https://xlarms.us/product.html?sku=TYTD-P365GRM-SNUB-FDE</url>
-    <availability>in stock</availability>
-    <price>71.96</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/TYTD-P365GRM-SNUB-FDE/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>764046030963</upc>
     <name>TYRANT P365 GRIP MOD SNUB SIZE ODG</name>
     <brand>Tyrant CNC</brand>
@@ -156684,15 +154503,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/UD20161-AB/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810140663900</upc>
-    <name>ULTRADYNE UDX6 PIC R700 SA RH BRZ</name>
-    <brand>Ultradyne USA</brand>
-    <url>https://xlarms.us/product.html?sku=UD20161-MB</url>
-    <availability>in stock</availability>
-    <price>549.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/UD20161-MB/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810140664242</upc>
     <name>ULTRADYNE UDX ADJUSTABLE GRIP</name>
     <brand>Ultradyne USA</brand>
@@ -156727,15 +154537,6 @@
     <availability>in stock</availability>
     <price>859.00</price>
     <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
-    <upc>043699100132</upc>
-    <name>U/M SWIVELS QD 115 1.25"</name>
-    <brand>Uncle Mike's</brand>
-    <url>https://xlarms.us/product.html?sku=UM10013</url>
-    <availability>in stock</availability>
-    <price>24.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/UM10013/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>043699109326</upc>
@@ -156799,15 +154600,6 @@
     <availability>in stock</availability>
     <price>24.95</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/UM1800-2/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>043699181025</upc>
-    <name>U/M SWIVEL SET QD BOLT MOSS 500</name>
-    <brand>Uncle Mike's</brand>
-    <url>https://xlarms.us/product.html?sku=UM1810-2</url>
-    <availability>in stock</availability>
-    <price>24.95</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/UM1810-2/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>043699012879</upc>
@@ -158079,15 +155871,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/UTGRBUS1BMS/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>4717385551459</upc>
-    <name>UTG PRO MODEL4 S2 STK KIT ML-SPC BLK</name>
-    <brand>Leapers, Inc. - UTG</brand>
-    <url>https://xlarms.us/product.html?sku=UTGRBUS2BM</url>
-    <availability>in stock</availability>
-    <price>64.97</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/UTGRBUS2BM/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>4717385551480</upc>
     <name>UTG PRO MODEL4 S2 STK ML-SPC BLK</name>
     <brand>Leapers, Inc. - UTG</brand>
@@ -158664,15 +156447,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/UTYFST-COMB/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>810007884738</upc>
-    <name>UNITY FAST FTC MAGNIFIER HOLOSUN BLK</name>
-    <brand>Unity Tactical</brand>
-    <url>https://xlarms.us/product.html?sku=UTYFST-HFB</url>
-    <availability>in stock</availability>
-    <price>264.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/UTYFST-HFB/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>810007884745</upc>
     <name>UNITY FAST FTC MAGNIFIER HOLOSUN FDE</name>
     <brand>Unity Tactical</brand>
@@ -158698,15 +156472,6 @@
     <availability>in stock</availability>
     <price>169.00</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/UTYFST-MISF/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>810007881997</upc>
-    <name>UNITY FAST MRDS BLACK</name>
-    <brand>Unity Tactical</brand>
-    <url>https://xlarms.us/product.html?sku=UTYFST-MRDB</url>
-    <availability>in stock</availability>
-    <price>138.00</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/UTYFST-MRDB/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>810007882000</upc>
@@ -161364,15 +159129,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/WALGWP-RSMPAS-SGN/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>888151099070</upc>
-    <name>WALKERS RESTRICTOR EAR BUDS BT</name>
-    <brand>Walker's</brand>
-    <url>https://xlarms.us/product.html?sku=WALGWP-RSTR-BT</url>
-    <availability>in stock</availability>
-    <price>249.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/WALGWP-RSTR-BT/1.jpg</imageUrl>
-  </offer>
-  <offer>
     <upc>198954022787</upc>
     <name>WALKER'S RAZOR SLIM ARC MOUNT BLACK</name>
     <brand>Walker's</brand>
@@ -163051,21 +160807,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/WMDNMGTR/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>048702020520</upc>
-    <name>WIN SX4 WTFL 12GA 28" 3" MOSGH</name>
-    <brand>Winchester Repeating Arms</brand>
-    <url>https://xlarms.us/product.html?sku=WN511268392</url>
-    <availability>in stock</availability>
-    <price>1169.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/WN511268392/1.jpg</imageUrl>
-    <firearm>
-      <model>Winchester Repeating Arms SX4</model>
-      <type>long guns</type>
-      <action>Semi-automatic</action>
-      <caliber>12 Gauge</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>048702020568</upc>
     <name>WIN SX4 HBRD HNTR 12GA 3.5" 28 MOSGH</name>
     <brand>Winchester Repeating Arms</brand>
@@ -163186,21 +160927,6 @@
     </firearm>
   </offer>
   <offer>
-    <upc>048702029035</upc>
-    <name>WIN XPERT SR 22WMR 16.5" 8RD TB BLK</name>
-    <brand>Winchester Repeating Arms</brand>
-    <url>https://xlarms.us/product.html?sku=WN525201204</url>
-    <availability>in stock</availability>
-    <price>429.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/WN525201204/1.jpg</imageUrl>
-    <firearm>
-      <model>Winchester Repeating Arms Xpert</model>
-      <type>long guns</type>
-      <action>Bolt</action>
-      <caliber>22 WMR</caliber>
-    </firearm>
-  </offer>
-  <offer>
     <upc>048702029028</upc>
     <name>WIN XPERT SR 17HMR 16.5" 8RD TB BLK</name>
     <brand>Winchester Repeating Arms</brand>
@@ -163273,21 +160999,6 @@
       <type>long guns</type>
       <action>Lever</action>
       <caliber>45 Colt</caliber>
-    </firearm>
-  </offer>
-  <offer>
-    <upc>048702121135</upc>
-    <name>WIN 1892 LRG LOOP CARB 357MAG 10RD</name>
-    <brand>Winchester Repeating Arms</brand>
-    <url>https://xlarms.us/product.html?sku=WN534190137</url>
-    <availability>in stock</availability>
-    <price>1499.99</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/WN534190137/1.jpg</imageUrl>
-    <firearm>
-      <model>Winchester Repeating Arms 1892</model>
-      <type>long guns</type>
-      <action>Lever</action>
-      <caliber>357 Magnum</caliber>
     </firearm>
   </offer>
   <offer>
@@ -165469,6 +163180,19 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/WNX3086/1.jpg</imageUrl>
     <ammunition>
       <caliber>308 Winchester</caliber>
+      <numberOfRounds>20</numberOfRounds>
+    </ammunition>
+  </offer>
+  <offer>
+    <upc>020892200814</upc>
+    <name>WIN SPRX PWR PNT 300WIN 150GR 20/200</name>
+    <brand>Winchester Ammunition</brand>
+    <url>https://xlarms.us/product.html?sku=WNX30WM1</url>
+    <availability>in stock</availability>
+    <price>74.95</price>
+    <imageUrl>https://xlarms-new.b-cdn.net/products/WNX30WM1/1.jpg</imageUrl>
+    <ammunition>
+      <caliber>300 Winchester Magnum</caliber>
       <numberOfRounds>20</numberOfRounds>
     </ammunition>
   </offer>
@@ -169805,15 +167529,6 @@
     <imageUrl>https://xlarms-new.b-cdn.net/products/XTS-AKFSA/1.jpg</imageUrl>
   </offer>
   <offer>
-    <upc>767820091556</upc>
-    <name>XTS AR-15 5.56 NATO BCG NITRIDE</name>
-    <brand>XTS</brand>
-    <url>https://xlarms.us/product.html?sku=XTS-BCG-BKN</url>
-    <availability>in stock</availability>
-    <price>111.99</price>
-    <imageUrl>images/placeholder.svg</imageUrl>
-  </offer>
-  <offer>
     <upc>767820091167</upc>
     <name>XTS MIL SPEC BUFFER TUBE ASSEMBLY</name>
     <brand>XTS</brand>
@@ -170226,15 +167941,6 @@
     <availability>in stock</availability>
     <price>84.75</price>
     <imageUrl>https://xlarms-new.b-cdn.net/products/YHM-4445-MB-24B/1.jpg</imageUrl>
-  </offer>
-  <offer>
-    <upc>841812101970</upc>
-    <name>YHM MINI MLOK HANDGUARD MR7 ASSY BLK</name>
-    <brand>Yankee Hill Machine Co</brand>
-    <url>https://xlarms.us/product.html?sku=YHM-5332</url>
-    <availability>in stock</availability>
-    <price>118.25</price>
-    <imageUrl>https://xlarms-new.b-cdn.net/products/YHM-5332/1.jpg</imageUrl>
   </offer>
   <offer>
     <upc>816701019506</upc>
