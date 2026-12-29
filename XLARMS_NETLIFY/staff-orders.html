@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Staff Orders — XL Arms (staff only)</title>
+<meta name="description" content="Staff-only order list. Not linked from any public page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d0d0d;color:#f2f2f2;font-family:Barlow,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 48px}
+h1,h2{font-family:Oswald,Arial,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+h1{margin:8px 0 4px}
+a{color:#ff5a5a}
+.logo img{height:64px}
+.muted{color:#b8b8b8}
+.card{background:#171717;border:1px solid #333;border-radius:10px;padding:16px;margin:12px 0}
+input[type=password],input[type=search]{width:100%;padding:12px;font-size:16px;border:1px solid #555;border-radius:8px;background:#0d0d0d;color:#fff}
+button{padding:12px 20px;font-size:16px;font-family:Oswald,Arial,sans-serif;text-transform:uppercase;background:#c8102e;color:#fff;border:0;border-radius:8px;cursor:pointer}
+button.secondary{background:#333}
+.error{color:#ff7b7b;font-weight:600}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;background:#333;font-size:13px;font-weight:700;text-transform:uppercase}
+.badge.pickup{background:#7a5b00}.badge.ship{background:#14532d}.badge.test{background:#555}
+.order-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.order-id{font-family:Oswald,Arial,sans-serif;font-size:19px}
+table{width:100%;border-collapse:collapse;margin:8px 0}
+td,th{padding:6px 8px;border-bottom:1px solid #2c2c2c;text-align:left;vertical-align:top}
+.money{text-align:right;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 24px}
+label{font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <a class="logo" href="/"><img src="images/logo.png" alt="XL Arms logo" onerror="this.style.display='none'"></a>
+ <h1>Staff — Orders</h1>
+ <p class="muted"><strong>Staff only.</strong> Not linked from the public site. Latest 50 orders, newest first.</p>
+
+ <div id="lockBox" class="card" style="max-width:480px">
+  <h2 style="margin-top:0">Enter the staff secret code</h2>
+  <p class="muted">Same code as the staff intake page. Kept only for this browser session — never in the page address, never saved on this computer.</p>
+  <label>Staff secret code
+   <input id="secretInput" type="password" autocomplete="off">
+  </label>
+  <p><button id="unlockBtn" type="button">Unlock</button></p>
+  <p id="lockError" class="error"></p>
+ </div>
+
+ <div id="app" style="display:none">
+  <p><button id="lockBtn" type="button" class="secondary">Lock this page</button>
+     <button id="refreshBtn" type="button" class="secondary">Refresh</button>
+     <a href="staff-intake.html">Staff intakes →</a></p>
+  <p><input id="search" type="search" placeholder="Search order number, name, email, phone, item…"></p>
+  <p id="note" class="muted">Loading…</p>
+  <div id="list"></div>
+ </div>
+</div>
+<script>
+(function(){
+var API='/.netlify/functions/staff-orders';
+var SECRET_KEY='xl_intake_secret'; // sessionStorage only, shared with staff-intake
+var secret=sessionStorage.getItem(SECRET_KEY)||'';
+var orders=[];
+
+function el(tag,text){var n=document.createElement(tag);if(text!=null)n.textContent=text;return n;}
+function money(v){return v==null?'—':'$'+Number(v).toFixed(2);}
+function when(iso){
+ if(!iso)return '—';
+ var d=new Date(iso); if(isNaN(d))return iso;
+ return d.toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'});
+}
+async function load(){
+ var note=document.getElementById('note');
+ note.textContent='Loading…';
+ var res=await fetch(API,{headers:{'X-Intake-Secret':secret}});
+ var data={}; try{data=await res.json();}catch(_){}
+ if(!res.ok)throw new Error((data&&data.error)||('Request failed ('+res.status+').'));
+ orders=data.orders||[];
+ note.textContent=orders.length+' order(s) shown'+(data.totalRecords>orders.length?(' of '+data.totalRecords+' total'):'')
+   +(data.unreadable?(' — WARNING: '+data.unreadable+' record(s) could not be read'):'');
+ render();
+}
+function matches(o,q){
+ if(!q)return true;
+ var hay=[o.id,o.customer.name,o.customer.email,o.customer.phone,o.status,o.fulfillment]
+  .concat(o.items.map(function(i){return i.title+' '+i.sku;})).join(' ').toLowerCase();
+ return hay.indexOf(q)!==-1;
+}
+function render(){
+ var q=document.getElementById('search').value.trim().toLowerCase();
+ var list=document.getElementById('list'); list.innerHTML='';
+ var shown=orders.filter(function(o){return matches(o,q);});
+ if(!shown.length){list.appendChild(el('p','No orders match.'));return;}
+ shown.forEach(function(o){
+  var card=el('div'); card.className='card';
+  var head=el('div'); head.className='order-head';
+  var left=el('span');
+  var id=el('span',o.id); id.className='order-id'; left.appendChild(id);
+  left.appendChild(el('span','  '+when(o.submitted_at)));
+  head.appendChild(left);
+  var badges=el('span');
+  var b1=el('span',o.fulfillment==='pickup'?'Pickup':'Ship'); b1.className='badge '+(o.fulfillment==='pickup'?'pickup':'ship');
+  badges.appendChild(b1); badges.appendChild(el('span',' '));
+  var b2=el('span',o.status||''); b2.className='badge'+(o.status==='test'?' test':'');
+  badges.appendChild(b2);
+  head.appendChild(badges);
+  card.appendChild(head);
+
+  var grid=el('div'); grid.className='grid';
+  function row(label,value){
+   var p=el('p'); p.appendChild(el('strong',label+': '));
+   p.appendChild(el('span',value==null||value===''?'—':String(value))); grid.appendChild(p);
+  }
+  row('Customer',o.customer.name);
+  row('Phone',o.customer.phone);
+  row('Email',o.customer.email);
+  if(o.fulfillment==='pickup')row('Pickup day',o.pickupDay);
+  if(o.ffl)row('Receiving FFL',[o.ffl.name,o.ffl.city,o.ffl.state,o.ffl.zip].filter(Boolean).join(', '));
+  if(o.shippingAddress)row('Ship to',[o.shippingAddress.street,o.shippingAddress.city,o.shippingAddress.state,o.shippingAddress.zip].filter(Boolean).join(', '));
+  row('Transaction',(o.transaction.transId||'—')+(o.transaction.cardLast4?(' · '+(o.transaction.cardType||'card')+' ending '+o.transaction.cardLast4):''));
+  card.appendChild(grid);
+
+  var table=el('table');
+  o.items.forEach(function(i){
+   var tr=el('tr');
+   tr.appendChild(el('td',i.title+(i.sku?(' ('+i.sku+')'):'')));
+   tr.appendChild(el('td','x'+i.qty));
+   var m=el('td',money(i.lineTotal)); m.className='money'; tr.appendChild(m);
+   table.appendChild(tr);
+  });
+  function totalRow(label,value,bold){
+   var tr=el('tr');
+   var td=el('td',label); if(bold)td.style.fontWeight='700';
+   td.colSpan=2; tr.appendChild(td);
+   var m=el('td',money(value)); m.className='money'; if(bold)m.style.fontWeight='700';
+   tr.appendChild(m); table.appendChild(tr);
+  }
+  if(o.shipping)totalRow('Shipping',o.shipping);
+  if(o.tax)totalRow('Tax',o.tax);
+  totalRow('Order total',o.total,true);
+  totalRow('Paid',o.amountCharged);
+  if(o.balanceDueAtPickup!=null)totalRow('Balance due at pickup',o.balanceDueAtPickup,true);
+  card.appendChild(table);
+
+  var p=el('p');
+  if(o.intake){
+   p.appendChild(el('span','Intake submitted ('+(o.intake.status||'received')+') — '));
+   var a=el('a','open intake submission');
+   a.href='staff-intake.html?id='+encodeURIComponent(o.intake.id);
+   p.appendChild(a);
+  }else if(o.fulfillment==='pickup'){
+   p.appendChild(el('span','No intake submission linked yet.'));
+  }
+  card.appendChild(p);
+  list.appendChild(card);
+ });
+}
+function showApp(){
+ document.getElementById('lockBox').style.display='none';
+ document.getElementById('app').style.display='block';
+}
+function lock(){
+ secret=''; sessionStorage.removeItem(SECRET_KEY);
+ document.getElementById('secretInput').value='';
+ document.getElementById('app').style.display='none';
+ document.getElementById('lockBox').style.display='block';
+ document.getElementById('lockError').textContent='';
+}
+async function unlock(){
+ secret=document.getElementById('secretInput').value.trim();
+ if(!secret)return;
+ try{
+  await load();
+  sessionStorage.setItem(SECRET_KEY,secret);
+  showApp();
+ }catch(e){
+  document.getElementById('lockError').textContent=e.message;
+  secret='';
+ }
+}
+document.getElementById('unlockBtn').addEventListener('click',unlock);
+document.getElementById('secretInput').addEventListener('keydown',function(e){if(e.key==='Enter')unlock();});
+document.getElementById('lockBtn').addEventListener('click',lock);
+document.getElementById('refreshBtn').addEventListener('click',function(){
+ load().catch(function(e){document.getElementById('note').textContent='ERROR: '+e.message;});
+});
+document.getElementById('search').addEventListener('input',render);
+if(secret){
+ load().then(showApp).catch(function(){lock();});
+}
+})();
+</script>
+</body>
+</html>
