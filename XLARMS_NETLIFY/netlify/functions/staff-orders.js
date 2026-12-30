@@ -124,6 +124,9 @@ function shapeOrder(r) {
     total,
     amountCharged,
     balanceDueAtPickup: balance,
+    gaWeaponsCarryLicense: typeof r.gaWeaponsCarryLicense === 'boolean' ? r.gaWeaponsCarryLicense : null,
+    backgroundFee: num(r.backgroundFee),
+    backgroundFeeCharged: typeof r.backgroundFeeCharged === 'boolean' ? r.backgroundFeeCharged : null,
     transaction: {
       transId: t.transId || '', authCode: t.authCode || '',
       cardType: t.cardType || '', cardLast4: t.cardLast4 || '',

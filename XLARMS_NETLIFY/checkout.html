@@ -61,11 +61,12 @@
     <strong>Norcross Office Pickup</strong>
     <ul>
      <li><strong>Pay in full online now</strong> — items + tax, pickup shipping $0. <strong>Balance due at pickup: $0.</strong></li>
-     <li>The <strong>$15 background-check service fee is included</strong> in that payment (not a deposit, no extra charge)</li>
-     <li>If you are denied, including a delayed check that later comes back denied, your refund is the <strong>total minus the $15 service fee and minus a restocking fee</strong> — the firearm must be returned</li>
+     <li><strong>Georgia Weapons Carry License?</strong> Choose below before paying. <strong>Yes = no $15 fee and no background check</strong> (permit verified at intake/pickup). <strong>No = $15 background-check service fee added</strong> to your total.</li>
+     <li>Permit will be verified. <strong>Invalid or missing permit = $15 due before pickup + background check required</strong> — no transfer until a valid permit or an approved background check.</li>
+     <li>No-permit path only: if you are denied, including a delayed check that later comes back denied, your refund is the <strong>total minus the $15 service fee and minus a restocking fee</strong> — the firearm must be returned</li>
      <li>Paid and approved but can't come in? We will <strong>hold your firearm</strong> for pickup — no restocking fee</li>
      <li>If XL Arms cannot deliver the gun, you get a <strong>full refund</strong></li>
-     <li>Background-check approval is required before pickup — bring your Georgia ID</li>
+     <li>Bring your Georgia ID (and your Georgia Weapons Carry License if you chose Yes) — valid permit or background-check approval is required before pickup</li>
      <li>After paying, send your pickup information through the <a href="/pickup-intake">pickup intake page</a> — bring your original Georgia ID/license and <strong>sign the official Form 4473 again in person</strong> at pickup</li>
     </ul>
    </label>
@@ -92,6 +93,11 @@
     <label class="co-field">Email<input id="coEmail" type="email" autocomplete="email" required></label>
    </div>
    <div id="pickupFields">
+    <fieldset class="co-field" style="border:1px solid #bbb;border-radius:8px;padding:12px">
+     <legend><strong>Do you have a Georgia Weapons Carry License?</strong></legend>
+     <label style="display:block;margin:8px 0"><input type="radio" name="gaWeaponsCarryLicense" id="gwclYes" value="yes"> <strong>Yes</strong> — no $15 fee, no background check. You will upload your permit on the next page; permit will be verified. Invalid/missing permit = $15 due before pickup + background check required.</label>
+     <label style="display:block;margin:8px 0"><input type="radio" name="gaWeaponsCarryLicense" id="gwclNo" value="no"> <strong>No</strong> — $15 background-check service fee added to total below. Background-check approval required before pickup.</label>
+    </fieldset>
     <label class="co-field">Preferred pickup day (optional)
      <select id="coPickupDay">
       <option value="">No preference</option>

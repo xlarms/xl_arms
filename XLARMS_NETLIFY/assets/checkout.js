@@ -28,6 +28,7 @@
   var config = null;          // { mode, apiLoginID, clientKey, acceptJsUrl, shippingFlatRateGA, shippingFlatRateOutOfState, pickupFee, configured }
   var acceptReady = false;    // Accept.js script loaded
   var fulfillment = 'pickup'; // 'pickup' | 'ship'
+  var gaWeaponsCarryLicense = null; // pickup only: true=yes permit, false=no, null=not chosen
   var selectedFFL = null;     // { name, street, city, state, zip } from the dealer search
   var paying = false;
 
@@ -176,6 +177,11 @@
   function pickupFeeCents() {
     return (config && typeof config.pickupFee === 'number') ? Math.round(config.pickupFee * 100) : 1500;
   }
+  // $15 background fee: pickup + NO Georgia Weapons Carry License only.
+  // Permit holders are never charged it (not taken, not refunded later).
+  function backgroundFeeCents() {
+    return (fulfillment === 'pickup' && gaWeaponsCarryLicense === false) ? pickupFeeCents() : 0;
+  }
   // Sales tax (DISPLAY only — the server recomputes it on every charge).
   // taxRate is the decimal rate for the current destination; taxKnown is
   // false until the lookup succeeds (or the destination is known to have
@@ -203,7 +209,7 @@
   // reduced by any points discount (display only — the server recomputes
   // it on every charge).
   function chargeCents() {
-    var base = fulfillment === 'pickup' ? itemsCents() + taxCents() : itemsCents() + shipCents() + taxCents();
+    var base = fulfillment === 'pickup' ? itemsCents() + taxCents() + backgroundFeeCents() : itemsCents() + shipCents() + taxCents();
     if (fulfillment === 'ship') base = Math.max(0, base - pointsDiscountCents());
     return base;
   }
@@ -285,11 +291,20 @@
       var pickupPts = identityUser
         ? '<p class="meta">You\'ll earn ~' + earnEstimate() + ' points when your pickup is complete. Points can\'t be applied to pickup orders.</p>'
         : '';
+      var feeRow = gaWeaponsCarryLicense === null
+        ? '<p>Background-check fee: <strong>choose Yes/No above</strong> <span class="meta">(Yes permit = $0; No permit = $15.00 added)</span></p>'
+        : (gaWeaponsCarryLicense
+          ? '<p>Georgia Weapons Carry License: <strong>Yes — background-check fee $0.00</strong></p>'
+          : '<p>Background-check service fee (no permit): <strong>' + money(backgroundFeeCents() / 100) + '</strong></p>');
+      var permitNote = gaWeaponsCarryLicense
+        ? 'Valid Georgia Weapons Carry License = no background check and no $15 fee. Permit will be verified — invalid/missing permit = $15 due before pickup + background check required, no transfer until valid permit or approved background check. If XL Arms cannot deliver, you get a full refund. Paid but can\'t come in? We hold your firearm — no restocking fee.'
+        : 'No permit: $15 background-check service fee is added above; background-check approval is required before pickup. If you are denied, your refund is the total minus $15 and minus a restocking fee (the firearm must be returned); if XL Arms cannot deliver, you get a full refund. Paid and approved but can\'t come in? We hold your firearm — no restocking fee.';
       t.innerHTML = '<p>Items total: <strong>' + money(itemsCents() / 100) + '</strong></p>'
         + taxRow
+        + feeRow
         + '<p>Due today (paid in full): <strong>' + money(chargeCents() / 100) + (taxKnown ? '' : ' + tax') + '</strong></p>'
         + '<p>Balance due at pickup: <strong>$0.00</strong></p>'
-        + '<p class="meta">Pickup orders are paid in full online now. Bring your Georgia ID and sign the official Form 4473 in person; background-check approval is required before pickup. The $15 background-check service fee is included: if you are denied, your refund is the total minus $15 and minus a restocking fee (the firearm must be returned); if XL Arms cannot deliver, you get a full refund. Paid and approved but can\'t come in? We hold your firearm — no restocking fee.</p>'
+        + '<p class="meta">Pickup orders are paid in full online now — one payment. Bring your Georgia ID' + (gaWeaponsCarryLicense ? ' and Georgia Weapons Carry License' : '') + ' and sign the official Form 4473 in person. ' + permitNote + '</p>'
         + pickupPts;
     } else {
       var dest = destForTax();
@@ -451,6 +466,7 @@
     if (!phone) { showError('Phone number is required.'); return; }
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showError('A valid email address is required.'); return; }
     if (!/^\d{5}(-\d{4})?$/.test(billingZip)) { showError('Billing ZIP code is required.'); return; }
+    if (fulfillment === 'pickup' && gaWeaponsCarryLicense === null) { showError('Please choose Yes or No: Do you have a Georgia Weapons Carry License?'); var gy=$('gwclYes'); if(gy) gy.scrollIntoView({behavior:'smooth',block:'center'}); return; }
 
     var ffl = null, shippingAddress = null;
     if (fulfillment === 'ship') {
@@ -528,6 +544,7 @@
         email: customer.email,
         billingZip: customer.billingZip,
         pickupDay: fulfillment === 'pickup' ? val('coPickupDay') : '',
+        gaWeaponsCarryLicense: fulfillment === 'pickup' ? gaWeaponsCarryLicense : null,
         ffl: customer.ffl,
         shippingAddress: customer.shippingAddress,
         opaqueData: { dataDescriptor: od.dataDescriptor, dataValue: od.dataValue },
@@ -594,9 +611,10 @@
         : '')
       + (isPickup
         ? '<p><strong>Paid in full. Balance due at pickup: $0.00.</strong></p>'
-          + '<p><strong>Next step — send your pickup information:</strong> use the pickup intake page so we can run the background check before you come in. Bring your original Georgia ID/license and sign the official Form 4473 in person at pickup.</p>'
+          + '<p><strong>Georgia Weapons Carry License:</strong> ' + (data.gaWeaponsCarryLicense ? 'Yes — no $15 fee charged, no background check. Upload your permit on the next page; permit will be verified. Invalid/missing permit = $15 due before pickup + background check required.' : 'No — $15 background-check fee charged; background-check approval required before pickup.') + '</p>'
+          + '<p><strong>Next step — send your pickup information:</strong> use the pickup intake page now. Bring your original Georgia ID/license' + (data.gaWeaponsCarryLicense ? ' and Georgia Weapons Carry License' : '') + ' and sign the official Form 4473 in person at pickup.</p>'
           + (typeof data.pointsBalance === 'number' ? '<p class="meta">You\'ll earn points when your pickup is complete.</p>' : '')
-          + '<p><a class="btn" href="pickup-intake.html?order=' + encodeURIComponent(data.orderId) + '">Send your pickup information →</a></p>'
+          + '<p><a class="btn" href="pickup-intake.html?order=' + encodeURIComponent(data.orderId) + '&permit=' + (data.gaWeaponsCarryLicense ? 'yes' : 'no') + '">Send your pickup information →</a></p>'
         : '<p>Your order will ship to your receiving FFL. The FFL will run the background check and Form 4473 at their counter before you take possession. We will call you if anything is needed before shipping.</p>')
       + '<p class="meta">A confirmation email is on its way to the email address you gave. Questions? Call <a href="tel:+16786916375">(678) 691-6375</a>, 7 days 10am–6pm EST.</p>'
       + '<p><a class="btn btn-dark" href="shop.html">Continue shopping →</a></p>';
@@ -606,10 +624,10 @@
     // needed (Lorenzo 2026-12-18 — customers got lost at the button).
     if (isPickup) {
       var note = document.createElement('p');
-      note.innerHTML = '<strong>Taking you to the background-check form now…</strong>';
+      note.innerHTML = '<strong>Taking you to the pickup intake form now…</strong>';
       box.appendChild(note);
       setTimeout(function () {
-        location.href = 'pickup-intake.html?order=' + encodeURIComponent(data.orderId);
+        location.href = 'pickup-intake.html?order=' + encodeURIComponent(data.orderId) + '&permit=' + (data.gaWeaponsCarryLicense ? 'yes' : 'no');
       }, 2500);
     }
   }
@@ -633,6 +651,9 @@
     var rPick = $('fulfillPickupRadio'), rShip = $('fulfillShipRadio');
     if (rPick) rPick.addEventListener('change', function () { if (rPick.checked) setFulfillment('pickup'); });
     if (rShip) rShip.addEventListener('change', function () { if (rShip.checked) setFulfillment('ship'); });
+    var gYes = $('gwclYes'), gNo = $('gwclNo');
+    if (gYes) gYes.addEventListener('change', function () { if (gYes.checked) { gaWeaponsCarryLicense = true; renderTotals(); } });
+    if (gNo) gNo.addEventListener('change', function () { if (gNo.checked) { gaWeaponsCarryLicense = false; renderTotals(); } });
     var fflBtn = $('fflSearchButton');
     if (fflBtn) fflBtn.addEventListener('click', searchFFL);
     // Re-look up sales tax when the ship destination changes by hand.

@@ -124,7 +124,7 @@ function verifyPhotoToken(token) {
     return null;
   }
   if (!data || !data.id || !data.side || !data.exp || Date.now() > data.exp) return null;
-  return { id: cleanId(data.id), side: data.side === 'back' ? 'back' : 'front' };
+  return { id: cleanId(data.id), side: ['back','permit'].includes(data.side) ? data.side : 'front' };
 }
 
 async function streamToBuffer(stream) {
@@ -153,7 +153,7 @@ exports.handler = async (event) => {
       if (!v || !v.id) return json(403, { ok: false, error: 'This photo link has expired or is not valid. Open the submission again from the staff list.' });
       const { client, bucket } = wasabiClient();
       const record = await getRecord(client, bucket, v.id);
-      const file = (record.files || []).find((f) => f.startsWith(v.side === 'back' ? 'id-back.' : 'id-front.'));
+      const file = (record.files || []).find((f) => f.startsWith(v.side === 'back' ? 'id-back.' : v.side === 'permit' ? 'permit.' : 'id-front.'));
       if (!file) return json(404, { ok: false, error: 'Photo not found for this submission.' });
       const res = await client.send(new GetObjectCommand({
         Bucket: bucket,
@@ -207,6 +207,8 @@ exports.handler = async (event) => {
             product: r.product,
             orderRef: r.orderRef || '',
             pickupDay: r.pickupDay || '',
+            gaWeaponsCarryLicense: typeof r.gaWeaponsCarryLicense === 'boolean' ? r.gaWeaponsCarryLicense : null,
+            backgroundFeeCharged: typeof r.backgroundFeeCharged === 'boolean' ? r.backgroundFeeCharged : null,
             submitted_at: r.submitted_at,
             pickup_at: r.pickup_at || null,
             status: r.status,
@@ -224,7 +226,7 @@ exports.handler = async (event) => {
       const r = await getRecord(client, bucket, id);
       const photos = {};
       for (const f of r.files || []) {
-        const side = f.startsWith('id-back.') ? 'back' : 'front';
+        const side = f.startsWith('id-back.') ? 'back' : f.startsWith('permit.') ? 'permit' : 'front';
         photos[side] = `/.netlify/functions/intake-view?action=photo&id=${encodeURIComponent(id)}&side=${side}&token=${encodeURIComponent(signPhotoToken(id, side))}`;
       }
       return json(200, { ok: true, record: r, photos, photoLinkExpiresMinutes: PHOTO_LINK_MINUTES });

@@ -118,10 +118,10 @@ async function findPaidPickupOrder(orderRef, phone) {
     // Verified-paid exception by reference itself: the Dec 18 order record
     // may not be findable by the uppercased key (stored key keeps the
     // lowercase hex suffix), so do not depend on reading it back.
-    if (VERIFIED_PAID_PICKUP_ORDERS.has(ref.toUpperCase())) return ref.toUpperCase();
+    if (VERIFIED_PAID_PICKUP_ORDERS.has(ref.toUpperCase())) return { id: ref.toUpperCase(), record: null };
     const rec = (await getOrderRecord(client, bucket, ref))
       || (await getOrderRecord(client, bucket, ref.toUpperCase()));
-    if (isPaidPickupOrder(rec)) return rec.id;
+    if (isPaidPickupOrder(rec)) return { id: rec.id, record: rec };
     // Fall through to the phone scan below: a mistyped order number (or a
     // record that is not a paid pickup order) must not block the lookup —
     // the customer's phone number can still find their paid $15 fee.
@@ -150,7 +150,7 @@ async function findPaidPickupOrder(orderRef, phone) {
       const recs = await Promise.all(batch.map((key) => getOrderRecord(client, bucket, key.split('/')[1])));
       for (const rec of recs) {
         if (rec && isPaidPickupOrder(rec) && normPhone(rec.customer && rec.customer.phone) === want) {
-          return rec.id;
+          return { id: rec.id, record: rec };
         }
       }
     }
@@ -299,7 +299,8 @@ exports.handler = async (event) => {
     // (intake-charge) before their intake is accepted. If no paid order
     // is found, do NOT store the intake — return needsPayment so the page
     // shows the $15 payment step instead.
-    const paidOrderId = await findPaidPickupOrder(orderRef, phone);
+    const paidOrder = await findPaidPickupOrder(orderRef, phone);
+    const paidOrderId = paidOrder && paidOrder.id;
     if (!paidOrderId) {
       return json(402, {
         ok: false,
@@ -309,10 +310,31 @@ exports.handler = async (event) => {
       });
     }
 
+    // Georgia Weapons Carry License: trust the paid order record when it
+    // has the field; older/phone orders fall back to the form choice.
+    const orderRec = (paidOrder && paidOrder.record) || null;
+    let gaWeaponsCarryLicense = null;
+    let backgroundFeeCharged = null;
+    if (orderRec && typeof orderRec.gaWeaponsCarryLicense === 'boolean') {
+      gaWeaponsCarryLicense = orderRec.gaWeaponsCarryLicense;
+      backgroundFeeCharged = orderRec.backgroundFeeCharged === true || Number(orderRec.backgroundFee) > 0;
+    } else if (body.gaWeaponsCarryLicense === 'yes' || body.gaWeaponsCarryLicense === true) {
+      gaWeaponsCarryLicense = true; backgroundFeeCharged = false;
+    } else if (body.gaWeaponsCarryLicense === 'no' || body.gaWeaponsCarryLicense === false) {
+      gaWeaponsCarryLicense = false; backgroundFeeCharged = true;
+    }
+    let permit = null;
+    try {
+      permit = parsePhoto(body.permitPhoto, 'Georgia Weapons Carry License', gaWeaponsCarryLicense === true);
+    } catch (e) {
+      return fail(e.message + ' Permit holders must upload a clear permit photo. Invalid/missing permit = $15 due before pickup + background check required. Please try again or call ' + PHONE + '.');
+    }
+
     const id = `${new Date().toISOString().slice(0, 10)}-${crypto.randomUUID().slice(0, 8)}`;
     const submittedAt = new Date().toISOString();
     const files = [`id-front.${front.ext}`];
     if (back) files.push(`id-back.${back.ext}`);
+    if (permit) files.push(`permit.${permit.ext}`);
 
     const record = {
       id,
@@ -326,6 +348,8 @@ exports.handler = async (event) => {
       product,
       orderRef,
       paidOrderId,
+      gaWeaponsCarryLicense,
+      backgroundFeeCharged,
       pickupDay,
       preSignature,
       form4473: f4473,
@@ -349,6 +373,7 @@ exports.handler = async (event) => {
     // function answers faster than doing them one after another.
     const uploads = [put(`id-front.${front.ext}`, front.buf, front.type)];
     if (back) uploads.push(put(`id-back.${back.ext}`, back.buf, back.type));
+    if (permit) uploads.push(put(`permit.${permit.ext}`, permit.buf, permit.type));
     uploads.push(put('record.json', Buffer.from(JSON.stringify(record, null, 2), 'utf8'), 'application/json'));
     await Promise.all(uploads);
 
@@ -374,7 +399,7 @@ exports.handler = async (event) => {
           from: ALERT_FROM,
           to: ALERT_TO,
           subject: `New pickup intake: ${fullName} — ${orderRef || 'no order ref'}`,
-          text: `New pickup intake received.\n\nName: ${fullName}\nProduct: ${product}\nOrder ref: ${orderRef || '(none)'}\nPaid order: ${paidOrderId}\nPickup day: ${pickupDay || '(none)'}\nSubmission id: ${id}\n\nOpen the submission here:\n${staffLink}\n\nOpen the link, type the staff secret code, and the submission opens. Do not reply to this email with ID photos.`,
+          text: `New pickup intake received.\n\nName: ${fullName}\nProduct: ${product}\nOrder ref: ${orderRef || '(none)'}\nPaid order: ${paidOrderId}\nGeorgia Weapons Carry License: ${gaWeaponsCarryLicense === true ? 'YES — no $15 fee, no background check; permit photo in staff intake, verify it (invalid/missing = $15 due + background required)' : gaWeaponsCarryLicense === false ? 'NO — $15 background fee charged, background approval required' : 'not recorded (older order)'}\nPickup day: ${pickupDay || '(none)'}\nSubmission id: ${id}\n\nOpen the submission here:\n${staffLink}\n\nOpen the link, type the staff secret code, and the submission opens. Do not reply to this email with ID or permit photos.`,
         });
       } catch (e) {
         console.error('intake-submit: alert email failed (submission already stored):', e && e.message);

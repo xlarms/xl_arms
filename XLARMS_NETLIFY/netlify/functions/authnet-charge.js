@@ -507,6 +507,18 @@ exports.handler = async (event, context) => {
   if (!/^\d{5}(-\d{4})?$/.test(billingZip)) return fail(400, 'Billing ZIP code is required.');
 
   const pickupDay = s(body.pickupDay);
+  // Georgia Weapons Carry License (pickup only, required choice):
+  // Yes = NO $15 fee taken at all, no background check (permit verified
+  // at intake/pickup; invalid/missing = $15 due + background required).
+  // No = $15 background fee added. Ship orders: null, unchanged.
+  let gaWeaponsCarryLicense = null;
+  if (fulfillment === 'pickup') {
+    if (body.gaWeaponsCarryLicense !== true && body.gaWeaponsCarryLicense !== false) {
+      return fail(400, 'Please choose Yes or No: Do you have a Georgia Weapons Carry License?');
+    }
+    gaWeaponsCarryLicense = body.gaWeaponsCarryLicense;
+  }
+  const backgroundFeeCents = (fulfillment === 'pickup' && gaWeaponsCarryLicense === false) ? PICKUP_FEE_CENTS : 0;
   let ffl = null;
   let shippingAddress = null;
   if (fulfillment === 'ship') {
@@ -627,7 +639,7 @@ exports.handler = async (event, context) => {
   // --- Amount: pickup = FULL items + tax paid online up front
   // (2026-12-30), balance $0 at pickup; ship = items + shipping + tax,
   // less any points discount, charged online. ---
-  let chargeCents = fulfillment === 'pickup' ? itemsCents + taxCents : itemsCents + shippingCents + taxCents - discountCents;
+  let chargeCents = fulfillment === 'pickup' ? itemsCents + taxCents + backgroundFeeCents : itemsCents + shippingCents + taxCents - discountCents;
   const balanceDueCents = 0;
   if (!(chargeCents > 0)) {
     return fail(400, 'This order has no chargeable amount. Please call ' + PHONE + '.');
@@ -652,6 +664,10 @@ exports.handler = async (event, context) => {
       // the charged amount and the order record).
       (taxCents > 0 && lines.length < 30)
         ? [{ itemId: 'SALES-TAX-GA', name: 'Sales tax (GA ' + ratePct(taxRate) + '%)', description: 'Georgia sales tax', quantity: '1', unitPrice: centsToDollars(taxCents) }]
+        : [],
+    ).concat(
+      (backgroundFeeCents > 0 && lines.length < 29)
+        ? [{ itemId: 'BACKGROUND-FEE', name: 'Background-check service fee', description: 'No Georgia Weapons Carry License', quantity: '1', unitPrice: centsToDollars(backgroundFeeCents) }]
         : [],
     ),
   } : undefined;
@@ -773,6 +789,9 @@ exports.handler = async (event, context) => {
       tax: taxCents / 100,
       amountCharged: chargeCents / 100,
       balanceDueAtPickup: fulfillment === 'pickup' ? balanceDueCents / 100 : null,
+      gaWeaponsCarryLicense,
+      backgroundFee: backgroundFeeCents / 100,
+      backgroundFeeCharged: backgroundFeeCents > 0,
       customer: { firstName, lastName, phone, email, billingZip },
       account: isAccountHolder ? { userId: accountUser.sub, email: accountUser.email } : null,
       isAccountHolder,
@@ -890,7 +909,7 @@ exports.handler = async (event, context) => {
           ? `\nShip to:\n  ${record.shippingAddress.street}\n  ${record.shippingAddress.city}, ${record.shippingAddress.state} ${record.shippingAddress.zip}\n`
           : '';
         const pickupText = fulfillment === 'pickup'
-          ? `\nPickup:\n  Preferred pickup day: ${pickupDay || '(not given)'}\n  Paid in full online. Balance due at pickup: $0.00. ($15 background-check fee included: denied = refund minus $15 and minus restocking fee, firearm returned; cannot deliver = full refund; paid+approved no-show = hold, no restocking fee.)\n  Customer still needs to send the 4473 pre-copy via pickup-intake.html.\n`
+          ? `\nPickup:\n  Preferred pickup day: ${pickupDay || '(not given)'}\n  Georgia Weapons Carry License: ${gaWeaponsCarryLicense ? 'YES — no $15 fee charged, no background check; permit upload required at intake, verify permit (invalid/missing = $15 due before pickup + background check required, no transfer until valid permit or approved background)' : 'NO — $15 background-check fee charged; background approval required (denied = refund minus $15 and minus restocking fee, firearm returned)'}\n  Paid in full online. Balance due at pickup: $0.00${gaWeaponsCarryLicense ? ' (unless permit invalid/missing, then $15 due)' : ''}. Cannot deliver = full refund; paid no-show = hold, no restocking fee.\n  Customer still needs to send the 4473 pre-copy via pickup-intake.html.\n`
           : '';
         const taxText = taxCents > 0 ? `\nSales tax (GA ${ratePct(taxRate)}%): ${money(taxCents)}` : '';
         await mailer.sendMail({
@@ -917,6 +936,8 @@ exports.handler = async (event, context) => {
       taxRate,
       fulfillment,
       balanceDueAtPickup: fulfillment === 'pickup' ? balanceDueCents / 100 : null,
+      gaWeaponsCarryLicense,
+      backgroundFee: backgroundFeeCents / 100,
       pointsRedeemed: pointsRedeem,
       pointsEarned,
       pointsBalance,

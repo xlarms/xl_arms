@@ -31,18 +31,22 @@
   <ol>
    <li><strong>Norcross office pickup only.</strong> This page is not for ship-to-FFL orders — for those, your receiving FFL handles the background check.</li>
    <li><strong>This is a PRE-COPY only, NOT the official Form 4473.</strong> The information below is the same information the official Form 4473 asks for, so our staff can prepare your pickup — but it does NOT replace the official form. You will bring your original Georgia ID/license and sign the official Form 4473 again in person at pickup. That step is required.</li>
-   <li><strong>Pickup orders are paid in full online</strong> (items + tax, balance $0 at pickup). The $15 background-check service fee is included in that payment. If you are denied, including a delayed check that later comes back denied, your refund is the total minus the $15 service fee and minus a restocking fee — the firearm must be returned. Paid and approved but can't come in? We will hold your firearm for pickup — no restocking fee. If XL Arms cannot deliver the gun, you get a full refund.</li>
+   <li><strong>Pickup orders are paid in full online</strong> (items + tax, balance $0 at pickup). <strong>Georgia Weapons Carry License Yes = no $15 fee, no background check</strong> (upload permit below; permit will be verified — invalid/missing permit = $15 due before pickup + background check required, no transfer until valid permit or approved background check). <strong>No permit = $15 background-check fee was added at checkout;</strong> if denied, refund is total minus $15 and minus a restocking fee — firearm must be returned. Paid but can't come in? We hold your firearm — no restocking fee. If XL Arms cannot deliver, full refund.</li>
    <li><strong>What you send here goes to XL Arms only.</strong> You will receive only a confirmation, not a completed official form.</li>
    <li><strong>No Adobe, no printing, no scanning.</strong> Fill this out on your phone, take an ID photo with your camera, and tap Send.</li>
   </ol>
   <p>The form below does not start until you have read this. You must tick the acknowledgement at the end of the form before you can send it.</p>
  </div>
  <p><strong>This is NOT the official Form 4473.</strong> This page only sends your pickup information and ID photo ahead of time, so pickup is faster. <strong>You will still come in, bring your original Georgia ID/license, and sign the official Form 4473 in person at pickup — that step is required, and it cannot be done by email or from home.</strong></p>
- <p><strong>Paid in full online — balance $0 at pickup.</strong> If you ordered online, you already paid the full amount (items + tax, $15 background-check service fee included) at checkout — <strong>you do not pay again here</strong>. Bring your Georgia ID, sign the official Form 4473 in person, background-check approval required. Denied: refund is total minus $15 and minus a restocking fee (firearm must be returned). XL Arms cannot deliver: full refund. Paid and approved no-show: we hold your firearm, no restocking fee. This page is for pickup orders only, not ship-to-FFL.</p>
+ <p><strong>Paid in full online — balance $0 at pickup.</strong> If you ordered online, you already paid the full amount (items + tax, plus $15 background-check fee only if you chose No permit) at checkout — <strong>you do not pay again here</strong>. Bring your Georgia ID, sign the official Form 4473 in person, valid Georgia Weapons Carry License OR background-check approval required. Permit Yes: no $15, no background check, permit verified. No permit denied: refund total minus $15 and minus restocking fee. XL Arms cannot deliver: full refund. Paid no-show: we hold your firearm, no restocking fee. This page is for pickup orders only, not ship-to-FFL.</p>
  <p>No Adobe, no PDF to download, no form to email back. Just this page, on your phone.</p>
  <form id="pickupForm" novalidate style="max-width:640px;display:flex;flex-direction:column;gap:12px">
   <h2>Step 1 — Your order</h2>
   <label>Order / phone order reference (if you have one — if not, put your phone number here)<input name="orderRef" placeholder="e.g. phone order date, or your phone number" style="width:100%;padding:12px;font-size:16px;border:1px solid #bbb;border-radius:8px"></label>
+  <fieldset style="border:1px solid #bbb;border-radius:8px;padding:12px"><legend><strong>Do you have a Georgia Weapons Carry License?</strong> (must match your checkout choice)</legend>
+   <label style="display:block;margin:8px 0"><input type="radio" name="gaWeaponsCarryLicense" value="yes"> <strong>Yes</strong> — no $15 fee, no background check. Permit photo required below. Permit will be verified; invalid/missing = $15 due before pickup + background check required.</label>
+   <label style="display:block;margin:8px 0"><input type="radio" name="gaWeaponsCarryLicense" value="no"> <strong>No</strong> — $15 background-check fee charged at checkout; background approval required.</label>
+  </fieldset>
   <label>What gun did you order? — type of gun (e.g. Glock 19 Gen5 9mm)<input name="product" placeholder="e.g. Glock 19 Gen5 9mm" required style="width:100%;padding:12px;font-size:16px;border:1px solid #bbb;border-radius:8px"></label>
   <p style="font-size:14px;margin:-6px 0 0">If you don't know the exact model, write the make and type — e.g. Glock 43X 9mm.</p>
 
@@ -159,6 +163,10 @@
   <p>Take a clear photo of the front of your Georgia ID/license. Back, only if asked. Do not email this photo — send it only through this page.</p>
   <label>Front of Georgia ID/license<input name="idFront" type="file" accept="image/*" capture="environment" required style="width:100%;padding:12px;font-size:16px"></label>
   <label>Back of ID (optional)<input name="idBack" type="file" accept="image/*" capture="environment" style="width:100%;padding:12px;font-size:16px"></label>
+  <div id="permitUpload" style="display:none">
+   <label><strong>Georgia Weapons Carry License photo (required — Yes permit)</strong><input name="permitPhoto" type="file" accept="image/*" capture="environment" style="width:100%;padding:12px;font-size:16px"></label>
+   <p>Clear photo of the front of your permit. Do not email this photo — send it only through this page. Bring the original permit at pickup.</p>
+  </div>
   <label>Pre-signature — type your full name as on your ID (this is your pre-copy signature only, for preparation)<input name="preSignature" required placeholder="First Middle Last — as on your ID" style="width:100%;padding:12px;font-size:16px;border:1px solid #bbb;border-radius:8px"></label>
   <label style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" id="ackBox" required> I understand this is pickup information / a pre-copy only, sent to XL Arms. I will bring my original ID and sign the official Form 4473 again in person at Norcross pickup.</label>
   <button type="submit" style="padding:14px;font-size:18px">Send pickup information</button>
@@ -209,7 +217,10 @@ function toggleNonCitizen(){
  document.getElementById('nonCitizenWrap').style.display=isUS?'none':'block';
  form.elements.nonCitizenDetail.required=!isUS;
 }
-form.querySelectorAll('input[name="q11l"]').forEach(function(r){r.addEventListener('change',toggleQ12);});
+function togglePermit(){var yes=radioVal('gaWeaponsCarryLicense')==='yes';document.getElementById('permitUpload').style.display=yes?'block':'none';if(form.elements.permitPhoto)form.elements.permitPhoto.required=yes;}
+ form.querySelectorAll('input[name="gaWeaponsCarryLicense"]').forEach(function(r){r.addEventListener('change',togglePermit);});
+ togglePermit();
+ form.querySelectorAll('input[name="q11l"]').forEach(function(r){r.addEventListener('change',toggleQ12);});
 form.elements.countryOfCitizenship.addEventListener('input',toggleNonCitizen);
 toggleQ12();toggleNonCitizen();
  // --- $15 pickup-fee payment (Jonathan, 2026-11-20) ---
@@ -225,6 +236,8 @@ toggleQ12();toggleNonCitizen();
   try{
    var q=new URLSearchParams(window.location.search);
    var o=q.get('order');
+   var pm=q.get('permit');
+   if(pm==='yes'||pm==='no'){var pr=form.querySelector('input[name="gaWeaponsCarryLicense"][value="'+pm+'"]');if(pr)pr.checked=true;}
    if(o&&form.elements.orderRef&&!form.elements.orderRef.value){
     form.elements.orderRef.value=o;
    }
@@ -474,6 +487,8 @@ toggleQ12();toggleNonCitizen();
   var isUS=['united states','usa','us','u.s.','u.s.a.','america'].indexOf(c)!==-1;
   if(!isUS&&!fieldValue('nonCitizenDetail')) return {el:form.elements.nonCitizenDetail,label:'Alien / admission number and immigration status'};
   if(!form.querySelectorAll('input[name="race"]:checked').length) return {el:form.querySelector('input[name="race"]'),label:'Race — select at least one'};
+  if(!radioVal('gaWeaponsCarryLicense')) return {el:form.querySelector('input[name="gaWeaponsCarryLicense"]'),label:'Georgia Weapons Carry License — Yes or No'};
+  if(radioVal('gaWeaponsCarryLicense')==='yes'&&!(form.elements.permitPhoto.files&&form.elements.permitPhoto.files[0])) return {el:form.elements.permitPhoto,label:'Georgia Weapons Carry License photo (required for Yes permit)'};
   if(!(form.elements.idFront.files&&form.elements.idFront.files[0])) return {el:form.elements.idFront,label:'Front of Georgia ID/license photo'};
   var ack=document.getElementById('ackBox');
   if(ack&&!ack.checked) return {el:ack,label:'The acknowledgement at the end of the form'};
@@ -498,6 +513,7 @@ form.addEventListener('submit',async function(e){
  try{
   var front=await readFile(form.elements.idFront);
   var back=await readFile(form.elements.idBack);
+  var permitPhoto=radioVal('gaWeaponsCarryLicense')==='yes'?await readFile(form.elements.permitPhoto):null;
   var race=[];
   form.querySelectorAll('input[name="race"]:checked').forEach(function(c){race.push(c.value);});
   var payload={
@@ -533,8 +549,10 @@ form.addEventListener('submit',async function(e){
    nonCitizenDetail:form.elements.nonCitizenDetail.value,
    preSignature:form.elements.preSignature.value,
    acknowledged:true,
+   gaWeaponsCarryLicense:radioVal('gaWeaponsCarryLicense'),
    idFront:front,
-   idBack:back
+   idBack:back,
+   permitPhoto:permitPhoto
   };
   note.textContent='Sending your pickup information…';
   var ctrl=new AbortController();

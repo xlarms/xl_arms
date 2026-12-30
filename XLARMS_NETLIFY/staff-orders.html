@@ -119,6 +119,7 @@ function render(){
   row('Phone',o.customer.phone);
   row('Email',o.customer.email);
   if(o.fulfillment==='pickup')row('Pickup day',o.pickupDay);
+  if(o.fulfillment==='pickup')row('GA Weapons Carry License',o.gaWeaponsCarryLicense===true?'YES — no $15 fee, no background check; verify permit':o.gaWeaponsCarryLicense===false?'NO — $15 background fee charged':'not recorded (older order)');
   if(o.ffl)row('Receiving FFL',[o.ffl.name,o.ffl.city,o.ffl.state,o.ffl.zip].filter(Boolean).join(', '));
   if(o.shippingAddress)row('Ship to',[o.shippingAddress.street,o.shippingAddress.city,o.shippingAddress.state,o.shippingAddress.zip].filter(Boolean).join(', '));
   row('Transaction',(o.transaction.transId||'—')+(o.transaction.cardLast4?(' · '+(o.transaction.cardType||'card')+' ending '+o.transaction.cardLast4):''));
@@ -141,6 +142,7 @@ function render(){
   }
   if(o.shipping)totalRow('Shipping',o.shipping);
   if(o.tax)totalRow('Tax',o.tax);
+  if(o.backgroundFee)totalRow('Background-check fee',o.backgroundFee);
   totalRow('Order total',o.total,true);
   totalRow('Paid',o.amountCharged);
   if(o.balanceDueAtPickup!=null)totalRow('Balance due at pickup',o.balanceDueAtPickup,true);

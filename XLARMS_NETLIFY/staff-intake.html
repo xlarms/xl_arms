@@ -162,6 +162,7 @@ async function loadDetail(id){
   body.appendChild(row('Product',r.product));
   body.appendChild(row('Order ref',r.orderRef));
   body.appendChild(row('Pickup day',r.pickupDay));
+  body.appendChild(row('GA Weapons Carry License',r.gaWeaponsCarryLicense===true?'YES — no $15 fee, no background check; VERIFY permit below (invalid/missing = $15 due + background required)':r.gaWeaponsCarryLicense===false?'NO — $15 background fee charged; background approval required':'not recorded (older submission)'));
   section('Contact');
   body.appendChild(row('Phone',r.phone));
   body.appendChild(row('Email',r.email));
@@ -216,6 +217,11 @@ async function loadDetail(id){
    img.src=data.photos.front;img.alt='Front of ID';img.style.cssText='max-width:100%;border:1px solid #bbb;border-radius:8px;margin:8px 0';
    pb.appendChild(el('p','Front of ID:'));pb.appendChild(img);
   }else{pb.appendChild(el('p','Front of ID: not on file.'));}
+  if(data.photos&&data.photos.permit){
+   var img3=document.createElement('img');
+   img3.src=data.photos.permit;img3.alt='Georgia Weapons Carry License';img3.style.cssText='max-width:100%;border:1px solid #bbb;border-radius:8px;margin:8px 0';
+   pb.appendChild(el('p','Georgia Weapons Carry License:'));pb.appendChild(img3);
+  }else if(r.gaWeaponsCarryLicense===true){pb.appendChild(el('p','Georgia Weapons Carry License: MISSING — $15 due + background check required.'));}
   if(data.photos&&data.photos.back){
    var img2=document.createElement('img');
    img2.src=data.photos.back;img2.alt='Back of ID';img2.style.cssText='max-width:100%;border:1px solid #bbb;border-radius:8px;margin:8px 0';
