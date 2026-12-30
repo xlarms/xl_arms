@@ -21,16 +21,18 @@
 //   POST, so this never decides what is charged.
 //
 // Money model (Jonathan — do not change without him):
-//   * Norcross pickup: the ONLY money taken online is the $15.00
-//     background-check service fee (not a deposit). The customer pays the
-//     balance at pickup, after the $15 credit. The order record stores the
-//     balance due so staff can see it at the counter.
+//   * Norcross pickup (Lorenzo, 2026-12-30): the FULL amount (items +
+//     tax, pickup shipping $0) is paid online up front. Balance due at
+//     pickup is $0. The $15 background-check service fee is included in
+//     that payment: if denied, refund is total minus $15; if XL Arms
+//     cannot deliver, full refund. No-show/restock: restocking fee
+//     deducted (site wording).
 //   * Ship to FFL: full items total + flat-rate shipping + Georgia sales
 //     tax, charged online.
 //   * Sales tax: Georgia only, destination-based — pickup = Norcross 6%,
 //     ship = the destination's Georgia rate (6–9%), out of state = 0%.
-//     Tax is on the items total only. Pickup tax goes into the balance
-//     due at pickup — the online charge stays $15.00. Rates from the GA
+//     Tax is on the items total only, included in the full online
+//     pickup charge. Rates from the GA
 //     DOR General Rate Chart effective Oct 1, 2026 — see GA_TAX_RATES.
 //
 // Env vars (Netlify — names only, values set by Jonathan):
@@ -69,9 +71,9 @@ const { S3Client, PutObjectCommand, GetObjectCommand } = require('@aws-sdk/clien
 const pointsLib = require('./points-lib');
 
 // --- Money: single source of truth for what an order costs. ---
-// PICKUP_FEE_CENTS: the $15.00 background-check service fee — the ONLY
-// money taken online for a Norcross pickup order. Pickup itself is FREE
-// (no shipping charge).
+// PICKUP_FEE_CENTS: the $15.00 background-check service fee, included
+// in the full online pickup payment (kept if denied; see above).
+// Pickup itself is FREE (no shipping charge).
 const PICKUP_FEE_CENTS = 1500;
 // Shipping for ship-to-FFL orders, by destination state (Jonathan,
 // 2026-11-18): $20.00 within Georgia, $45.00 out of Georgia. The cost
@@ -577,7 +579,7 @@ exports.handler = async (event, context) => {
       return fail(400, 'Sign in to use points. Points are for account holders only.');
     }
     if (fulfillment !== 'ship') {
-      return fail(400, 'Points can only be used on ship-to-FFL orders — not on the $15 pickup fee.');
+      return fail(400, 'Points can only be used on ship-to-FFL orders — not on pickup orders.');
     }
     if (!Number.isInteger(want) || want < 100 || want % pointsLib.REDEEM_BLOCK_POINTS !== 0) {
       return fail(400, 'Points can only be used in blocks of 100 (100 points = $5 off).');
@@ -622,11 +624,11 @@ exports.handler = async (event, context) => {
   const taxableCents = fulfillment === 'ship' && destState === 'GA' ? itemsCents + shippingCents - discountCents : itemsCents;
   const taxCents = Math.round(taxableCents * taxRate);
 
-  // --- Amount: pickup = $15 fee only (tax goes into the balance due at
-  // pickup); ship = items + shipping + tax, less any points discount,
-  // charged online. ---
-  let chargeCents = fulfillment === 'pickup' ? PICKUP_FEE_CENTS : itemsCents + shippingCents + taxCents - discountCents;
-  const balanceDueCents = fulfillment === 'pickup' ? Math.max(0, itemsCents - PICKUP_FEE_CENTS + taxCents) : 0;
+  // --- Amount: pickup = FULL items + tax paid online up front
+  // (2026-12-30), balance $0 at pickup; ship = items + shipping + tax,
+  // less any points discount, charged online. ---
+  let chargeCents = fulfillment === 'pickup' ? itemsCents + taxCents : itemsCents + shippingCents + taxCents - discountCents;
+  const balanceDueCents = 0;
   if (!(chargeCents > 0)) {
     return fail(400, 'This order has no chargeable amount. Please call ' + PHONE + '.');
   }
@@ -665,7 +667,7 @@ exports.handler = async (event, context) => {
         order: {
           invoiceNumber: orderId,
           description: fulfillment === 'pickup'
-            ? 'XL Arms online order — Norcross pickup ($15 service fee)'
+            ? 'XL Arms online order — Norcross pickup (paid in full)'
             : 'XL Arms online order — Ship to FFL',
         },
         ...(lineItems ? { lineItems } : {}),
@@ -888,7 +890,7 @@ exports.handler = async (event, context) => {
           ? `\nShip to:\n  ${record.shippingAddress.street}\n  ${record.shippingAddress.city}, ${record.shippingAddress.state} ${record.shippingAddress.zip}\n`
           : '';
         const pickupText = fulfillment === 'pickup'
-          ? `\nPickup:\n  Preferred pickup day: ${pickupDay || '(not given)'}\n  Balance due at pickup: ${money(balanceDueCents)} (the $15 fee is credited toward the price)\n  Customer still needs to send the 4473 pre-copy via pickup-intake.html.\n`
+          ? `\nPickup:\n  Preferred pickup day: ${pickupDay || '(not given)'}\n  Paid in full online. Balance due at pickup: $0.00. ($15 background-check fee included: denied = refund minus $15; cannot deliver = full refund; no-show/restock = restocking fee deducted.)\n  Customer still needs to send the 4473 pre-copy via pickup-intake.html.\n`
           : '';
         const taxText = taxCents > 0 ? `\nSales tax (GA ${ratePct(taxRate)}%): ${money(taxCents)}` : '';
         await mailer.sendMail({

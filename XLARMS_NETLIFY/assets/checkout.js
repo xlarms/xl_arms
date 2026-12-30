@@ -9,8 +9,8 @@
 // The server re-prices the cart from the catalog and charges only what IT
 // computes.
 //
-// Money model: pickup = $15.00 service fee only, balance at pickup (after
-// the $15 credit) including Georgia sales tax (Norcross 6%); pickup
+// Money model (2026-12-30): pickup = FULL items + Georgia sales tax
+// (Norcross 6%) paid online up front, balance $0 at pickup; pickup
 // itself is free. Ship to FFL = items total + shipping ($20 within
 // Georgia, $45 out of Georgia) + Georgia sales tax at the destination
 // rate (out of state = 0%), where Georgia tax is on items + shipping.
@@ -203,12 +203,12 @@
   // reduced by any points discount (display only — the server recomputes
   // it on every charge).
   function chargeCents() {
-    var base = fulfillment === 'pickup' ? pickupFeeCents() : itemsCents() + shipCents() + taxCents();
+    var base = fulfillment === 'pickup' ? itemsCents() + taxCents() : itemsCents() + shipCents() + taxCents();
     if (fulfillment === 'ship') base = Math.max(0, base - pointsDiscountCents());
     return base;
   }
   function balanceDueCents() {
-    return fulfillment === 'pickup' ? Math.max(0, itemsCents() - pickupFeeCents() + taxCents()) : 0;
+    return 0; // pickup paid in full online; nothing due at pickup
   }
   // Current destination for sales tax: pickup is always Norcross; ship
   // uses the receiving FFL (firearm) or the shipping address (no firearm).
@@ -278,18 +278,18 @@
     if (fulfillment === 'pickup') {
       var taxRow;
       if (!taxKnown) {
-        taxRow = '<p>Sales tax: <strong>calculated at pickup</strong> <span class="meta">(Georgia tax on the items total — 6% in Norcross.)</span></p>';
+        taxRow = '<p>Sales tax: <strong>calculated at checkout</strong> <span class="meta">(Georgia tax on the items total — 6% in Norcross.)</span></p>';
       } else {
-        taxRow = '<p>Sales tax (GA ' + fmtPct(taxRate) + '%): <strong>' + money(taxCents() / 100) + '</strong> <span class="meta">— included in your balance due at pickup.</span></p>';
+        taxRow = '<p>Sales tax (GA ' + fmtPct(taxRate) + '%): <strong>' + money(taxCents() / 100) + '</strong> <span class="meta">— included in the amount charged today.</span></p>';
       }
       var pickupPts = identityUser
-        ? '<p class="meta">You\'ll earn ~' + earnEstimate() + ' points when your pickup is complete. Points can\'t be applied to the $15 fee online.</p>'
+        ? '<p class="meta">You\'ll earn ~' + earnEstimate() + ' points when your pickup is complete. Points can\'t be applied to pickup orders.</p>'
         : '';
       t.innerHTML = '<p>Items total: <strong>' + money(itemsCents() / 100) + '</strong></p>'
-        + '<p>Due today (background-check service fee): <strong>' + money(pickupFeeCents() / 100) + '</strong></p>'
         + taxRow
-        + '<p>Balance due at pickup: <strong>' + money(balanceDueCents() / 100) + (taxKnown ? '' : ' + tax') + '</strong> — your $15 is credited toward the price.</p>'
-        + '<p class="meta">You pay only the $15 online. The balance is paid at pickup, after you pass the background check.</p>'
+        + '<p>Due today (paid in full): <strong>' + money(chargeCents() / 100) + (taxKnown ? '' : ' + tax') + '</strong></p>'
+        + '<p>Balance due at pickup: <strong>$0.00</strong></p>'
+        + '<p class="meta">Pickup orders are paid in full online now. Bring your Georgia ID and sign the official Form 4473 in person; background-check approval is required before pickup. The $15 background-check service fee is included: if you are denied, your refund is the total minus $15; if XL Arms cannot deliver, you get a full refund. No-show / restock: a restocking fee is deducted from any refund.</p>'
         + pickupPts;
     } else {
       var dest = destForTax();
@@ -325,7 +325,7 @@
     var btn = $('payButton');
     if (btn) {
       btn.textContent = fulfillment === 'pickup'
-        ? 'Pay ' + money(pickupFeeCents() / 100) + ' — Norcross pickup'
+        ? 'Pay ' + money(chargeCents() / 100) + ' in full — Norcross pickup'
         : 'Pay ' + money(chargeCents() / 100) + ' — Ship to FFL';
     }
   }
@@ -581,7 +581,7 @@
         ? '<p><strong>Shipping:</strong> ' + money(data.shipping) + '</p>'
         : '')
       + ((data.tax > 0)
-        ? '<p><strong>Sales tax (Georgia' + (data.taxRate ? ' ' + fmtPct(data.taxRate) + '%' : '') + '):</strong> ' + money(data.tax) + (isPickup ? ' — included in your balance due at pickup.' : ' — included in the amount charged today.') + '</p>'
+        ? '<p><strong>Sales tax (Georgia' + (data.taxRate ? ' ' + fmtPct(data.taxRate) + '%' : '') + '):</strong> ' + money(data.tax) + ' — included in the amount charged today.</p>'
         : '')
       + ((data.pointsRedeemed > 0)
         ? '<p><strong>Points used:</strong> ' + data.pointsRedeemed + ' (saved $' + (Math.floor(data.pointsRedeemed / 100) * 5) + ').</p>'
@@ -593,7 +593,7 @@
         ? '<p><strong>Your points balance:</strong> ' + data.pointsBalance + ' points.</p>'
         : '')
       + (isPickup
-        ? '<p><strong>Balance due at pickup:</strong> ' + money(data.balanceDueAtPickup || 0) + ' (your $15 is credited toward the price).</p>'
+        ? '<p><strong>Paid in full. Balance due at pickup: $0.00.</strong></p>'
           + '<p><strong>Next step — send your pickup information:</strong> use the pickup intake page so we can run the background check before you come in. Bring your original Georgia ID/license and sign the official Form 4473 in person at pickup.</p>'
           + (typeof data.pointsBalance === 'number' ? '<p class="meta">You\'ll earn points when your pickup is complete.</p>' : '')
           + '<p><a class="btn" href="pickup-intake.html?order=' + encodeURIComponent(data.orderId) + '">Send your pickup information →</a></p>'
