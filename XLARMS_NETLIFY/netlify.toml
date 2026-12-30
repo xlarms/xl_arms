@@ -106,3 +106,11 @@
 [[edge_functions]]
   function = "og-preview"
   path = "/product"
+
+# GunBroker stock/order sync (added 2026-12-30): daily 13:00 UTC, after
+# the 06:00 UTC RSR import and 07:00 UTC full-index rebuild. Dry-run
+# unless GB_ALLOW_WRITES=1; secrets in Netlify env only (GB_DEVKEY,
+# GB_USERNAME, GB_PASSWORD, GB_SYNC_SECRET, GB_ENV). Manual trigger:
+# GET /.netlify/functions/gunbroker-sync with X-GB-Sync-Secret header.
+[functions."gunbroker-sync-scheduler"]
+  schedule = "0 13 * * *"
