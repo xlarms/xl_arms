@@ -24,9 +24,9 @@
 //   * Norcross pickup (Lorenzo, 2026-12-30): the FULL amount (items +
 //     tax, pickup shipping $0) is paid online up front. Balance due at
 //     pickup is $0. The $15 background-check service fee is included in
-//     that payment: if denied, refund is total minus $15; if XL Arms
-//     cannot deliver, full refund. No-show/restock: restocking fee
-//     deducted (site wording).
+//     that payment: if denied, refund is total minus $15 AND minus a
+//     restocking fee (firearm must be returned); if XL Arms cannot
+//     deliver, full refund. Paid+approved no-show: hold, no restock.
 //   * Ship to FFL: full items total + flat-rate shipping + Georgia sales
 //     tax, charged online.
 //   * Sales tax: Georgia only, destination-based — pickup = Norcross 6%,
@@ -890,7 +890,7 @@ exports.handler = async (event, context) => {
           ? `\nShip to:\n  ${record.shippingAddress.street}\n  ${record.shippingAddress.city}, ${record.shippingAddress.state} ${record.shippingAddress.zip}\n`
           : '';
         const pickupText = fulfillment === 'pickup'
-          ? `\nPickup:\n  Preferred pickup day: ${pickupDay || '(not given)'}\n  Paid in full online. Balance due at pickup: $0.00. ($15 background-check fee included: denied = refund minus $15; cannot deliver = full refund; no-show/restock = restocking fee deducted.)\n  Customer still needs to send the 4473 pre-copy via pickup-intake.html.\n`
+          ? `\nPickup:\n  Preferred pickup day: ${pickupDay || '(not given)'}\n  Paid in full online. Balance due at pickup: $0.00. ($15 background-check fee included: denied = refund minus $15 and minus restocking fee, firearm returned; cannot deliver = full refund; paid+approved no-show = hold, no restocking fee.)\n  Customer still needs to send the 4473 pre-copy via pickup-intake.html.\n`
           : '';
         const taxText = taxCents > 0 ? `\nSales tax (GA ${ratePct(taxRate)}%): ${money(taxCents)}` : '';
         await mailer.sendMail({

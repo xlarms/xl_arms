@@ -289,7 +289,7 @@
         + taxRow
         + '<p>Due today (paid in full): <strong>' + money(chargeCents() / 100) + (taxKnown ? '' : ' + tax') + '</strong></p>'
         + '<p>Balance due at pickup: <strong>$0.00</strong></p>'
-        + '<p class="meta">Pickup orders are paid in full online now. Bring your Georgia ID and sign the official Form 4473 in person; background-check approval is required before pickup. The $15 background-check service fee is included: if you are denied, your refund is the total minus $15; if XL Arms cannot deliver, you get a full refund. No-show / restock: a restocking fee is deducted from any refund.</p>'
+        + '<p class="meta">Pickup orders are paid in full online now. Bring your Georgia ID and sign the official Form 4473 in person; background-check approval is required before pickup. The $15 background-check service fee is included: if you are denied, your refund is the total minus $15 and minus a restocking fee (the firearm must be returned); if XL Arms cannot deliver, you get a full refund. Paid and approved but can\'t come in? We hold your firearm — no restocking fee.</p>'
         + pickupPts;
     } else {
       var dest = destForTax();
