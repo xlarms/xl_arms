@@ -281,4 +281,4 @@ exports.handler = async (event) => {
   }
 };
 
-module.exports = { shapeOrder };
+module.exports.shapeOrder = shapeOrder;
