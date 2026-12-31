@@ -24,7 +24,7 @@ button{padding:12px 20px;font-size:16px;font-family:Oswald,Arial,sans-serif;text
 button.secondary{background:#333}
 .error{color:#ff7b7b;font-weight:600}
 .badge{display:inline-block;padding:2px 10px;border-radius:999px;background:#333;font-size:13px;font-weight:700;text-transform:uppercase}
-.badge.pickup{background:#7a5b00}.badge.ship{background:#14532d}.badge.test{background:#555}
+.badge.pickup{background:#7a5b00}.badge.ship{background:#14532d}.badge.test{background:#555}.badge.completed{background:#14532d}
 .order-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
 .order-id{font-family:Oswald,Arial,sans-serif;font-size:19px}
 table{width:100%;border-collapse:collapse;margin:8px 0}
@@ -105,7 +105,7 @@ function render(){
   var badges=el('span');
   var b1=el('span',o.fulfillment==='pickup'?'Pickup':'Ship'); b1.className='badge '+(o.fulfillment==='pickup'?'pickup':'ship');
   badges.appendChild(b1); badges.appendChild(el('span',' '));
-  var b2=el('span',o.status||''); b2.className='badge'+(o.status==='test'?' test':'');
+  var b2=el('span',o.status||''); b2.className='badge'+(o.status==='test'?' test':o.status==='completed'?' completed':'');
   badges.appendChild(b2);
   head.appendChild(badges);
   card.appendChild(head);
@@ -145,6 +145,7 @@ function render(){
   if(o.backgroundFee)totalRow('Background Check / Service Fee',o.backgroundFee);
   totalRow('Order total',o.total,true);
   totalRow('Paid',o.amountCharged);
+  if(o.closedBalancePaid)totalRow('Balance paid at pickup',o.closedBalancePaid);
   if(o.balanceDueAtPickup!=null)totalRow('Balance due at pickup',o.balanceDueAtPickup,true);
   card.appendChild(table);
 
@@ -158,6 +159,23 @@ function render(){
    p.appendChild(el('span','No intake submission linked yet.'));
   }
   card.appendChild(p);
+  if(o.status==='completed'){
+   card.appendChild(el('p','Closed / completed'+(o.closed_at?(' — '+when(o.closed_at)):'')));
+  }else{
+   var closeBtn=el('button','Close / Complete order');
+   closeBtn.type='button';
+   closeBtn.addEventListener('click',async function(){
+    if(!confirm('Close order '+o.id+'? Balance will be marked paid.'))return;
+    closeBtn.disabled=true; closeBtn.textContent='Closing…';
+    try{
+     var res=await fetch(API,{method:'POST',headers:{'X-Intake-Secret':secret,'Content-Type':'application/json'},body:JSON.stringify({action:'close',id:o.id})});
+     var data={}; try{data=await res.json();}catch(_){}
+     if(!res.ok)throw new Error((data&&data.error)||('Request failed ('+res.status+').'));
+     await load();
+    }catch(e){ alert('ERROR: '+e.message); closeBtn.disabled=false; closeBtn.textContent='Close / Complete order'; }
+   });
+   card.appendChild(closeBtn);
+  }
   list.appendChild(card);
  });
 }

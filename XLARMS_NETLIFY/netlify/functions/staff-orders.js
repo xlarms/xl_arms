@@ -26,7 +26,7 @@
 // No new dependency: @aws-sdk/client-s3 is already in package.json.
 
 const crypto = require('crypto');
-const { S3Client, GetObjectCommand, ListObjectsV2Command } = require('@aws-sdk/client-s3');
+const { S3Client, GetObjectCommand, ListObjectsV2Command, PutObjectCommand } = require('@aws-sdk/client-s3');
 
 const ORDERS_PREFIX = 'orders-private';
 const INTAKE_PREFIX = 'intake-private';
@@ -103,8 +103,9 @@ function shapeOrder(r) {
   const balance = num(r.balanceDueAtPickup);
   // Pickup: amount charged + any balance due at pickup = full total.
   // Ship: amountCharged is the full total.
+  const closedBalancePaid = num(r.closedBalancePaid) || 0;
   const total = amountCharged == null ? null
-    : Math.round((amountCharged + (balance || 0)) * 100) / 100;
+    : Math.round((amountCharged + (balance || 0) + closedBalancePaid) * 100) / 100;
   const t = r.transaction || {};
   return {
     id: r.id || '',
@@ -124,6 +125,8 @@ function shapeOrder(r) {
     total,
     amountCharged,
     balanceDueAtPickup: balance,
+    closed_at: r.closed_at || null,
+    closedBalancePaid: num(r.closedBalancePaid),
     gaWeaponsCarryLicense: typeof r.gaWeaponsCarryLicense === 'boolean' ? r.gaWeaponsCarryLicense : null,
     backgroundFee: num(r.backgroundFee),
     backgroundFeeCharged: typeof r.backgroundFeeCharged === 'boolean' ? r.backgroundFeeCharged : null,
@@ -140,11 +143,39 @@ function shapeOrder(r) {
 
 exports.handler = async (event) => {
   try {
-    if (event.httpMethod !== 'GET') {
-      return json(405, { ok: false, error: 'Method not allowed.' });
-    }
     if (!secretOk(event)) {
       return json(401, { ok: false, error: 'Staff access only. Enter the staff secret code.' });
+    }
+    if (event.httpMethod === 'POST') {
+      let body = {};
+      try { body = JSON.parse(event.body || '{}'); } catch (e) { return json(400, { ok: false, error: 'Bad request.' }); }
+      const id = String(body.id || '');
+      if (body.action !== 'close' || !/^[A-Za-z0-9_-]+$/.test(id)) {
+        return json(400, { ok: false, error: 'Bad close request.' });
+      }
+      if (!process.env.WASABI_BUCKET || !process.env.WASABI_KEY || !process.env.WASABI_SECRET) {
+        return json(503, { ok: false, error: 'Wasabi storage is not configured in Netlify yet.' });
+      }
+      const { client, bucket } = wasabiClient();
+      const key = `${ORDERS_PREFIX}/${id}/record.json`;
+      let record;
+      try { record = await getJson(client, bucket, key); }
+      catch (e) { return json(404, { ok: false, error: 'Order not found.' }); }
+      if (record.status !== 'completed') {
+        record.closedBalancePaid = num(record.balanceDueAtPickup) || 0;
+        record.balanceDueAtPickup = 0;
+        record.status = 'completed';
+        record.closed_at = new Date().toISOString();
+        await client.send(new PutObjectCommand({
+          Bucket: bucket, Key: key,
+          Body: JSON.stringify(record, null, 2),
+          ContentType: 'application/json',
+        }));
+      }
+      return json(200, { ok: true, order: shapeOrder(record) });
+    }
+    if (event.httpMethod !== 'GET') {
+      return json(405, { ok: false, error: 'Method not allowed.' });
     }
     if (!process.env.WASABI_BUCKET || !process.env.WASABI_KEY || !process.env.WASABI_SECRET) {
       return json(503, { ok: false, error: 'Wasabi storage is not configured in Netlify yet.' });
