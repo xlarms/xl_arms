@@ -209,6 +209,7 @@ exports.handler = async (event) => {
             pickupDay: r.pickupDay || '',
             gaWeaponsCarryLicense: typeof r.gaWeaponsCarryLicense === 'boolean' ? r.gaWeaponsCarryLicense : null,
             backgroundFeeCharged: typeof r.backgroundFeeCharged === 'boolean' ? r.backgroundFeeCharged : null,
+            backgroundFee: typeof r.backgroundFee === 'number' ? r.backgroundFee : null,
             submitted_at: r.submitted_at,
             pickup_at: r.pickup_at || null,
             status: r.status,
@@ -253,7 +254,7 @@ exports.handler = async (event) => {
       //   - online-checkout pickup (kind 'online-order'): the order's
       //     itemsTotal is the gun price — no saleAmount needed.
       //   - phone order (kind 'intake-pickup-fee'): the fee order only
-      //     holds the $15 fee, not the gun price — staff must pass
+      //     holds only the service fee, not the gun price — staff must pass
       //     saleAmount (the gun price in dollars). Without a valid
       //     saleAmount the pickup is NOT marked yet; the staff page
       //     prompts for the amount and retries. This is a deliberate

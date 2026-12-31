@@ -175,12 +175,16 @@
     return (typeof rate === 'number') ? Math.round(rate * 100) : 0;
   }
   function pickupFeeCents() {
-    return (config && typeof config.pickupFee === 'number') ? Math.round(config.pickupFee * 100) : 1500;
+    return (config && typeof config.pickupFee === 'number') ? Math.round(config.pickupFee * 100) : 3500;
   }
-  // $15 background fee: pickup + NO Georgia Weapons Carry License only.
-  // Permit holders are never charged it (not taken, not refunded later).
+  function pickupFeePermitCents() {
+    return (config && typeof config.pickupFeePermit === 'number') ? Math.round(config.pickupFeePermit * 100) : 1500;
+  }
+  // Background Check / Service Fee (pickup only): $35 no permit,
+  // $15 with Georgia Weapons Carry License (no background check).
   function backgroundFeeCents() {
-    return (fulfillment === 'pickup' && gaWeaponsCarryLicense === false) ? pickupFeeCents() : 0;
+    if (fulfillment !== 'pickup' || gaWeaponsCarryLicense === null) return 0;
+    return gaWeaponsCarryLicense ? pickupFeePermitCents() : pickupFeeCents();
   }
   // Sales tax (DISPLAY only — the server recomputes it on every charge).
   // taxRate is the decimal rate for the current destination; taxKnown is
@@ -292,13 +296,13 @@
         ? '<p class="meta">You\'ll earn ~' + earnEstimate() + ' points when your pickup is complete. Points can\'t be applied to pickup orders.</p>'
         : '';
       var feeRow = gaWeaponsCarryLicense === null
-        ? '<p>Background-check fee: <strong>choose Yes/No above</strong> <span class="meta">(Yes permit = $0; No permit = $15.00 added)</span></p>'
+        ? '<p>Background Check / Service Fee: <strong>choose Yes/No above</strong> <span class="meta">(Yes permit = $15.00; No permit = $35.00 added)</span></p>'
         : (gaWeaponsCarryLicense
-          ? '<p>Georgia Weapons Carry License: <strong>Yes — background-check fee $0.00</strong></p>'
-          : '<p>Background-check service fee (no permit): <strong>' + money(backgroundFeeCents() / 100) + '</strong></p>');
+          ? '<p>Service fee (Georgia Weapons Carry License): <strong>' + money(backgroundFeeCents() / 100) + '</strong></p>'
+          : '<p>Background Check / Service Fee (no permit): <strong>' + money(backgroundFeeCents() / 100) + '</strong></p>');
       var permitNote = gaWeaponsCarryLicense
-        ? 'Valid Georgia Weapons Carry License = no background check and no $15 fee. Permit will be verified — invalid/missing permit = $15 due before pickup + background check required, no transfer until valid permit or approved background check. If XL Arms cannot deliver, you get a full refund. Paid but can\'t come in? We hold your firearm — no restocking fee.'
-        : 'No permit: $15 background-check service fee is added above; background-check approval is required before pickup. If you are denied, your refund is the total minus $15 and minus a restocking fee (the firearm must be returned); if XL Arms cannot deliver, you get a full refund. Paid and approved but can\'t come in? We hold your firearm — no restocking fee.';
+        ? 'Valid Georgia Weapons Carry License = no background check; $15 service fee added above. Permit will be verified — invalid/missing permit = $35 total (additional $20 due before pickup) + background check required, no transfer until valid permit or approved background check. If XL Arms cannot deliver, you get a full refund. Paid but can\'t come in? We hold your firearm — no restocking fee.'
+        : 'No permit: $35 Background Check / Service Fee is added above and is kept; background-check approval is required before pickup. If you are denied, your refund is the total minus $35 and minus a restocking fee (the firearm must be returned); if XL Arms cannot deliver, you get a full refund. Paid and approved but can\'t come in? We hold your firearm — no restocking fee.';
       t.innerHTML = '<p>Items total: <strong>' + money(itemsCents() / 100) + '</strong></p>'
         + taxRow
         + feeRow
@@ -611,7 +615,7 @@
         : '')
       + (isPickup
         ? '<p><strong>Paid in full. Balance due at pickup: $0.00.</strong></p>'
-          + '<p><strong>Georgia Weapons Carry License:</strong> ' + (data.gaWeaponsCarryLicense ? 'Yes — no $15 fee charged, no background check. Upload your permit on the next page; permit will be verified. Invalid/missing permit = $15 due before pickup + background check required.' : 'No — $15 background-check fee charged; background-check approval required before pickup.') + '</p>'
+          + '<p><strong>Georgia Weapons Carry License:</strong> ' + (data.gaWeaponsCarryLicense ? 'Yes — $15 service fee charged, no background check. Upload your permit on the next page; permit will be verified. Invalid/missing permit = $35 total, additional $20 due before pickup + background check required.' : 'No — $35 Background Check / Service Fee charged; background-check approval required before pickup.') + '</p>'
           + '<p><strong>Next step — send your pickup information:</strong> use the pickup intake page now. Bring your original Georgia ID/license' + (data.gaWeaponsCarryLicense ? ' and Georgia Weapons Carry License' : '') + ' and sign the official Form 4473 in person at pickup.</p>'
           + (typeof data.pointsBalance === 'number' ? '<p class="meta">You\'ll earn points when your pickup is complete.</p>' : '')
           + '<p><a class="btn" href="pickup-intake.html?order=' + encodeURIComponent(data.orderId) + '&permit=' + (data.gaWeaponsCarryLicense ? 'yes' : 'no') + '">Send your pickup information →</a></p>'

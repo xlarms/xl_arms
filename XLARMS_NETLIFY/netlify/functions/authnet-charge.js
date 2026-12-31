@@ -23,8 +23,10 @@
 // Money model (Jonathan — do not change without him):
 //   * Norcross pickup (Lorenzo, 2026-12-30): the FULL amount (items +
 //     tax, pickup shipping $0) is paid online up front. Balance due at
-//     pickup is $0. The $15 background-check service fee is included in
-//     that payment: if denied, refund is total minus $15 AND minus a
+//     pickup is $0. The Background Check / Service Fee is included in
+//     that payment ($35 no permit, $15 with Georgia Weapons Carry
+//     License; Lorenzo, 2026-12-31): if a no-permit customer is denied,
+//     refund is total minus $35 AND minus a
 //     restocking fee (firearm must be returned); if XL Arms cannot
 //     deliver, full refund. Paid+approved no-show: hold, no restock.
 //   * Ship to FFL: full items total + flat-rate shipping + Georgia sales
@@ -71,10 +73,10 @@ const { S3Client, PutObjectCommand, GetObjectCommand } = require('@aws-sdk/clien
 const pointsLib = require('./points-lib');
 
 // --- Money: single source of truth for what an order costs. ---
-// PICKUP_FEE_CENTS: the $15.00 background-check service fee, included
-// in the full online pickup payment (kept if denied; see above).
-// Pickup itself is FREE (no shipping charge).
-const PICKUP_FEE_CENTS = 1500;
+// Background Check / Service Fee, included in the full online pickup
+// payment (kept if denied; see above). Pickup shipping is $0.
+const PICKUP_FEE_CENTS = 3500; // no Georgia Weapons Carry License
+const PICKUP_FEE_PERMIT_CENTS = 1500; // with permit, no background check
 // Shipping for ship-to-FFL orders, by destination state (Jonathan,
 // 2026-11-18): $20.00 within Georgia, $45.00 out of Georgia. The cost
 // behind them is two legs — RSR to XL ($25, 2-day) then XL to the
@@ -447,6 +449,7 @@ exports.handler = async (event, context) => {
       shippingFlatRateGA: SHIPPING_FLAT_RATE_GA_CENTS / 100,
       shippingFlatRateOutOfState: SHIPPING_FLAT_RATE_OUT_OF_STATE_CENTS / 100,
       pickupFee: PICKUP_FEE_CENTS / 100,
+      pickupFeePermit: PICKUP_FEE_PERMIT_CENTS / 100,
       configured,
     });
   }
@@ -508,9 +511,10 @@ exports.handler = async (event, context) => {
 
   const pickupDay = s(body.pickupDay);
   // Georgia Weapons Carry License (pickup only, required choice):
-  // Yes = NO $15 fee taken at all, no background check (permit verified
-  // at intake/pickup; invalid/missing = $15 due + background required).
-  // No = $15 background fee added. Ship orders: null, unchanged.
+  // Yes = $15 service fee, no background check (permit verified at
+  // intake/pickup; invalid/missing = $35 total, additional $20 due +
+  // background required). No = $35 Background Check / Service Fee.
+  // Ship orders: null, unchanged.
   let gaWeaponsCarryLicense = null;
   if (fulfillment === 'pickup') {
     if (body.gaWeaponsCarryLicense !== true && body.gaWeaponsCarryLicense !== false) {
@@ -518,7 +522,7 @@ exports.handler = async (event, context) => {
     }
     gaWeaponsCarryLicense = body.gaWeaponsCarryLicense;
   }
-  const backgroundFeeCents = (fulfillment === 'pickup' && gaWeaponsCarryLicense === false) ? PICKUP_FEE_CENTS : 0;
+  const backgroundFeeCents = fulfillment === 'pickup' ? (gaWeaponsCarryLicense ? PICKUP_FEE_PERMIT_CENTS : PICKUP_FEE_CENTS) : 0;
   let ffl = null;
   let shippingAddress = null;
   if (fulfillment === 'ship') {
@@ -667,7 +671,7 @@ exports.handler = async (event, context) => {
         : [],
     ).concat(
       (backgroundFeeCents > 0 && lines.length < 29)
-        ? [{ itemId: 'BACKGROUND-FEE', name: 'Background-check service fee', description: 'No Georgia Weapons Carry License', quantity: '1', unitPrice: centsToDollars(backgroundFeeCents) }]
+        ? [{ itemId: 'BACKGROUND-FEE', name: 'Background Check / Service Fee', description: gaWeaponsCarryLicense ? 'Georgia Weapons Carry License' : 'No Georgia Weapons Carry License', quantity: '1', unitPrice: centsToDollars(backgroundFeeCents) }]
         : [],
     ),
   } : undefined;
@@ -909,7 +913,7 @@ exports.handler = async (event, context) => {
           ? `\nShip to:\n  ${record.shippingAddress.street}\n  ${record.shippingAddress.city}, ${record.shippingAddress.state} ${record.shippingAddress.zip}\n`
           : '';
         const pickupText = fulfillment === 'pickup'
-          ? `\nPickup:\n  Preferred pickup day: ${pickupDay || '(not given)'}\n  Georgia Weapons Carry License: ${gaWeaponsCarryLicense ? 'YES — no $15 fee charged, no background check; permit upload required at intake, verify permit (invalid/missing = $15 due before pickup + background check required, no transfer until valid permit or approved background)' : 'NO — $15 background-check fee charged; background approval required (denied = refund minus $15 and minus restocking fee, firearm returned)'}\n  Paid in full online. Balance due at pickup: $0.00${gaWeaponsCarryLicense ? ' (unless permit invalid/missing, then $15 due)' : ''}. Cannot deliver = full refund; paid no-show = hold, no restocking fee.\n  Customer still needs to send the 4473 pre-copy via pickup-intake.html.\n`
+          ? `\nPickup:\n  Preferred pickup day: ${pickupDay || '(not given)'}\n  Georgia Weapons Carry License: ${gaWeaponsCarryLicense ? 'YES — $15 service fee charged, no background check; permit upload required at intake, verify permit (invalid/missing = $35 total, additional $20 due before pickup + background check required, no transfer until valid permit or approved background)' : 'NO — $35 Background Check / Service Fee charged; background approval required (denied = refund minus $35 and minus restocking fee, firearm returned)'}\n  Paid in full online. Balance due at pickup: $0.00${gaWeaponsCarryLicense ? ' (unless permit invalid/missing, then additional $20 due)' : ''}. Cannot deliver = full refund; paid no-show = hold, no restocking fee.\n  Customer still needs to send the 4473 pre-copy via pickup-intake.html.\n`
           : '';
         const taxText = taxCents > 0 ? `\nSales tax (GA ${ratePct(taxRate)}%): ${money(taxCents)}` : '';
         await mailer.sendMail({

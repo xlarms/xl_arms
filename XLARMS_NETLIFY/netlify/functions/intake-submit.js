@@ -70,9 +70,9 @@ function wasabiClient() {
   };
 }
 
-// --- Paid $15 pickup-fee check (Jonathan, 2026-11-20). ---
+// --- Paid pickup-order check ---
 // The intake must link to a paid pickup order. Online customers already
-// paid the $15 at checkout; phone-order customers pay it on this page
+// paid in full at checkout; phone-order customers pay the fee on this page
 // (intake-charge) before their intake is accepted. A 'test' order (test
 // mode, transId 0, no money moved) never counts as paid.
 // Returns the paid order ID, or null.
@@ -124,7 +124,7 @@ async function findPaidPickupOrder(orderRef, phone) {
     if (isPaidPickupOrder(rec)) return { id: rec.id, record: rec };
     // Fall through to the phone scan below: a mistyped order number (or a
     // record that is not a paid pickup order) must not block the lookup —
-    // the customer's phone number can still find their paid $15 fee.
+    // the customer's phone number can still find their paid order.
     // (2026-11-23: a customer typed his order number, the direct lookup
     // missed, and the old `return null` here never tried his phone, so the
     // page kept asking him to pay again.)
@@ -293,19 +293,19 @@ exports.handler = async (event) => {
       return fail(e.message + ' Please try again or call ' + PHONE + '.');
     }
 
-    // --- Paid $15 pickup-fee check (Jonathan, 2026-11-20): the intake
-    // must link to a paid pickup order. Online customers already paid at
-    // checkout; phone-order customers pay the $15 on this page
-    // (intake-charge) before their intake is accepted. If no paid order
-    // is found, do NOT store the intake — return needsPayment so the page
-    // shows the $15 payment step instead.
+    // --- Paid pickup-order check: the intake must link to a paid pickup
+    // order. Online customers already paid at checkout; phone-order
+    // customers pay the Background Check / Service Fee on this page
+    // (intake-charge: $35 no permit, $15 with permit) before their
+    // intake is accepted. If no paid order is found, do NOT store the
+    // intake — return needsPayment so the page shows the payment step.
     const paidOrder = await findPaidPickupOrder(orderRef, phone);
     const paidOrderId = paidOrder && paidOrder.id;
     if (!paidOrderId) {
       return json(402, {
         ok: false,
         needsPayment: true,
-        error: 'We could not find a paid $15 pickup fee for this order. Please pay the $15 background-check service fee below, then your pickup information will be sent.',
+        error: 'We could not find a paid pickup order for this order. Please pay the Background Check / Service Fee below, then your pickup information will be sent.',
         phone: PHONE,
       });
     }
@@ -315,19 +315,24 @@ exports.handler = async (event) => {
     const orderRec = (paidOrder && paidOrder.record) || null;
     let gaWeaponsCarryLicense = null;
     let backgroundFeeCharged = null;
+    let backgroundFee = null;
     if (orderRec && typeof orderRec.gaWeaponsCarryLicense === 'boolean') {
       gaWeaponsCarryLicense = orderRec.gaWeaponsCarryLicense;
       backgroundFeeCharged = orderRec.backgroundFeeCharged === true || Number(orderRec.backgroundFee) > 0;
+      backgroundFee = Number(orderRec.backgroundFee) > 0 ? Number(orderRec.backgroundFee)
+        : (orderRec.kind === 'intake-pickup-fee' && Number(orderRec.amountCharged) > 0 ? Number(orderRec.amountCharged) : null);
     } else if (body.gaWeaponsCarryLicense === 'yes' || body.gaWeaponsCarryLicense === true) {
-      gaWeaponsCarryLicense = true; backgroundFeeCharged = false;
+      gaWeaponsCarryLicense = true; backgroundFeeCharged = true;
+      backgroundFee = orderRec && orderRec.kind === 'intake-pickup-fee' && Number(orderRec.amountCharged) > 0 ? Number(orderRec.amountCharged) : 15;
     } else if (body.gaWeaponsCarryLicense === 'no' || body.gaWeaponsCarryLicense === false) {
       gaWeaponsCarryLicense = false; backgroundFeeCharged = true;
+      backgroundFee = orderRec && orderRec.kind === 'intake-pickup-fee' && Number(orderRec.amountCharged) > 0 ? Number(orderRec.amountCharged) : 35;
     }
     let permit = null;
     try {
       permit = parsePhoto(body.permitPhoto, 'Georgia Weapons Carry License', gaWeaponsCarryLicense === true);
     } catch (e) {
-      return fail(e.message + ' Permit holders must upload a clear permit photo. Invalid/missing permit = $15 due before pickup + background check required. Please try again or call ' + PHONE + '.');
+      return fail(e.message + ' Permit holders must upload a clear permit photo. Invalid/missing permit = $35 total, additional $20 due before pickup + background check required. Please try again or call ' + PHONE + '.');
     }
 
     const id = `${new Date().toISOString().slice(0, 10)}-${crypto.randomUUID().slice(0, 8)}`;
@@ -350,6 +355,7 @@ exports.handler = async (event) => {
       paidOrderId,
       gaWeaponsCarryLicense,
       backgroundFeeCharged,
+      backgroundFee,
       pickupDay,
       preSignature,
       form4473: f4473,
@@ -399,7 +405,7 @@ exports.handler = async (event) => {
           from: ALERT_FROM,
           to: ALERT_TO,
           subject: `New pickup intake: ${fullName} — ${orderRef || 'no order ref'}`,
-          text: `New pickup intake received.\n\nName: ${fullName}\nProduct: ${product}\nOrder ref: ${orderRef || '(none)'}\nPaid order: ${paidOrderId}\nGeorgia Weapons Carry License: ${gaWeaponsCarryLicense === true ? 'YES — no $15 fee, no background check; permit photo in staff intake, verify it (invalid/missing = $15 due + background required)' : gaWeaponsCarryLicense === false ? 'NO — $15 background fee charged, background approval required' : 'not recorded (older order)'}\nPickup day: ${pickupDay || '(none)'}\nSubmission id: ${id}\n\nOpen the submission here:\n${staffLink}\n\nOpen the link, type the staff secret code, and the submission opens. Do not reply to this email with ID or permit photos.`,
+          text: `New pickup intake received.\n\nName: ${fullName}\nProduct: ${product}\nOrder ref: ${orderRef || '(none)'}\nPaid order: ${paidOrderId}\nGeorgia Weapons Carry License: ${gaWeaponsCarryLicense === true ? 'YES — $15 service fee, no background check; permit photo in staff intake, verify it (invalid/missing = $35 total, additional $20 due + background required)' : gaWeaponsCarryLicense === false ? 'NO — $35 Background Check / Service Fee, background approval required' : 'not recorded (older order)'}\nPickup day: ${pickupDay || '(none)'}\nSubmission id: ${id}\n\nOpen the submission here:\n${staffLink}\n\nOpen the link, type the staff secret code, and the submission opens. Do not reply to this email with ID or permit photos.`,
         });
       } catch (e) {
         console.error('intake-submit: alert email failed (submission already stored):', e && e.message);

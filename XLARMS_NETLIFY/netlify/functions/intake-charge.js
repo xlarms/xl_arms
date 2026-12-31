@@ -1,10 +1,11 @@
-// intake-charge.js — XL Arms pickup-intake $15 background-check service fee.
+// intake-charge.js — XL Arms pickup-intake Background Check / Service Fee.
 //
 // POST /.netlify/functions/intake-charge  (redirected as /api/intake-charge)
-//   Charges the $15.00 pickup service fee for a customer who reached the
+//   Charges the pickup service fee ($35 no permit, $15 with Georgia
+//   Weapons Carry License) for a customer who reached the
 //   pickup-intake form WITHOUT a paid pickup order on file — a phone-order
 //   customer sent the intake link, or anyone who landed on the form
-//   directly. Online-checkout customers already paid the $15 at checkout;
+//   directly. Online-checkout customers already paid the fee at checkout;
 //   they never reach this function (intake-submit finds their paid order
 //   and accepts the intake with no charge).
 //
@@ -12,8 +13,8 @@
 //   the browser by Authorize.net Accept.js (same pattern as checkout.js),
 //   which returns a one-time opaqueData token. This function sends that
 //   token to Authorize.net createTransactionRequest (authCaptureTransaction)
-//   and charges exactly $15.00 — a fixed fee the server sets, never an
-//   amount the browser claims.
+//   and charges exactly the fixed fee the server sets from the permit
+//   choice — never an amount the browser claims.
 //
 //   On approval it creates a paid pickup order record in Wasabi under
 //   orders-private/<orderId>/record.json (same shape as a checkout pickup
@@ -53,7 +54,8 @@ const ORDERS_PREFIX = 'orders-private';
 const PHONE = '(678) 691-6375';
 const ALERT_FROM = 'storage@xlarms.us';
 const ALERT_TO = 'info@xlarms.us';
-const FEE_CENTS = 1500; // $15.00 background-check service fee — fixed, server-side
+const FEE_CENTS = 3500; // $35.00 no permit — fixed, server-side
+const FEE_PERMIT_CENTS = 1500; // $15.00 with permit, no background check
 
 function mode() {
   return (process.env.AUTHNET_MODE || 'sandbox').toLowerCase() === 'live' ? 'live' : 'sandbox';
@@ -115,7 +117,7 @@ exports.handler = async (event, context) => {
     const clientKey = process.env.AUTHNET_CLIENT_KEY;
     if (!apiLoginID || !transactionKey || !clientKey) {
       console.error('intake-charge: Authorize.net env vars not set');
-      return fail(503, `Online payment is not set up yet. Please call ${PHONE} and we will take the $15 fee by phone.`);
+      return fail(503, `Online payment is not set up yet. Please call ${PHONE} and we will take the fee by phone.`);
     }
 
     let body;
@@ -131,6 +133,12 @@ exports.handler = async (event, context) => {
     const email = s(body.email);
     const billingZip = s(body.billingZip);
     const product = s(body.product);
+    const gaWeaponsCarryLicense = (body.gaWeaponsCarryLicense === 'yes' || body.gaWeaponsCarryLicense === true) ? true
+      : (body.gaWeaponsCarryLicense === 'no' || body.gaWeaponsCarryLicense === false) ? false : null;
+    if (gaWeaponsCarryLicense === null) {
+      return fail(400, 'Please choose Yes or No: Do you have a Georgia Weapons Carry License? Refresh the page and try again, or call ' + PHONE + '.');
+    }
+    const feeCents = gaWeaponsCarryLicense ? FEE_PERMIT_CENTS : FEE_CENTS;
     const od = body.opaqueData || {};
     if (!firstName || !lastName) return fail(400, 'Full name is required.');
     if (!phone) return fail(400, 'Phone number is required.');
@@ -152,11 +160,11 @@ exports.handler = async (event, context) => {
         refId: orderId,
         transactionRequest: {
           transactionType: 'authCaptureTransaction',
-          amount: centsToDollars(FEE_CENTS),
+          amount: centsToDollars(feeCents),
           payment: { opaqueData: { dataDescriptor: od.dataDescriptor, dataValue: od.dataValue } },
           order: {
             invoiceNumber: orderId,
-            description: 'XL Arms pickup intake — $15 background-check service fee',
+            description: 'XL Arms pickup intake — Background Check / Service Fee',
           },
           // NOTE: key order matters — Authorize.net converts this JSON to
           // XML and validates the element sequence strictly. The schema
@@ -234,7 +242,7 @@ exports.handler = async (event, context) => {
     }
 
     const tr = ctr.transactionResponse || {};
-    console.log(`intake-charge ${orderId} mode=${m} amount=${money(FEE_CENTS)} resultCode=${ctr.messages && ctr.messages.resultCode} responseCode=${tr.responseCode || ''} transId=${tr.transId || ''}`);
+    console.log(`intake-charge ${orderId} mode=${m} amount=${money(feeCents)} resultCode=${ctr.messages && ctr.messages.resultCode} responseCode=${tr.responseCode || ''} transId=${tr.transId || ''}`);
 
     if (ctr.messages && ctr.messages.resultCode === 'Ok' && tr.responseCode === '1' && tr.transId) {
       // ---- Approved: store the paid order record, then email staff
@@ -243,12 +251,15 @@ exports.handler = async (event, context) => {
         id: orderId,
         kind: 'intake-pickup-fee',
         fulfillment: 'pickup',
-        items: [{ sku: 'PICKUP-FEE', title: product, qty: 1, price: FEE_CENTS / 100, lineTotal: FEE_CENTS / 100 }],
-        itemsTotal: FEE_CENTS / 100,
+        items: [{ sku: 'PICKUP-FEE', title: product, qty: 1, price: feeCents / 100, lineTotal: feeCents / 100 }],
+        itemsTotal: feeCents / 100,
         shipping: 0,
         taxRate: 0,
         tax: 0,
-        amountCharged: FEE_CENTS / 100,
+        amountCharged: feeCents / 100,
+        gaWeaponsCarryLicense,
+        backgroundFee: feeCents / 100,
+        backgroundFeeCharged: true,
         balanceDueAtPickup: null, // gun price confirmed by staff at pickup
         customer: { firstName, lastName, phone, email, billingZip },
         pickupDay: null,
@@ -315,7 +326,7 @@ exports.handler = async (event, context) => {
             from: ALERT_FROM,
             to: ALERT_TO,
             subject: `Pickup intake fee paid: ${firstName} ${lastName} — ${orderId}`,
-            text: `A $15 background-check service fee was paid from the pickup-intake page.\n\nName: ${firstName} ${lastName}\nPhone: ${phone}\nEmail: ${email}\nProduct: ${product}\nOrder: ${orderId}\nAuthorize.net transaction: ${tr.transId}\n\nThe customer can now submit their pickup information (Form 4473 pre-copy) against this order.`,
+            text: `A ${money(feeCents)} Background Check / Service Fee was paid from the pickup-intake page (Georgia Weapons Carry License: ${gaWeaponsCarryLicense ? 'YES — no background check; verify permit, invalid/missing = $35 total, additional $20 due + background required' : 'NO — background approval required'}).\n\nName: ${firstName} ${lastName}\nPhone: ${phone}\nEmail: ${email}\nProduct: ${product}\nOrder: ${orderId}\nAuthorize.net transaction: ${tr.transId}\n\nThe customer can now submit their pickup information (Form 4473 pre-copy) against this order.`,
           });
         } catch (e) {
           console.error('intake-charge: staff email failed (charge already succeeded):', e && e.message);
@@ -326,7 +337,7 @@ exports.handler = async (event, context) => {
         ok: true,
         orderId,
         transactionId: String(tr.transId),
-        amount: FEE_CENTS / 100,
+        amount: feeCents / 100,
         testMode,
       });
     }

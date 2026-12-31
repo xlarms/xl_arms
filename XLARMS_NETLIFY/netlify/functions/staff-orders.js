@@ -101,7 +101,7 @@ function shapeOrder(r) {
   const name = [c.firstName, c.lastName].filter(Boolean).join(' ').trim();
   const amountCharged = num(r.amountCharged);
   const balance = num(r.balanceDueAtPickup);
-  // Pickup: charged $15 now, balance at pickup → full total is both.
+  // Pickup: amount charged + any balance due at pickup = full total.
   // Ship: amountCharged is the full total.
   const total = amountCharged == null ? null
     : Math.round((amountCharged + (balance || 0)) * 100) / 100;
