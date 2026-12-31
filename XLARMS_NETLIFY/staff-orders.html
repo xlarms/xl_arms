@@ -140,14 +140,16 @@ function render(){
    var m=el('td',money(value)); m.className='money'; if(bold)m.style.fontWeight='700';
    tr.appendChild(m); table.appendChild(tr);
   }
+  if(o.itemsTotal!=null)totalRow('Items subtotal',o.itemsTotal);
   if(o.shipping)totalRow('Shipping',o.shipping);
   if(o.tax)totalRow('Tax',o.tax);
-  if(o.backgroundFee)totalRow('Background Check / Service Fee',o.backgroundFee);
+  if(o.backgroundFee)totalRow(o.legacyNote?'Background fee paid online (credited toward total)':'Background Check / Service Fee',o.backgroundFee);
   totalRow('Order total',o.total,true);
-  totalRow('Paid',o.amountCharged);
+  totalRow('Paid online',o.paidOnline!=null?o.paidOnline:o.amountCharged);
   if(o.closedBalancePaid)totalRow('Balance paid at pickup',o.closedBalancePaid);
   if(o.balanceDueAtPickup!=null)totalRow('Balance due at pickup',o.balanceDueAtPickup,true);
   card.appendChild(table);
+  if(o.legacyNote)card.appendChild(el('p',o.legacyNote));
 
   var p=el('p');
   if(o.intake){

@@ -95,6 +95,27 @@ async function getJson(client, bucket, key) {
 }
 
 const num = (v) => (typeof v === 'number' && Number.isFinite(v) ? v : null);
+const round2 = (v) => Math.round(v * 100) / 100;
+
+// Legacy pickup-fee-only records (pre full-pay checkout) stored only the
+// $15 fee as the item/total, with balanceDueAtPickup null. Full gun
+// totals for the known orders below are from the order/catalog records
+// (item price + 6% Norcross tax; the $15 fee paid online was credited
+// toward the total, balance collected at pickup). Unknown legacy
+// records are labelled fee-only with total unknown — never shown as a
+// $15 gun total.
+const LEGACY_FEE_ONLY = {
+  'ORD-20261228-8C6E17': {
+    items: [{ sku: 'BRJAXA1F921PTFDE', title: 'Beretta APX A1 Ported FDE', qty: 1, price: 579, lineTotal: 579 }],
+    itemsTotal: 579, tax: 34.74, backgroundFee: 15,
+    total: 613.74, paidOnline: 15, balanceAtPickup: 598.74,
+  },
+  'ORD-20261218-D8E270': {
+    items: [{ sku: 'RUG03701', title: 'Ruger LCP .380', qty: 2, price: 259, lineTotal: 518 }],
+    itemsTotal: 518, tax: 31.08, backgroundFee: 15,
+    total: 549.08, paidOnline: 15, balanceAtPickup: 534.08,
+  },
+};
 
 function shapeOrder(r) {
   const c = r.customer || {};
@@ -104,8 +125,35 @@ function shapeOrder(r) {
   // Pickup: amount charged + any balance due at pickup = full total.
   // Ship: amountCharged is the full total.
   const closedBalancePaid = num(r.closedBalancePaid) || 0;
-  const total = amountCharged == null ? null
-    : Math.round((amountCharged + (balance || 0) + closedBalancePaid) * 100) / 100;
+  let total = amountCharged == null ? null
+    : round2(amountCharged + (balance || 0) + closedBalancePaid);
+  const rawItems = Array.isArray(r.items) ? r.items : [];
+  const feeOnly = rawItems.length > 0 && rawItems.every((i) => String(i.sku || '').toUpperCase() === 'PICKUP-FEE');
+  const legacy = feeOnly ? LEGACY_FEE_ONLY[String(r.id || '').toUpperCase()] : null;
+  let items = rawItems.map((i) => ({
+    sku: i.sku || '', title: i.title || '', qty: i.qty || 1,
+    price: num(i.price), lineTotal: num(i.lineTotal),
+  }));
+  let itemsTotal = num(r.itemsTotal);
+  let tax = num(r.tax);
+  let backgroundFee = num(r.backgroundFee);
+  let paidOnline = amountCharged;
+  let balanceDue = balance;
+  let balancePaidAtPickup = closedBalancePaid || null;
+  let legacyNote = null;
+  if (legacy) {
+    items = legacy.items; itemsTotal = legacy.itemsTotal; tax = legacy.tax;
+    backgroundFee = legacy.backgroundFee; total = legacy.total;
+    paidOnline = legacy.paidOnline;
+    if (r.status === 'completed') { balancePaidAtPickup = legacy.balanceAtPickup; balanceDue = 0; }
+    else { balanceDue = legacy.balanceAtPickup; }
+    legacyNote = 'Legacy fee-only record: full total restored from order/catalog (fee paid online credited toward total).';
+  } else if (feeOnly) {
+    total = null; itemsTotal = null; tax = null;
+    backgroundFee = backgroundFee != null ? backgroundFee : amountCharged;
+    balanceDue = null;
+    legacyNote = 'Legacy fee-only record: only the fee paid online was stored; full gun total not in this record.';
+  }
   const t = r.transaction || {};
   return {
     id: r.id || '',
@@ -115,20 +163,19 @@ function shapeOrder(r) {
     fulfillment: r.fulfillment || (r.kind === 'intake-pickup-fee' ? 'pickup' : ''),
     pickupDay: r.pickupDay || null,
     customer: { name, phone: c.phone || '', email: c.email || '' },
-    items: (Array.isArray(r.items) ? r.items : []).map((i) => ({
-      sku: i.sku || '', title: i.title || '', qty: i.qty || 1,
-      price: num(i.price), lineTotal: num(i.lineTotal),
-    })),
-    itemsTotal: num(r.itemsTotal),
+    items,
+    itemsTotal,
     shipping: num(r.shipping),
-    tax: num(r.tax),
+    tax,
     total,
     amountCharged,
-    balanceDueAtPickup: balance,
+    paidOnline,
+    balanceDueAtPickup: balanceDue,
     closed_at: r.closed_at || null,
-    closedBalancePaid: num(r.closedBalancePaid),
+    closedBalancePaid: balancePaidAtPickup,
+    legacyNote,
     gaWeaponsCarryLicense: typeof r.gaWeaponsCarryLicense === 'boolean' ? r.gaWeaponsCarryLicense : null,
-    backgroundFee: num(r.backgroundFee),
+    backgroundFee,
     backgroundFeeCharged: typeof r.backgroundFeeCharged === 'boolean' ? r.backgroundFeeCharged : null,
     transaction: {
       transId: t.transId || '', authCode: t.authCode || '',
@@ -233,3 +280,5 @@ exports.handler = async (event) => {
     return json(500, { ok: false, error: 'Could not load orders from storage. Check Netlify function logs.' });
   }
 };
+
+module.exports = { shapeOrder };
