@@ -381,7 +381,7 @@ function renderSidebar(el, facets, state, opts, onChange, onClear) {
     el.prepend(btn);
   }
   const sortSel = el.querySelector('[data-sort]');
-  if (sortSel) sortSel.value = state.sort || 'relevance';
+  if (sortSel) sortSel.value = state.sort || 'price-asc';
   const perSel = el.querySelector('[data-perpage]');
   if (perSel) perSel.value = state.perPage || '48';
   el.querySelectorAll('[data-facet]').forEach((cb) => cb.addEventListener('change', () => {
@@ -416,7 +416,7 @@ async function initShop() {
   let page = 1, totalPages = 1, facetsLoaded = false, fallbackProducts = null, renderSeq = 0, lastFacets = null, shopParam = '';
   const side = baseSidebarState();
   function clearShopFilters() {
-    qEl.value = ''; catEl.value = ''; brandEl.value = ''; calEl.value = ''; stockEl.checked = false; sortEl.value = 'relevance'; shopParam = '';
+    qEl.value = ''; catEl.value = ''; brandEl.value = ''; calEl.value = ''; stockEl.checked = false; sortEl.value = 'price-asc'; shopParam = '';
     Object.assign(side, baseSidebarState());
     const detailEl = document.getElementById('detailFilters');
     if (detailEl && lastFacets) renderSidebar(detailEl, lastFacets, side, { includeBasics: false, heading: false, force: true }, resetAndRender, clearShopFilters);
@@ -496,7 +496,7 @@ async function initShop() {
       return true;
     });
     if (raw) items = items.map((p) => ({ p, s: score(p, toks, raw) })).filter((x) => x.s > 0).sort((a, b) => b.s - a.s).map((x) => x.p);
-    else if (sortEl.value === 'price-asc') items.sort((a, b) => a.price - b.price);
+    else if (sortEl.value === 'price-asc') items.sort((a, b) => ((b.stock_qty > 0) - (a.stock_qty > 0)) || ((a.price || Infinity) - (b.price || Infinity)));
     else if (sortEl.value === 'price-desc') items.sort((a, b) => b.price - a.price);
     else items.sort((a, b) => (b.stock_qty > 0) - (a.stock_qty > 0));
     if (mySeq !== renderSeq) return; // stale fallback must not overwrite a newer render
@@ -519,7 +519,8 @@ async function initShop() {
     if (params.get('category')) catEl.value = params.get('category');
     if (params.get('brand')) brandEl.value = params.get('brand');
     if (params.get('caliber')) calEl.value = params.get('caliber');
-  } catch (e) { /* ignore malformed URLs */ }
+    sortEl.value = ['relevance', 'price-asc', 'price-desc', 'newest'].includes(params.get('sort')) ? params.get('sort') : 'price-asc';
+  } catch (e) { sortEl.value = 'price-asc'; }
   render();
 }
 // Category landing pages (handguns.html, rifles.html, ...): a simple grid
@@ -534,13 +535,13 @@ async function initCategoryGrid() {
   const catQEl = document.getElementById('catQ');
   const catForm = document.getElementById('catSearchForm');
   let page = 1, totalPages = 1, renderSeq = 0, lastFacets = null;
-  const side = Object.assign(baseSidebarState(), { brand: '', caliber: '', inStock: false, sort: 'relevance' });
+  const side = Object.assign(baseSidebarState(), { brand: '', caliber: '', inStock: false, sort: 'price-asc' });
   // Shareable pre-filtered links (2026-12-17): e.g.
   // handguns?sort=price-asc&inStock=1&priceMax=300 opens already sorted
   // cheapest-first, in stock only — no filter steps for the customer.
   try {
     const params = new URLSearchParams(location.search);
-    if (['price-asc', 'price-desc', 'newest'].includes(params.get('sort'))) side.sort = params.get('sort');
+    if (['relevance', 'price-asc', 'price-desc', 'newest'].includes(params.get('sort'))) side.sort = params.get('sort');
     if (params.get('inStock') === '1') side.inStock = true;
     if (/^\d+(\.\d+)?$/.test(params.get('priceMin') || '')) side.priceMin = params.get('priceMin');
     if (/^\d+(\.\d+)?$/.test(params.get('priceMax') || '')) side.priceMax = params.get('priceMax');
@@ -548,7 +549,7 @@ async function initCategoryGrid() {
   } catch (e) { /* ignore malformed URLs */ }
   function clearCatFilters() {
     if (catQEl) catQEl.value = '';
-    Object.assign(side, baseSidebarState(), { brand: '', caliber: '', inStock: false, sort: 'relevance' });
+    Object.assign(side, baseSidebarState(), { brand: '', caliber: '', inStock: false, sort: 'price-asc' });
     const catFiltersEl = document.getElementById('catFilters');
     if (catFiltersEl && lastFacets) renderSidebar(catFiltersEl, lastFacets, side, { includeBasics: true, force: true }, () => { page = 1; render(); }, clearCatFilters);
     page = 1; render();
