@@ -274,7 +274,7 @@ exports.handler = async (event) => {
     if (q.closeout === '1' || q.closeout === 'true') items = items.filter((p) => p.closeout === true);
     if (q.inStock === '1' || q.inStock === 'true') items = items.filter((p) => p.stock_qty > 0);
     if (!raw) {
-      if (q.sort === 'price-asc') items = [...items].sort((a, b) => (a.price || Infinity) - (b.price || Infinity));
+      if (q.sort === 'price-asc') items = [...items].sort((a, b) => ((b.stock_qty > 0) - (a.stock_qty > 0)) || ((a.price || Infinity) - (b.price || Infinity)));
       else if (q.sort === 'price-desc') items = [...items].sort((a, b) => (b.price || 0) - (a.price || 0));
       else if (q.sort === 'newest') items = [...items].sort((a, b) => String(b.date_entered || '').localeCompare(String(a.date_entered || '')));
       else items = [...items].sort((a, b) => (b.stock_qty > 0) - (a.stock_qty > 0));
